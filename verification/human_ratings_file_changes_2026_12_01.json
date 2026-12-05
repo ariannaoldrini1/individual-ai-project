@@ -1,0 +1,275 @@
+{
+  "comparison_baseline": "verification/human_ratings_baseline_2026_12_01.json",
+  "current_verification_rows": 34,
+  "files": [
+    {
+      "path": "data/README.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "2290cb3e13545edc44c6d7a53bbba5684515f2e01edc768018ddea41e092d3ab",
+      "status": "modified"
+    },
+    {
+      "path": "decisions.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "1951536a9cd64f73c7403f95dfb75c083ac9faa68b125d2a0343ecf2478e5b60",
+      "status": "modified"
+    },
+    {
+      "path": "plan.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "7941bf4d6c4e83da553e43a1e5b77c837fb0eeb447ad8d373a04d3c408353ca6",
+      "status": "modified"
+    },
+    {
+      "path": "prompts/human_ratings_autonomous_session.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "1ab2574a774352455333cd57509a267e6fd2a86729f27972eb92ed82aa62baab",
+      "status": "new"
+    },
+    {
+      "path": "prompts/human_ratings_fresh_session.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "8334fcd86718162eee55e3506a135291df1f0602e0a3d9032d8cc1650a355f58",
+      "status": "new"
+    },
+    {
+      "path": "prompts/human_ratings_guided_session.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "fdfa38003d15f215290e02f1df37799cd02856479a22f6c3ffae4c8d871c15f6",
+      "status": "new"
+    },
+    {
+      "path": "report/agent_error_reflection.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "3a5ef6978e53b7944e8070c59cd441136131902e9c84ef9def4befb1f66b1680",
+      "status": "new"
+    },
+    {
+      "path": "report/human_ratings_analysis.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "dd441f962633edbebb2316f0188a69f6d53788ddfa410e1619dfb32d0db28910",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/.matplotlib/fontlist-v3.11.0.json",
+      "purpose": "generated local plotting cache; not a deliverable",
+      "sha256": "7d069171515591f48ca3c7b0bc862238e535e5b6c7c31d64f07e5f3f5a339863",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/analysis_manifest.json",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "f9829407ae7595d980fc85dd54e791052a04ac5cd3be2dada91691e9d98eec42",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/descriptive_by_origin.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "8669c1aa6b2296d51e88395cfad112c1a8a1dea9d586cc77337d8eb518c310e1",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/input_checksums.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "64e20512e7a812e72c3ad6ed48c0fcc30c4545e86de5ca94e6cf85ef81c00e11",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/origin_differences.png",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "87c8d9104cec715a1333398ac400748b303fa4ea3d4d7456171fb5d43e9008ed",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/rating_distributions.png",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "5e196c4e506141ef0ba36d2c0e950343ace3a4e1e561a5f2fdebd4b2b560e613",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/regression_by_reference.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "46cc7939af3ad8a950ce531d756804b00ab604e55eb9210ec368f006e9454497",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/report_number_trace.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "76eb11f9145e1a823645371d23e631f2e27992b966a9c1d4247e25e21a392f46",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/row_counts.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "32779f2e9a0314826a8fb04208001eac8e314c8adaab21c93392b1964ed0979a",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/sanity_checks.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "21240cd9b2dd9c8598fad918ef79366409fb2b94f3c5b4f1b34d5a33c4fec460",
+      "status": "new"
+    },
+    {
+      "path": "results/human_ratings/within_group_agreement.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "7c0fcf627c4eaf95fe4c6cef42af505237e2c84fd180e02afbcc03fca94c2d51",
+      "status": "new"
+    },
+    {
+      "path": "scripts/verify_human_ratings.py",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "a6ed899b52f95afa063b1add7c5e6898668db49c6653c3c242a82daff1209606",
+      "status": "new"
+    },
+    {
+      "path": "src/01_analyze_human_ratings.py",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "18b117bf2c9ffb4c5aabb070173152b5be80fa67035355a01a5e019659041378",
+      "status": "new"
+    },
+    {
+      "path": "submission/HANDIN_CHECKLIST.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "39bf64a3083dcbad9834c463db43086da2ef2ee518c1fd379ac7849b4e9f537e",
+      "status": "new"
+    },
+    {
+      "path": "submission_requirements.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "4303331dab1f6f743b1994ea0170f3d4c15afdd7778ad3a92ad7294bb1f1f38b",
+      "status": "modified"
+    },
+    {
+      "path": "verification/backups/human_ratings_scope_20261201T122348Z/originals/data/README.md",
+      "purpose": "backup of original documentation",
+      "sha256": "b1a55d3eb7b27be418209c5e1d62f69b7df5cb73f69bf1e27dc4db7e0de52ba2",
+      "status": "new"
+    },
+    {
+      "path": "verification/backups/human_ratings_scope_20261201T122348Z/originals/decisions.md",
+      "purpose": "backup of original documentation",
+      "sha256": "ecac4f8302ca463f06eee63eb84ad6fc1e7e5b53596d666398cfc90d8013938b",
+      "status": "new"
+    },
+    {
+      "path": "verification/backups/human_ratings_scope_20261201T122348Z/originals/mistakes.md",
+      "purpose": "backup of original documentation",
+      "sha256": "974688cb677e324f161a0adbebc4e98e75a9b8828aa59eef3ba51d9121ed69c2",
+      "status": "new"
+    },
+    {
+      "path": "verification/backups/human_ratings_scope_20261201T122348Z/originals/plan.md",
+      "purpose": "backup of original documentation",
+      "sha256": "fa720f4efce467aa05e73c4212902b3966dfcdb2560ddfda96a17735a218e1f5",
+      "status": "new"
+    },
+    {
+      "path": "verification/backups/human_ratings_scope_20261201T122348Z/originals/submission_requirements.md",
+      "purpose": "backup of original documentation",
+      "sha256": "4cf2534dcea9a04201eecda974905e2463dcecea2b059eda85c58700b7a78673",
+      "status": "new"
+    },
+    {
+      "path": "verification/backups/human_ratings_scope_20261201T122348Z/originals/verification/dataset_audit.txt",
+      "purpose": "backup of original documentation",
+      "sha256": "69a17b6cbf7cdd413c72043303bdfbd32501cf8074c0648c641c28adfbfbc35d",
+      "status": "new"
+    },
+    {
+      "path": "verification/backups/human_ratings_scope_20261201T122348Z/originals/verification/first_report_checks.csv",
+      "purpose": "backup of original documentation",
+      "sha256": "ef87bdaf2d8fa781514d4c940e2a7d4e92a48b7eb0e23dd6917d2de5f8f34623",
+      "status": "new"
+    },
+    {
+      "path": "verification/dataset_audit.txt",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "b31b8a363bae85ecb080e332e70a2cdace162b8ac35df47f1b8b851f1309207d",
+      "status": "modified"
+    },
+    {
+      "path": "verification/first_report_checks.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "f83f6caaa8e999c92f0c06814ad3cda0014a0b7f48644b9827b41f1c24d5f7ca",
+      "status": "modified"
+    },
+    {
+      "path": "verification/human_ratings_baseline_2026_12_01.json",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "ccbaf473fcd9e6f1a04aa26ad667d0f1137129bc74bb2049074da3d574afa792",
+      "status": "new"
+    },
+    {
+      "path": "verification/human_ratings_completion_2026_12_01.txt",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "de1fc229aca7ff93418bbe6a7ac72723fc1500ae5eed77322094f371cac34117",
+      "status": "new"
+    },
+    {
+      "path": "verification/human_ratings_execution.txt",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "d02189f120e919210c176187d6505e4e1c3ca216dbeb174bff9e86b7a575effd",
+      "status": "new"
+    },
+    {
+      "path": "verification/human_ratings_verification.json",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "97ef6566c3271965dc1f605ead12294f35009317dbcb8e00e720ee42ff87f10e",
+      "status": "new"
+    },
+    {
+      "path": "verification/workflow_inputs/human_ratings/AGENTS.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "efdc84edda13f7958b8f3dd01ec62023601a35cddd3048ce768999438969332c",
+      "status": "new"
+    },
+    {
+      "path": "verification/workflow_inputs/human_ratings/inputs/autometric_data.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "a2fe40c120d7c8b487b981d1d8fa158296b7be31062c3e4ddf7f2711e6c4be47",
+      "status": "new"
+    },
+    {
+      "path": "verification/workflow_inputs/human_ratings/inputs/filtered_non_expert_data.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "eb803c9a8c82329993ec5421e2ffed43520fcefc064b74c5b795d409e24973c3",
+      "status": "new"
+    },
+    {
+      "path": "verification/workflow_inputs/human_ratings/inputs/raw_expert_data.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "3ef00c62455e90e542d455ba79e20debe25debddc01f7396ec3ba50a89fe8c1c",
+      "status": "new"
+    },
+    {
+      "path": "verification/workflow_inputs/human_ratings/inputs/story_data.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "6de30ee61a4aa6467922bae591d8a682828e1e701d0a3fee2321c456d6a5b895",
+      "status": "new"
+    },
+    {
+      "path": "verification/workflow_inputs/human_ratings/inputs/story_id_data.csv",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "04cfa052aa750aa049bb1bbd9305fde2ee41b8e53993ec15fae3c54f5c98ae6f",
+      "status": "new"
+    },
+    {
+      "path": "verification/workflow_inputs/human_ratings/manifest.json",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "0f27a76cb918ca114bb5e2bc26b8750f9b04c71b121a8302bf0660e22883684b",
+      "status": "new"
+    },
+    {
+      "path": "verification/workflow_inputs/human_ratings/README.md",
+      "purpose": "analysis/documentation/supporting evidence",
+      "sha256": "1be3969b6968d09d091309446fa8b9ebfc4feac2edaba9fdaccc818ed77cce99",
+      "status": "new"
+    }
+  ],
+  "original_verification_rows": 30,
+  "personal_UI_and_independent_check_completed": false,
+  "protected_preexisting_files_unchanged": 46,
+  "self_note": "This manifest is itself a new file; no self-referential hash is recorded.",
+  "self_path": "verification/human_ratings_file_changes_2026_12_01.json"
+}

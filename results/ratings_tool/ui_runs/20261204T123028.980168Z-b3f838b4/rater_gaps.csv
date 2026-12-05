@@ -1,0 +1,13 @@
+rater_group,group,baseline_group,anonymous_code,gap
+focal,target_a,base,dot-0001,0.98321593102104687
+focal,target_a,base,dot-0002,0.98856710700618278
+focal,target_a,base,dot-0003,0.9906048654211026
+focal,target_b,base,dot-0001,-0.80733420819380797
+focal,target_b,base,dot-0002,-0.80515113768939539
+focal,target_b,base,dot-0003,-0.79331705083850101
+reference,target_a,base,dot-0001,0.56961294387342942
+reference,target_a,base,dot-0002,0.57491898184938517
+reference,target_a,base,dot-0003,0.58149875219860281
+reference,target_b,base,dot-0001,-0.51803605965670041
+reference,target_b,base,dot-0002,-0.51192355639567477
+reference,target_b,base,dot-0003,-0.51162144028867518

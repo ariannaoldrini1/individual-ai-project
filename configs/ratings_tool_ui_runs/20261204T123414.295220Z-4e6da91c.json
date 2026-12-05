@@ -1,0 +1,22 @@
+{
+  "columns": {
+    "item_id": "item_id",
+    "group": "group",
+    "rating": "rating",
+    "rater_id": "rater_id",
+    "rater_group": "rater_group"
+  },
+  "baseline_group": "base",
+  "aggregation": {
+    "reference": "mean",
+    "focal": "mean"
+  },
+  "rating_scale": {
+    "min": 1.0,
+    "max": 5.0
+  },
+  "minimum_ratings_per_group_for_rater_dot": 5,
+  "interaction_reference_rater_group": "reference",
+  "input_csv": "data/derived/ratings_synthetic_known.csv",
+  "output_folder": "results/ratings_tool/ui_runs/20261204T123414.295220Z-4e6da91c"
+}

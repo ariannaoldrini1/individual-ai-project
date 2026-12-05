@@ -1,0 +1,14 @@
+Human-ratings analysis completion verification - 1 December 2026
+Performer: Codex assistant. New research question/scope chosen by Arianna; no professor approval of revised question asserted.
+PASS actual original verification count read from file: 30; current entries 34; original ordered entries and bytes preserved.
+PASS 46 protected pre-existing files unchanged, including raw/source/derived data, existing scripts, references, instructions and previous evidence.
+PASS all original editable-document bytes backed up and preserved in current history; mistakes.md unchanged.
+PASS current source/script/output hashes match analysis manifest and saved assistant verification.
+PASS 307 assistant checks: two final-script runs, separate CSV/statistics and explicit HC3 calculations, coefficients equal group-mean differences, report numerical cell traceability.
+PASS scientific report excludes deadline/operational-access rationale, has no source/rater identifiers or individual-rating exports, and uses generated aggregate tables.
+PASS two figures visually inspected; axes, labels and interval graphics readable.
+PASS clean autonomous input hashes/counts checked; no story text/comments or earlier analysis code/results included. Input separation is not a claim of OS isolation or a completed session.
+PENDING supervised guided UI session; separate autonomous UI session; fresh-session rerun; Arianna independent headline arithmetic and final report/reflection review.
+No model scoring, external service, install/download, account/billing/key action, new sample or personal-rating modification.
+Known limitations: source-selected pool; bounded/ordinal ratings; unknown human verbal anchors; shared raters/authors not handled by HC3; missing exact raw-nonexpert source and remote release revision.
+Exact changed/new project files are listed in human_ratings_file_changes_2026_12_01.json. Generated font cache is support-only, not a submission deliverable.

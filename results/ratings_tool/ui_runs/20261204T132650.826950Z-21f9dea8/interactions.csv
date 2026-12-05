@@ -1,0 +1,3 @@
+rater_group,reference_rater_group,group,baseline_group,matched_group_items,matched_baseline_items,model_items,stacked_rows,estimate,clustered_se,ci95_low,ci95_high,status
+focal,reference,target_a,base,100,100,300,600,0.41211907517563995,0.012579646236030693,0.38746342161476494,0.43677472873651496,ok
+focal,reference,target_b,base,100,100,300,600,-0.28807378012688845,0.013041885641696995,-0.31363540627510461,-0.26251215397867228,ok

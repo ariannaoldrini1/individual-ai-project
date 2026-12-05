@@ -1,0 +1,20 @@
+Local bundle application verification - 1 December 2026
+Performer: Codex; this record describes the current Windows project application, separately from the supplied attachment-preparation note.
+PASS exactly eight allowlisted bundled documentation paths copied byte-for-byte; no ZIP code or instructions executed.
+PASS research question preserved verbatim.
+PASS verification CSV: 21 unchanged original entries followed by six appended entries; 27 unique check IDs; original CSV byte prefix unchanged.
+PASS old documentation lines retained in order; line endings may be normalized by the supplied bundle. Original bytes are backed up.
+PASS 19 protected project files unchanged by SHA-256, including all inventoried raw/source/derived data, scripts/src, AGENTS.md, README.md, pyproject.toml and uv.lock.
+PASS seven pre-existing destination files backed up and verified byte-for-byte; bundled verification note is a new destination.
+No model calls, scoring, sample selection, reference-table creation or analytical audit rerun performed.
+Technical feasibility, model availability/quota/cost/local runtime checks and later analysis workflows remain unfinished.
+Limitations: supplied note references upload ZIP copies unavailable in this project; their historical upload checks cannot be independently reverified here. The note is preserved as supplied. No claim is made that this application reran the scientific/source audits.
+Updated project files:
+data/README.md
+decisions.md
+mistakes.md
+plan.md
+submission_requirements.md
+verification/dataset_audit.txt
+verification/documentation_update_2026_12_01.txt
+verification/first_report_checks.csv

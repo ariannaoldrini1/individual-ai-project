@@ -1,0 +1,97 @@
+{
+  "script": "src/04_prepare_hanna.py",
+  "source": "data/external/hanna/hanna_stories_annotations.csv",
+  "expected": {
+    "groups": 11,
+    "stories_per_group": 96,
+    "ratings_per_story": 3,
+    "rating_scale": [
+      1,
+      5
+    ]
+  },
+  "row_audit": [
+    {
+      "step": "Project required columns",
+      "before": 3168,
+      "after": 3168,
+      "unit": "rating rows",
+      "reason": "Exclude all unused fields at import, including identifiers and free text."
+    },
+    {
+      "step": "Replace worker IDs",
+      "before": 3168,
+      "after": 3168,
+      "unit": "rating rows",
+      "reason": "Assign neutral codes in first-appearance order and discard the source identifiers."
+    },
+    {
+      "step": "Validate the complete sample",
+      "before": 3168,
+      "after": 3168,
+      "unit": "rating rows",
+      "reason": "Require the approved shape and valid ratings from distinct raters on each story."
+    }
+  ],
+  "source_sha256": "ef59054d27fa32def06cfdc57243b1dd09c7e71f40b6d9d43fecfbf60e59026b",
+  "source_hashes_declared_before_run": [],
+  "source_hash_status": "recorded local fingerprint",
+  "source_record_sha256": "22177dca01df61b22e9656ce8e72fddb2e52dfb11a9aaddfcb5c56bb217f904a",
+  "columns_omitted_at_import": [
+    "Prompt",
+    "Human",
+    "Story",
+    "Relevance",
+    "Coherence",
+    "Empathy",
+    "Engagement",
+    "Complexity",
+    "Assignment ID",
+    "Work time in seconds",
+    "Name"
+  ],
+  "missing_values": {
+    "item_id": 0,
+    "group": 0,
+    "rating": 0,
+    "rater_id": 0
+  },
+  "counts": {
+    "rows": 3168,
+    "stories": 1056,
+    "groups": 11,
+    "raters": 22,
+    "story_counts_per_group_frequency": {
+      "96": 11
+    },
+    "ratings_per_story_frequency": {
+      "3": 1056
+    },
+    "valid_rating_range": [
+      1.0,
+      5.0
+    ],
+    "invalid_rating_rows": 0,
+    "duplicate_story_rater_rows": 0,
+    "stories_with_inconsistent_groups": 0,
+    "stories_per_group": {
+      "BertGeneration": 96,
+      "CTRL": 96,
+      "Fusion": 96,
+      "GPT": 96,
+      "GPT-2": 96,
+      "GPT-2 (tag)": 96,
+      "HINT": 96,
+      "Human": 96,
+      "RoBERTa": 96,
+      "TD-VAE": 96,
+      "XLNet": 96
+    }
+  },
+  "source_sha256_after_read": "ef59054d27fa32def06cfdc57243b1dd09c7e71f40b6d9d43fecfbf60e59026b",
+  "output": {
+    "path": "data/derived/hanna_long.csv",
+    "sha256": "879e09c83cd0b9d5fe9a95e3cc9a6a7364b3e049b9c1486c91eb6b69d184f220"
+  },
+  "status": "passed"
+}

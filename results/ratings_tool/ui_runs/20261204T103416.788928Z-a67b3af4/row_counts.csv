@@ -1,0 +1,19 @@
+step,before,after,unit,reason,item_group,excluded_items,rater_group,reference_rater_group
+Rater exclusions,16,16,rating rows,Apply configured rater exclusions.,,,,
+Missing ratings,16,16,rating rows,Keep rows with a recorded rating.,,,,
+Panel 1,16,8,rating rows,Use the retained ratings for this rater group.,,,,
+Item aggregation,8,4,rows,Summarize ratings within items for equal item weights.,,,,
+Descriptive group 1,4,2,item rows,Summarize this item group within the panel.,,,,
+Descriptive group 2,4,2,item rows,Summarize this item group within the panel.,,,,
+Agreement eligibility,4,4,items,Use items with at least two actual raters for pairwise agreement.,,,,
+Panel 2,16,8,rating rows,Use the retained ratings for this rater group.,,,,
+Item aggregation,8,4,rows,Summarize ratings within items for equal item weights.,,,,
+Descriptive group 1,4,2,item rows,Summarize this item group within the panel.,,,,
+Descriptive group 2,4,2,item rows,Summarize this item group within the panel.,,,,
+Agreement eligibility,4,4,items,Use items with at least two actual raters for pairwise agreement.,,,,
+"Interaction global coverage, group 1",2,2,items,Count items excluded because only one rater group rated them.,ai,0,,
+"Interaction global coverage, group 2",2,2,items,Count items excluded because only one rater group rated them.,human,0,,
+"Interaction comparison coverage, group 1",2,2,items,Require the same items in both comparison panels.,ai,0,beta,alpha
+"Interaction comparison coverage, group 2",2,2,items,Require the same items in both comparison panels.,human,0,beta,alpha
+Interaction matched summaries,8,8,item-summary rows,Use the same items in both panels.,,,,
+Interaction fit eligibility,8,8,item-summary rows,Fit the baseline and groups with at least two matched items.,,,,

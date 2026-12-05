@@ -1,0 +1,23 @@
+{
+  "columns": {
+    "item_id": "item_id",
+    "group": "group",
+    "rating": "rating",
+    "rater_id": "rater_id",
+    "rater_group": "rater_group"
+  },
+  "baseline_group": "human",
+  "aggregation": {
+    "alpha": "mean",
+    "beta": "mean"
+  },
+  "rating_scale": {
+    "min": 1.0,
+    "max": 5.0
+  },
+  "exclude_rater_ids": [
+    "synthetic_exclusion_marker_3"
+  ],
+  "input_csv": "data/derived/ui_uploads/873ba52745c4fb0ffee68c55d824e8e8ddfdd9228aa9ef73dad9c2d09e083b52.csv",
+  "output_folder": "results/ratings_tool/ui_runs/20261204T103416.788928Z-a67b3af4"
+}

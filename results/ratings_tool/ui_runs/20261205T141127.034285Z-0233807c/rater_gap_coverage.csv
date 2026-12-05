@@ -1,0 +1,11 @@
+rater_group,group,baseline_group,minimum,candidate_raters,qualified_raters,excluded_raters,reason
+crowd,BertGeneration,Human,5,22,6,16,Require the minimum retained rating count in both item groups.
+crowd,CTRL,Human,5,22,6,16,Require the minimum retained rating count in both item groups.
+crowd,Fusion,Human,5,22,6,16,Require the minimum retained rating count in both item groups.
+crowd,GPT,Human,5,22,6,16,Require the minimum retained rating count in both item groups.
+crowd,GPT-2,Human,5,22,7,15,Require the minimum retained rating count in both item groups.
+crowd,GPT-2 (tag),Human,5,22,7,15,Require the minimum retained rating count in both item groups.
+crowd,HINT,Human,5,22,6,16,Require the minimum retained rating count in both item groups.
+crowd,RoBERTa,Human,5,22,5,17,Require the minimum retained rating count in both item groups.
+crowd,TD-VAE,Human,5,22,6,16,Require the minimum retained rating count in both item groups.
+crowd,XLNet,Human,5,22,6,16,Require the minimum retained rating count in both item groups.

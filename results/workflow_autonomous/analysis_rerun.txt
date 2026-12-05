@@ -1,0 +1,15 @@
+All five curated hashes and five original source hashes verified locally.
+Autometrics ID intersection  431 -> 273. Keep shared story IDs
+Non-expert ID intersection  273 -> 273. Keep shared story IDs
+Filtered non-expert pool  1365 -> 1365. Retain ratings for shared story IDs
+Expert test account removal  1078 -> 1030. Apply the frozen repository test-account exclusion
+Expert missing creativity removal  1030 -> 958. Remove blank or literal NULL creativity
+Expert ID mapping  958 -> 958. Attach one external ID per row using the validated mapping
+Cleaned expert pool  958 -> 546. Retain ratings for shared story IDs
+Source story pool  479 -> 273. Attach actual origins for the shared story IDs
+expert human descriptive subset  273 -> 132. Summarize one story-level outcome per story of the specified actual origin
+expert AI descriptive subset  273 -> 141. Summarize one story-level outcome per story of the specified actual origin
+non_expert human descriptive subset  273 -> 132. Summarize one story-level outcome per story of the specified actual origin
+non_expert AI descriptive subset  273 -> 141. Summarize one story-level outcome per story of the specified actual origin
+Saved aggregate tables and run manifest.
+All four CSV hashes and the run manifest reproduced.

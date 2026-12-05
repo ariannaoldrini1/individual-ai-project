@@ -1,0 +1,27 @@
+Documentation update verification — 1 December 2026
+
+Updated deliverables were prepared from the user-attached project-document copies. No attached source/input files were edited.
+The attached first_report_checks.csv contained 21 data entries before editing. The delivered CSV has 27 entries: the original 21 entries are unchanged and six dated entries were appended.
+The existing dataset_audit.txt, data README, and mistakes.md content is preserved verbatim as the prefix; dated addenda were appended. The plan, decisions log, and submission checklist include current-status sections and preserve the prior text as a historical record.
+The research question wording is unchanged. Story 11 is recorded as cleaned [3, 2], mean 2.5; completed-status arithmetic [3, 3, 2], mean 2.666667, is explicitly not treated as the cleaned reference.
+No scoring, sample selection, human-reference table creation, data cleaning, or analytical-script change was performed.
+
+SHA-256 before/after for supplied protected inputs (all match):
+upload/train-00000-of-00001(1).parquet: 364aed74294510697084bda4e171773d1e42f3e9402f01e051832236c102e65a
+upload/creative-story-gen-main(1).zip: 54f74bde894cfc8080c4b184f5ef924a4bb020e71c062ec3b87c0040a80a7382
+upload/creative-story-gen-main(2).zip: 54f74bde894cfc8080c4b184f5ef924a4bb020e71c062ec3b87c0040a80a7382
+upload/audit_export.csv: d5b35e949291be81feefba22ff603f8651b52864f66ca11c105381b093558e63
+upload/Personal_ratings_15(3): 558bb9224972e9b291d0ecde17ffffd0fb4a35959c6477ce4edf1aa68f579e59
+upload/audit_dataset.py: b61aac5443b8141a57c72d53c0010d4638beef7f568254c9e8d5211e80d2f4ab
+upload/check_four_records.py: 96808d9d8824414c338b85346af8a26f26cd480c1245691eb6d095f8d630cf6a
+upload/AGENTS.md: 1073c738dd1f54e23c94e8770f7ab864271228b3ad8bda3868a34c6649c36d39
+upload/plan.md: 85c2a4d7f7a9d14eedc3840505447b93d248e7730d9e5fc4f23bc52a2d304412
+upload/decisions.md: dff517dee1b042dc82cc36af0cecfc14afa0d175b08484f827806c5328aad4b1
+upload/submission_requirements.md: b923b8b28e677cf7953f044da3844d6f46d6cbf66caf45415f69eddbed5b7113
+upload/README.md: f275016dfe364c5351a9bb1849065b5c06eb24ad1e9b1e939b465a3993b85a93
+upload/mistakes.md: aee743d38d9d15790455feaf9f4fb30db475b736cbb5c9479ea17a9379b0c560
+upload/dataset_audit.txt: e1c421a0e03f7f3520675a3cd3ef71b16cc562a96115d22ac11e063a498a9baf
+upload/first_report_checks.csv: dd83815c2f643415dc87c9efe4a36e0f31ee4ed67321e6df44e2c364dc3eadc0
+
+Scope note: hashes cover the attached Parquet, repository ZIP copies, audit export, personal-ratings attachment, audit scripts, instructions, and original documentation copies available in this chat. They do not prove the bytes in Arianna’s separate Windows C: project folder; the updated documents must be copied there by Arianna or Codex with access to that folder.
+Full raw non-expert reconciliation remains incomplete because the exact pinned raw_non_expert_data.csv is unavailable.

@@ -1,0 +1,15 @@
+Date: 2026-12-01
+Files used: filtered_non_expert_data.csv and raw_expert_data.csv
+All checks matched: 1,365 NE rows and 1,078 EX rows; 273 stories (132 human, 141 AI), each with two cleaned expert ratings; story 11 expert mean 2.5. Human, AI, and AI minus human respectively: experts 3.606, 2.376, −1.230; non-experts 2.455, 3.645, +1.191. Differences use unrounded means.
+
+Original headline checks above
+computed by Arianna
+
+HC3 verification, 1 December 2026
+Arianna calculated the following results from the 273 story-level scores in Arianna’s workbook. The AI indicator sums to 141, leaving 132 human-written stories.
+
+Experts: AI − human = −1.230 points, HC3 SE = 0.083, 95% CI [−1.392, −1.068], R² = 0.457.
+Non-experts: AI − human = +1.191 points, HC3 SE = 0.094, 95% CI [1.007, 1.374], R² = 0.375.
+Both slopes equal the corresponding differences in unrounded group means within numerical precision. All reported figures match to three decimal places.
+
+With an intercept and a 0/1 origin predictor, each story’s residual is its score minus its group mean, and its leverage is 1/n for a group of n stories. HC3 weights each squared residual by 1/(1 − 1/n)², so each group contributes its sample variance divided by (n − 1) to the slope variance, and the HC3 standard error is the square root of the sum of those two contributions.

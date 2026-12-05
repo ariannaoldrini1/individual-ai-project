@@ -1,0 +1,15 @@
+Gemini quota evidence - recorded 1 December 2026
+
+Dashboard check performer: Arianna. Source: Arianna's report in this project chat of her signed-in AI Studio usage-limit dashboards/screenshots. Codex has not independently opened or inspected those screenshots or the account in this update. No local screenshot evidence-file path has been established.
+
+Arianna checked the signed-in AI Studio usage limits. The Gemini 3.5 Flash-Lite dashboard shows 20 RPM, 200,000 TPM, and 500 RPD. The Gemini 3.6 Flash dashboard shows 5 RPM, 200,000 TPM, and 20 RPD. The planned protocol needs 1,638 initial requests per model before retries, implying minimums of 4 days and 82 days respectively if the full daily quotas are available. The screenshots do not show billing tier or actual cost; leave those unresolved.
+
+Read-only arithmetic checked by Codex: 273 stories x 3 runs x 2 sequential responses (creativity, then authorship guess) = 1,638 requests per model. Python math.ceil(1638 / 500) = 4 and math.ceil(1638 / 20) = 82. The daily limits are the binding constraint for these optimistic day-count calculations. They represent daily quota allocations, not guaranteed runtime or fixed 24-hour durations from job start. They assume the whole daily allowance is available and used, without retries or additional consumption. Retries add requests and other constraints can extend the schedule.
+
+Limits vary by model and project. The reported daily quota resets at midnight Pacific; do not assume a midnight Europe/Rome reset. These limits are evidence reported by Arianna, not a guarantee of future quota availability or proof of free access. A dashboard listing is not a successful API authentication/inference test.
+
+Current status: quota-limit evidence received; account billing tier, free-versus-paid applicability and actual cost remain UNRESOLVED. The hosted setup is not cleared for scoring. Whether the 82-day minimum fits the submission deadline also remains unresolved. Arianna should inspect the relevant AI Studio/Cloud project's billing/free-tier status and applicable per-token charges, including output/thinking tokens, without sharing keys or personal account details in chat. No billing change is authorized.
+
+Stop condition retained: if paid access is required or quota/schedule is insufficient, report the constraint and stop before suggesting replacement models. No replacement is proposed here; no reduction of the 273-story pool is authorized.
+
+This update is documentation only. No account access, sign-in, model request, key creation, billing change, download/installation, reference-table creation, sample selection or scoring occurred. The previously blocked Codex account inspection was not retried. Later analysis workflows remain unfinished.

@@ -1,0 +1,51 @@
+Fresh session — notes
+Date: 3 December 2026
+Codex model (as displayed in the UI): GPT - 6.2 Sol medium
+
+1. Recording Wednesday's sessions (morning, before the fresh session)
+
+Codex recorded the guided and autonomous sessions in verification/first_report_checks.csv (37 → 39 data rows) and mistakes.md (entries a–f). In doing so it accidentally appended Markdown text to the CSV, then detected and removed it, and logged the error itself.
+My check: I opened mistakes.md and confirmed all earlier entries were intact and the six new entries were present and correctly attributed. I opened the CSV myself and confirmed it has one header and 39 data records (ending at row 40), the last two being the guided and autonomous records, every row with 12 columns and no stray Markdown lines.
+
+2. Setup of the fresh session
+
+New Codex chat, Build mode. Unlike the guided and autonomous runs, the prompt gave only the research question and the facts about the data (files, test account 106, "NULL" = missing, 1–5 scale), not the methods. Codex had to choose its own pool, aggregation, model and uncertainty measure, justify them, and only compare with results/human_ratings after saving its own conclusions. I only approved permissions and did not steer.
+
+3. Choices Codex made
+
+- Pool: the 273 stories rated by both groups (132 human, 141 AI). This is the same set as the earlier pool, reached by a different rule (it did not require autometric coverage).
+- Cleaning: verified the five input hashes, excluded the expert test account and then missing creativity, and checked for repeated ratings by the same rater on the same story (none changed).
+- Aggregation: averaged each group's ratings within each story (mean for both experts and non-experts), equal weight per story.
+- Uncertainty: 95% percentile bootstrap, 20,000 resamples of stories within each origin (seed 20261203), keeping each story's expert and non-expert scores together.
+- Extra analyses: a direct estimate of the difference between the expert and non-expert gaps; a sensitivity check using all 479 stories with expert ratings; the share of ratings scored 4 or 5.
+- Order: the recorded commands show it saved its conclusions before opening the earlier results.
+
+4. What changed and why
+
+- Experts: AI − human = −1.230 in both analyses.
+- Non-experts: +1.064 with the per-story mean (fresh) vs +1.191 with the per-story median (earlier). Same 273 stories; the difference comes only from mean vs median.
+- Uncertainty: bootstrap and HC3 standard errors are almost identical when the outcome is held fixed (expert 0.0822 vs 0.0827).
+- Difference between the two gaps: −2.294 (means), 95% bootstrap CI [−2.500, −2.086]; −2.421 with medians.
+- Expert sensitivity with all 479 stories: −1.282.
+Conclusion: the reversal between experts and non-experts holds under the same aggregation for both groups, and the two gaps clearly differ.
+
+5. Issues recorded
+
+Reviewing the fresh-session log, two issues came up:
+- Codex read a file outside the project (a Codex plugin SKILL.md), against AGENTS.md's "work only within this project".
+- The log names the model only as "GPT-6", while the UI showed GPT - 6.2 Sol medium.
+Codex had itself logged two further issues:
+- It displayed check names that referred to an individual story, against the aggregates-only rule.
+- Its comparison script failed on an integer-versus-float type mismatch; it fixed the check and reran it. (Same family of bug as the autonomous verifier crash on Wednesday.)
+I confirmed all four against the transcript and log.
+
+6. My Excel check
+
+Non-expert per-story mean instead of median: human 2.559, AI 3.623, AI − human +1.064, HC3 SE 0.077, 95% CI [0.912, 1.215], R² 0.413.
+Difference between the expert and non-expert gaps: −2.294 (non-expert means), −2.421 (medians).
+All match the fresh session's results (results/workflow_fresh/) to three decimals. The bootstrap intervals were not checked in Excel.
+Evidence: verification/arianna_headline_check_robustness.png.
+
+7. Correction to earlier notes
+
+In the guided-session notes I had recorded that an expert-only analysis could use 431 stories; the correct number is 479. I corrected in verification/guided_session_intervention_notes_2026_12_02.txt.

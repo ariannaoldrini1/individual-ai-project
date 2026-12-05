@@ -1,0 +1,4 @@
+rater_group,n_items,actual_raters,pair_comparisons,exact_match_percent,mean_absolute_difference,status
+alpha,7,2,7,0,1.5714285714285714,ok
+beta,6,2,6,0,1.6666666666666667,ok
+gamma,7,2,7,0,1.8571428571428572,ok

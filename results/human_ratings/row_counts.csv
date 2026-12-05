@@ -1,0 +1,14 @@
+step,before,after,unit,reason
+documented overlap,273,273,stories,filtered nonexpert IDs shared with autometric IDs
+autometric overlap diagnostic,431,273,records,check DSI on target IDs; no DSI-based new exclusions
+expert test-account exclusion,1078,1030,records,documented source test-account rule
+expert missing-creativity exclusion,1030,958,records,repository rule excludes missing/NULL creativity; not a completed-status rule
+expert ID mapping,958,958,records,one-to-one source story mapping; retain all cleaned records
+expert target-pool selection,958,546,records,retain the approved shared IDs
+nonexpert target-pool selection,1365,1365,records,retain the approved shared IDs
+join story rating summaries,273,273,stories,one expert mean and one nonexpert median for each shared story
+attach actual origins,273,273,stories,source human/AI origin; never use authorship guesses
+descriptive group expert_mean/human,273,132,stories,report the two actual-origin groups without changing eligibility
+descriptive group expert_mean/ai,273,141,stories,report the two actual-origin groups without changing eligibility
+descriptive group nonexpert_median/human,273,132,stories,report the two actual-origin groups without changing eligibility
+descriptive group nonexpert_median/ai,273,141,stories,report the two actual-origin groups without changing eligibility

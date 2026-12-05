@@ -1,0 +1,215 @@
+# Data directory
+
+This file describes data locations and handling rules.
+
+- `raw/`: original source data; never modify its contents.
+- `derived/`: processed datasets produced by documented scripts.
+
+## Intended source and provenance status
+
+- Intended dataset identifier: `mismayil/creative_story_generation_dataset`.
+- The user reported copying the original dataset files into `data/raw/`.
+- Download date: unknown; not supplied by the user.
+- Dataset revision or commit: unknown; not supplied by the user.
+- Provenance status: unverified. The local files have not yet been confirmed to match the intended dataset. The filename and local checksum alone do not establish their source, revision, or authenticity.
+
+## Raw file inventory
+
+Inventory recorded on 2026-11-12. Paths below are relative to `data/raw/`; sizes are in bytes. SHA-256 checksums were computed by reading file bytes with PowerShell `Get-FileHash -Algorithm SHA256`. Dataset contents were not displayed, parsed, or analysed, and raw files were not modified.
+
+| Filename | Size (bytes) | SHA-256 |
+| --- | ---: | --- |
+| `train-00000-of-00001.parquet` | 169734 | `364aed74294510697084bda4e171773d1e42f3e9402f01e051832236c102e65a` |
+
+No data cleaning, rating calculations, or AI scoring has been performed.
+
+## Audit and provenance note — recorded on 24 November 2026
+
+### Direct Parquet aggregate verification by the user
+
+The user ran a direct aggregate check of the original Parquet. Its results matched the corrected CSV aggregate counts:
+
+- Total rows: 479.
+- Expert creativity lists: 455 of length 2 and 24 of length 3.
+- Non-expert creativity lists: 79 empty and 400 non-empty.
+- Non-empty non-expert lists: 306 of length 5, 78 of length 1–4, and 16 of length 21–27.
+- Stories with both creativity lists non-empty: 400.
+
+The screenshot of this check is attached in ChatGPT but is not saved in the project. Its project evidence path is pending. The producing command or script identifier remains to be documented.
+
+### Source reconciliation from Codex's repository inspection
+
+The following source-reconciliation findings are recorded separately from the user's direct Parquet check. The user performed a source-file audit on 24 November 2026 using the public repository files, as recorded below. The original PowerShell command and saved output remain unavailable; the checked source-pool findings have now been reproduced by the Codex-run Python audit documented below.
+
+- The released Parquet's author labels match the repository's human/AI source labels. These describe actual origin, not raters' authorship guesses.
+- Raw non-expert data contain 2,160 ratings across 400 stories.
+- `human_eval/filtered_non_expert_data.csv` contains 1,365 ratings across 273 stories: five ratings per story.
+- All 273 stories are in the 431-story valid set and are shared with `human_eval/autometric_data.csv`.
+- Repository expert cleaning removes test-rater records and records with missing expert creativity values. This leaves two cleaned expert creativity ratings per story in the comparison pool, as verified in the user's source-file audit below; completeness across other rating dimensions was not established.
+- The approved pool contains 132 human-written and 141 AI-written stories. `yi-large` is not represented in this pool.
+- The paper reports 480 collected stories and 60 models, while the release contains 479 rows and 61 distinct non-human author labels. These differences remain unresolved.
+
+Source references:
+- Dataset card: https://huggingface.co/datasets/mismayil/creative_story_generation_dataset
+- Paper: https://arxiv.org/abs/2411.02316 — Methods, "Story Generation Data Collection" and "Story Evaluation by Judges".
+- Repository: https://github.com/mismayil/creative-story-gen — README and the `human_eval` files named above.
+
+The source revision, checksums, script, and command/output for the reproduced source-pool checks are recorded in `data/source/creative-story-gen/manifest.json`, `scripts/audit_source_pool.py`, and `verification/source_pool_audit.txt`. Provenance and evidence for other reconciliation findings remain separate from these reproduced checks. No new filtering, merging, dropping, or raw-data modification was performed for this documentation update.
+
+## User review of the rating-cleaning script — recorded on 24 November 2026
+
+The user reviewed `human_eval/analysis/csg-human-eval-datacleaning.R`. This note qualifies the earlier source-reconciliation statement about expert cleaning without changing the reported comparison-pool counts.
+
+The script excludes test account 106 (lines 22–23) and filters missing expert creativity values (lines 24–25): it removes the literal string `"NULL"`, and actual `NA` creativity values also fail the filter. It converts the other expert scores to numeric values without subsequently filtering their missing values (lines 30–35).
+
+These steps do not establish complete scores across all dimensions or two complete expert ratings per story. Assigning two expert labels and reshaping the data (lines 27 and 39–48) does not verify those properties.
+
+The non-expert preparation creates five rater slots but does not establish the 273-story pool counts (lines 52–87). Counts and membership require evidence from the relevant data files, including `human_eval/filtered_non_expert_data.csv` and `human_eval/autometric_data.csv`, rather than this script alone.
+
+The previously reported 273-story pool, 1,365 non-expert ratings, 132 human-written stories, and 141 AI-written stories remain recorded as data-file audit findings, separate from what this script itself verifies. The reported five non-expert ratings and two cleaned expert ratings per pool story likewise require data-file evidence. The script review alone did not establish these counts; the user performed the separate source-file audit recorded below on 24 November 2026.
+
+## User review of the rating-analysis script — recorded on 24 November 2026
+
+The user reviewed `human_eval/analysis/csg-human-eval-analysis.R`. The following findings describe the script's operations, separately from the data-file audit findings recorded above.
+
+- The script loads `filtered_non_expert_data.csv` (line 14).
+- It calculates non-expert creativity medians by story while ignoring missing values (`median(creativity, na.rm = TRUE)`, lines 61–73).
+- It calculates expert means while ignoring missing values (`na.rm = TRUE`, lines 21–33). This does not require both expert scores to be present.
+- It does not validate the reported 1,365-rating count or five-ratings-per-story count. The rating-count calculation is commented out (lines 78–81).
+- It does not explicitly create or verify a shared 273-story analysis set. Expert summaries are joined to story information and autometrics and filtered for non-missing `dsi` (lines 34–37); non-expert summaries are left-joined to story information and autometrics without an equivalent filter or an explicit shared-set check (lines 74–76).
+- The non-expert accuracy denominator at line 124 is hardcoded as `116+16+36+105`, totaling 273. It is not a computed validation of the number of stories in the input or analysis set.
+
+The paper's non-expert creativity summary is a median. This project proposes human means as a design choice; that choice is not an exact replication of the paper's non-expert summary method. The script's use of expert means does not change this distinction.
+
+The existing audit counts are preserved as reported data-file audit findings. The script findings above do not independently validate those counts or pool membership. The user performed the separate source-file audit recorded below on 24 November 2026; the checked source-pool findings were subsequently reproduced by Codex using the saved Python audit documented below.
+
+## User source-file audit — performed on 24 November 2026
+
+The user performed this source-file audit on 24 November 2026 using the public repository files at https://github.com/mismayil/creative-story-gen. These are the user's reported data-file audit findings, distinct from the script-review findings above; this documentation update does not represent an independent rerun by Codex.
+
+### Story-ID overlap and actual origin
+
+Using `story_ext_id`, the audit found:
+
+- `human_eval/filtered_non_expert_data.csv`: 273 unique stories.
+- `human_eval/autometric_data.csv`: 431 unique stories.
+- Shared story IDs: 273.
+- Story IDs only in the filtered non-expert file: 0.
+- Story IDs only in the autometric file: 158.
+
+For the shared IDs, actual origins from `story_author`, cross-checked against the source story table, were 132 human and 141 AI. There were no missing or other origins and no origin or ID-mapping disagreements. Authorship guesses were not used as origin labels.
+
+### Creativity-rating completeness and expert cleaning
+
+All 273 shared stories had five non-expert creativity records from five distinct raters and two cleaned expert creativity records from two distinct raters. Restricting the filtered non-expert file to shared IDs retained all 1,365 records. No missing or nonnumeric creativity scores were found in either group for the shared stories. Creativity completeness was checked; completeness across other rating dimensions was not established.
+
+The expert cleaning counts reported in the user's audit were:
+
+| Step | Records before | Records after | Reason |
+| --- | ---: | ---: | --- |
+| Exclude test account 106 | 1,078 | 1,030 | Repository expert-cleaning rule |
+| Filter missing expert creativity | 1,030 | 958 | Repository expert-cleaning rule |
+| Restrict cleaned expert records to the 273 shared stories | 958 | 546 | Retain only the shared story IDs |
+
+### Repository files and columns used
+
+| Repository filename | Columns used |
+| --- | --- |
+| `human_eval/filtered_non_expert_data.csv` | `story_ext_id`, `story_id`, `story_author`, `user_id`, `eval_id`, `creativity` |
+| `human_eval/autometric_data.csv` | `story_ext_id` |
+| `human_eval/story_data.csv` | `story_ext_id`, `story_author` |
+| `human_eval/story_id_data.csv` | `story_id`, `story_ext_id` |
+| `human_eval/raw_expert_data.csv` | `story_id`, `user_id`, `eval_id`, `creativity` |
+
+Expert exclusions followed `human_eval/analysis/csg-human-eval-datacleaning.R`, lines 22–25. The ID-mapping file linked expert `story_id` values to `story_ext_id`; actual origin came from `story_author`, not the expert `author` or non-expert `pred_author` guess fields.
+
+### Reproducibility status
+
+The original calculation was done in memory with PowerShell. Its exact command and saved output remain unavailable. The saved Python audit below is the reproducible replacement for its checked source-pool findings; this replacement was run by Codex, not independently recomputed by the user.
+
+## Codex-run reproducible source-pool audit — recorded on 24 November 2026
+
+Codex reproduced the source-pool audit using `scripts/audit_source_pool.py` and the five pinned CSVs under `data/source/creative-story-gen/human_eval/`. The script verified all five CSV SHA-256 checksums against `data/source/creative-story-gen/manifest.json` before parsing the data and verified the manifest's repository and commit `e0a187cd9a54c7a7772ace4c655526efd23bacea`.
+
+The exact command and aggregate output are saved in `verification/source_pool_audit.txt`. The run exited with code 0, and all implemented checks passed. This is a Codex-run reproducible audit, not an independent recomputation by the user. It replaces the unavailable in-memory PowerShell command for the source-pool checks listed here.
+
+The saved output establishes:
+
+- Story-ID overlap: 273 unique stories in `filtered_non_expert_data.csv`, 431 in `autometric_data.csv`, 273 shared, 0 filtered-only, and 158 autometric-only.
+- Actual origins for shared IDs: 132 human and 141 AI, using `story_author`, with no missing or other origins.
+- ID/origin mapping: no non-expert ID-mapping disagreements, no non-expert/source-origin disagreements, and no cleaned expert records without an ID mapping. Shared-ID selection retained 273 mapping rows and 273 source-origin rows from 479 rows in each table.
+- Non-expert creativity: all 273 shared stories have five records from five distinct raters, totaling 1,365 records; shared-ID selection retained all 1,365 records.
+- Expert creativity: excluding test account 106 reduced 1,078 records to 1,030; filtering missing or literal `NULL` creativity reduced 1,030 to 958; ID mapping retained all 958; selecting the shared IDs retained 546. All 273 shared stories have two cleaned records from two distinct raters.
+- Creativity completeness: no missing or nonnumeric creativity scores in either shared rating group; no blank rater or evaluation IDs or duplicate evaluation-ID groups. All 273 shared stories have both rating groups.
+
+These checks do not establish completeness across other rating dimensions. They do not verify the released Parquet aggregates or its author-label match, the raw non-expert 2,160-rating/400-story totals, the `yi-large` exclusion, or the paper/release story and model-count discrepancies. Other README findings retain their separate evidence status. The script did not modify input data or notes.
+
+
+## Current verification status - recorded 30 November 2026
+
+This entry updates the evidence status of earlier dated notes while preserving history. Project folder: `my-analysis`. Earlier statements that no rating calculations had occurred describe that earlier stage; the new calculations are audit diagnostics only. No final analytical results or human-reference tables were created. `plan.md` and the research question are unchanged.
+
+### Attributed checks and pool distinction
+
+Arianna reports completing a PowerShell/PyArrow metadata check: file row count 479 and summed row-group counts 479. Both use PyArrow metadata, not independent parsers. The screenshot was supplied in ChatGPT; no local evidence-file path is established.
+
+The existing assistant-run `scripts/audit_dataset.py` and `verification/dataset_audit.txt` establish 479 rows and 14 columns, exact agreement for all 479 IDs, story texts, item IDs and binary origins with pinned source files, and no duplicate records/texts, missing scalar fields or malformed rating lists. Expert ratings differ for 48 stories per numeric dimension against all 1,078 source records but match the 982 completed-status records exactly. Raw model names versus binary human/AI labels are different representations; authorship guesses are not origin labels.
+
+The approved 273-story pool remains distinct from the 479-row raw release. The 206 raw IDs outside the pool are not newly excluded. No additional exclusions or final scoring sample were chosen, and no AI scoring was run.
+
+### Arianna's completed source-CSV spot-check
+
+Arianna personally checked these three AI-origin records in `story_id_data.csv`, `raw_expert_data.csv`, and `filtered_non_expert_data.csv`. This is her source-CSV check, not her direct Parquet inspection. She reports that all six lists matched the previously reported table.
+
+| External ID | Internal story_id | Cue set | Origin | Completed expert n / sum / mean | Filtered non-expert n / sum / mean |
+| --- | ---: | --- | --- | --- | --- |
+| 73d9ee812266 | 136 | petrol-diesel-pump | AI | 2 / 5 / 2.5 | 5 / 21 / 4.2 |
+| b65a1a3c906d | 11 | organ-empire-comply | AI | 3 / 8 / 2.666667 | 5 / 22 / 4.4 |
+| 088ef61f5efa | 220 | petrol-diesel-pump | AI | 2 / 4 / 2.0 | 0 / 0 / undefined |
+
+For `b65a1a3c906d`, Arianna found a fourth expert row with status `started` and literal `NULL` creativity. The completed-status diagnostic is 4 -> 3 records, correctly leaving that row outside the comparison; this does not set a new eligibility rule. An empty non-expert list has sum 0 and undefined mean, not a mean of zero.
+
+### Assistant local Parquet follow-up; Arianna review pending
+
+The assistant ran `scripts/check_four_records.py` read-only using `.venv-my-analysis/Scripts/python.exe -B -I -X utf8 scripts/check_four_records.py`. Selection was 479 -> 4 rows solely for the four requested audit IDs. Output contains IDs, binary origins, counts, sums and means plus audit metadata, without story text or individual ratings. All three AI-record aggregates above matched the supplied CSV summaries.
+
+The human-origin record `R_8LtUJwc0nMwsLzG_Q1` has a proposed source mapping of `story_id 252`, cue set `petrol-diesel-pump`. The assistant's direct Parquet result is expert n=3, sum=12, mean=4.0; non-expert n=5, sum=17, mean=3.4, matching the supplied expected aggregates. Arianna has not yet confirmed this human-origin source check or her comparison of the Parquet output with the source CSVs. Both remain pending her review. Her proposed mapping and individual human-record values are not described as her completed verification. These audit examples are not a scoring sample.
+
+The command, checksums and output are appended to `verification/dataset_audit.txt`; statuses and attribution are in `verification/first_report_checks.csv`. The original audit report is preserved as a prefix. Its earlier no-means statement concerns the original audit run. Rerunning `audit_dataset.py` would overwrite the report, so preserve this addendum before a future rerun.
+
+### Scale, personal ratings and aggregation
+
+- Arianna reports that included human CSV creativity values range from 1 to 5. The new assistant check confirms observed min=1/max=5 in pinned `raw_expert_data.csv` (982 numeric, 96 missing, 0 invalid out of 1,078) and `filtered_non_expert_data.csv` (1,365 numeric, 0 missing/invalid). Diagnostic selections are 1,078 -> 982 and 1,365 -> 1,365, respectively, to summarize finite numeric values while reporting missing/invalid counts; no source records were changed. Observed ranges do not prove rubric endpoints or justify exclusions.
+- Repository `src/prompts.py` supplies the personal/LLM creativity anchors: 1 Very Uncreative; 2 Uncreative; 3 Undecided; 4 Creative; 5 Very Creative. Source: https://github.com/mismayil/creative-story-gen/blob/main/src/prompts.py . The wording was previously inspected by the assistant and is confirmed in Arianna's supplied findings; this prompt file is not among the five pinned local files. Arianna reports that the supplied ZIP lacks the human questionnaire/full human-rater instructions. Whether dataset human raters saw the same anchors remains unconfirmed.
+- Arianna reports 15 completed personal ratings using those anchors. `data/derived/Personal_ratings_15` remains extensionless and unchanged. Blinding/timing was not inferred from that file; confirmation requires Arianna's account or other evidence.
+- The professor's existing clarification in `submission_requirements.md` resolves the 200-label issue: about 10-15 random, blinded personal ratings before seeing scores for this project. No new approval or professor-reply date is inferred.
+- The source-paper method, from the existing repository analysis-code review, uses expert means and non-expert medians. The current plan specifies a mean of valid expert creativity ratings. The project's final aggregation details, especially any non-expert extension, remain unresolved pending review against the professor-approved plan; the audit means are not a design decision. See `decisions.md`; `plan.md` is unchanged.
+
+### Evidence and provenance limitations
+
+Arianna reports that earlier ChatGPT work compared `audit_export.csv` (a Parquet-derived export) and the supplied repository ZIP and found matching counts, sums, means and values for the three AI examples. This was separate assistant work, not rerun here and not Arianna's direct Parquet inspection. `data/derived/audit_export.csv` exists; its current checksum is in the audit addendum. No repository ZIP was found in the project. Neither the export nor an unavailable ZIP is established as the pinned snapshot. Only the five manifest-listed source CSVs have that local pinned status; checksums were verified before the new CSV summaries. Full raw non-expert reconciliation remains incomplete because exact pinned `raw_non_expert_data.csv` is absent. The remote HuggingFace release revision and previously recorded paper/release count discrepancies remain unresolved.
+
+### Raw Parquet column meanings
+
+| Columns | Meaning / units |
+| --- | --- |
+| `id` | External story identifier; source `story_ext_id`; not a rater ID. |
+| `item_id` | Cue-set identifier; source `story_item_id`; four cue sets in the release. |
+| `author` | Actual origin/model label; binary origin used only for the audit comparison. |
+| `story` | Story text; not displayed by these checks. |
+| `expert_creativity`, `non_expert_creativity` | Creativity rating lists; observed numeric range 1-5; human verbal anchors unconfirmed. |
+| `expert_originality`, `non_expert_originality` | Originality rating lists; no new rubric bounds established here. |
+| `expert_surprise`, `non_expert_surprise` | Surprise rating lists; no new rubric bounds established here. |
+| `expert_value`, `non_expert_value` | Released value rating lists; precise correspondence to source effectiveness wording requires rubric confirmation. |
+| `expert_author`, `non_expert_author` | Raters' authorship guesses; not actual origin labels. |
+
+
+## Arianna's personal-rating procedure confirmation - recorded 30 November 2026
+
+Source: Arianna's explicit confirmation in this project chat. Arianna confirms that Codex randomly selected the 15 stories and that she saw the stories before seeing any ratings. Her 15 personal ratings are complete and stored in `data/derived/Personal_ratings_15`. This records her account; it is not an inference from the ratings file. The extensionless file was neither renamed nor overwritten, and no personal rating values were read or displayed for this update.
+
+The saved `scripts/create_personal_rating_pack.py` documents sampling without replacement using `random.SystemRandom().sample(eligible, 15)`. The inspected script and project procedure notes do not supply a saved random seed for the original draw. The method is documented, but this update does not claim that the original selection can be reproduced or establish any unrecorded invocation arguments. The selection script was not rerun and no new stories were selected.
+
+These personal ratings remain separate from the dataset's expert and non-expert references. No personal ratings were substituted for those references or merged into a reference table. The human questionnaire remains unavailable; the dataset human raters' verbal anchors are still unconfirmed. Arianna's use of the previously documented personal/LLM scale does not establish that dataset human raters saw the same anchors.
+
+This confirmation supersedes the earlier statement that Arianna's account of random selection and viewing order was still needed. It also updates the historical not-yet-selected personal-pack status in `plan.md` without editing that file or changing the research question/design. The recorded professor clarification replacing the 200-item requirement remains unchanged. The exact confirmation is that story viewing preceded any rating viewing; no additional timing or concealment details are inferred.

@@ -1,0 +1,3 @@
+rater_group,n_items,actual_raters,pair_comparisons,exact_match_percent,mean_absolute_difference,status
+expert,273,2,273,37.362637362637365,0.82051282051282048,ok
+nonexpert,273,90,2730,28.717948717948723,1.0747252747252747,ok

@@ -1,0 +1,3 @@
+rater_group,reference_rater_group,group,candidate_items,matched_items,excluded_items
+expert,nonexpert,ai,5,5,0
+expert,nonexpert,human,5,5,0

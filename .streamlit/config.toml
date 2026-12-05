@@ -1,0 +1,10 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "localhost"
+
+[theme]
+base = "light"
+primaryColor = "#1F3A5F"
+font = "sans serif"

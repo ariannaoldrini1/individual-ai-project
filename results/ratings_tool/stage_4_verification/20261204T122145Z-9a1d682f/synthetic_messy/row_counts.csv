@@ -1,0 +1,34 @@
+step,before,after,unit,reason,item_group,excluded_items,rater_group,reference_rater_group
+Rater exclusions,46,46,rating rows,Apply configured rater exclusions.,,,,
+Missing ratings,46,43,rating rows,Keep rows with a recorded rating.,,,,
+Panel 1,43,15,rating rows,Use the retained ratings for this rater group.,,,,
+Item aggregation,15,8,rows,Summarize ratings within items for equal item weights.,,,,
+Descriptive group 1,8,3,item rows,Summarize this item group within the panel.,,,,
+Descriptive group 2,8,2,item rows,Summarize this item group within the panel.,,,,
+Descriptive group 3,8,3,item rows,Summarize this item group within the panel.,,,,
+Agreement eligibility,8,7,items,Use items with at least two actual raters for pairwise agreement.,,,,
+Panel 2,43,13,rating rows,Use the retained ratings for this rater group.,,,,
+Item aggregation,13,7,rows,Summarize ratings within items for equal item weights.,,,,
+Descriptive group 1,7,3,item rows,Summarize this item group within the panel.,,,,
+Descriptive group 2,7,1,item rows,Summarize this item group within the panel.,,,,
+Descriptive group 3,7,3,item rows,Summarize this item group within the panel.,,,,
+Agreement eligibility,7,6,items,Use items with at least two actual raters for pairwise agreement.,,,,
+Panel 3,43,15,rating rows,Use the retained ratings for this rater group.,,,,
+Item aggregation,15,8,rows,Summarize ratings within items for equal item weights.,,,,
+Descriptive group 1,8,3,item rows,Summarize this item group within the panel.,,,,
+Descriptive group 2,8,2,item rows,Summarize this item group within the panel.,,,,
+Descriptive group 3,8,3,item rows,Summarize this item group within the panel.,,,,
+Agreement eligibility,8,7,items,Use items with at least two actual raters for pairwise agreement.,,,,
+"Interaction global coverage, group 1",4,4,items,Count items excluded because only one rater group rated them.,base,0,,
+"Interaction global coverage, group 2",3,2,items,Count items excluded because only one rater group rated them.,rare,1,,
+"Interaction global coverage, group 3",4,4,items,Count items excluded because only one rater group rated them.,target,0,,
+"Interaction comparison coverage, group 1",4,2,items,Require the same items in both comparison panels.,base,2,beta,alpha
+"Interaction comparison coverage, group 2",2,1,items,Require the same items in both comparison panels.,rare,1,beta,alpha
+"Interaction comparison coverage, group 3",4,2,items,Require the same items in both comparison panels.,target,2,beta,alpha
+Interaction matched summaries,15,10,item-summary rows,Use the same items in both panels.,,,,
+Interaction fit eligibility,10,8,item-summary rows,Fit the baseline and groups with at least two matched items.,,,,
+"Interaction comparison coverage, group 1",4,2,items,Require the same items in both comparison panels.,base,2,gamma,alpha
+"Interaction comparison coverage, group 2",3,1,items,Require the same items in both comparison panels.,rare,2,gamma,alpha
+"Interaction comparison coverage, group 3",4,2,items,Require the same items in both comparison panels.,target,2,gamma,alpha
+Interaction matched summaries,16,10,item-summary rows,Use the same items in both panels.,,,,
+Interaction fit eligibility,10,8,item-summary rows,Fit the baseline and groups with at least two matched items.,,,,

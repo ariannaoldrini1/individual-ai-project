@@ -1,0 +1,52 @@
+{
+  "artifacts": {
+    "report/human_ratings_analysis.md": "dd441f962633edbebb2316f0188a69f6d53788ddfa410e1619dfb32d0db28910",
+    "results/human_ratings/descriptive_by_origin.csv": "8669c1aa6b2296d51e88395cfad112c1a8a1dea9d586cc77337d8eb518c310e1",
+    "results/human_ratings/input_checksums.csv": "64e20512e7a812e72c3ad6ed48c0fcc30c4545e86de5ca94e6cf85ef81c00e11",
+    "results/human_ratings/origin_differences.png": "87c8d9104cec715a1333398ac400748b303fa4ea3d4d7456171fb5d43e9008ed",
+    "results/human_ratings/rating_distributions.png": "5e196c4e506141ef0ba36d2c0e950343ace3a4e1e561a5f2fdebd4b2b560e613",
+    "results/human_ratings/regression_by_reference.csv": "46cc7939af3ad8a950ce531d756804b00ab604e55eb9210ec368f006e9454497",
+    "results/human_ratings/report_number_trace.csv": "76eb11f9145e1a823645371d23e631f2e27992b966a9c1d4247e25e21a392f46",
+    "results/human_ratings/row_counts.csv": "32779f2e9a0314826a8fb04208001eac8e314c8adaab21c93392b1964ed0979a",
+    "results/human_ratings/sanity_checks.csv": "21240cd9b2dd9c8598fad918ef79366409fb2b94f3c5b4f1b34d5a33c4fec460",
+    "results/human_ratings/within_group_agreement.csv": "7c0fcf627c4eaf95fe4c6cef42af505237e2c84fd180e02afbcc03fca94c2d51"
+  },
+  "command": "& .\\.venv-my-analysis\\Scripts\\python.exe -B -I -X utf8 .\\src\\01_analyze_human_ratings.py",
+  "inputs": [
+    {
+      "path": "data/source/creative-story-gen/human_eval/filtered_non_expert_data.csv",
+      "sha256": "540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82"
+    },
+    {
+      "path": "data/source/creative-story-gen/human_eval/autometric_data.csv",
+      "sha256": "8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443"
+    },
+    {
+      "path": "data/source/creative-story-gen/human_eval/story_data.csv",
+      "sha256": "2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c"
+    },
+    {
+      "path": "data/source/creative-story-gen/human_eval/story_id_data.csv",
+      "sha256": "ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce"
+    },
+    {
+      "path": "data/source/creative-story-gen/human_eval/raw_expert_data.csv",
+      "sha256": "8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c"
+    }
+  ],
+  "model_calls": 0,
+  "private_record_level_data_exported": false,
+  "producing_script": "src/01_analyze_human_ratings.py",
+  "python": "3.12.16",
+  "question": "Do expert and non-expert creativity ratings differ between human-written and AI-written stories?",
+  "script_sha256": "18b117bf2c9ffb4c5aabb070173152b5be80fa67035355a01a5e019659041378",
+  "source_commit": "e0a187cd9a54c7a7772ace4c655526efd23bacea",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "pyarrow": "26.0.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  }
+}

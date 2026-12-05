@@ -1,0 +1,72 @@
+{
+  "curation": "Selected columns only; these files have new hashes and are not byte-identical copies of the pinned CSVs. Provenance hashes identify original verified source bytes. No rows were removed.",
+  "files": [
+    {
+      "columns": [
+        "eval_id",
+        "user_id",
+        "story_id",
+        "story_ext_id",
+        "story_author",
+        "story_item_id",
+        "creativity"
+      ],
+      "original_source_sha256": "540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82",
+      "path": "inputs/filtered_non_expert_data.csv",
+      "records": 1365,
+      "sha256": "eb803c9a8c82329993ec5421e2ffed43520fcefc064b74c5b795d409e24973c3",
+      "source_path": "data/source/creative-story-gen/human_eval/filtered_non_expert_data.csv"
+    },
+    {
+      "columns": [
+        "story_ext_id",
+        "dsi"
+      ],
+      "original_source_sha256": "8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443",
+      "path": "inputs/autometric_data.csv",
+      "records": 431,
+      "sha256": "a2fe40c120d7c8b487b981d1d8fa158296b7be31062c3e4ddf7f2711e6c4be47",
+      "source_path": "data/source/creative-story-gen/human_eval/autometric_data.csv"
+    },
+    {
+      "columns": [
+        "story_ext_id",
+        "story_item_id",
+        "story_author"
+      ],
+      "original_source_sha256": "2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c",
+      "path": "inputs/story_data.csv",
+      "records": 479,
+      "sha256": "6de30ee61a4aa6467922bae591d8a682828e1e701d0a3fee2321c456d6a5b895",
+      "source_path": "data/source/creative-story-gen/human_eval/story_data.csv"
+    },
+    {
+      "columns": [
+        "story_id",
+        "story_ext_id",
+        "story_item_id",
+        "story_author"
+      ],
+      "original_source_sha256": "ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce",
+      "path": "inputs/story_id_data.csv",
+      "records": 479,
+      "sha256": "04cfa052aa750aa049bb1bbd9305fde2ee41b8e53993ec15fae3c54f5c98ae6f",
+      "source_path": "data/source/creative-story-gen/human_eval/story_id_data.csv"
+    },
+    {
+      "columns": [
+        "eval_id",
+        "user_id",
+        "story_id",
+        "status",
+        "creativity"
+      ],
+      "original_source_sha256": "8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c",
+      "path": "inputs/raw_expert_data.csv",
+      "records": 1078,
+      "sha256": "3ef00c62455e90e542d455ba79e20debe25debddc01f7396ec3ba50a89fe8c1c",
+      "source_path": "data/source/creative-story-gen/human_eval/raw_expert_data.csv"
+    }
+  ],
+  "source_commit": "e0a187cd9a54c7a7772ace4c655526efd23bacea"
+}

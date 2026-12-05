@@ -1,0 +1,26 @@
+Started: 03/12/2026
+Model used: GPT - 6.2 Sol medium
+
+Codex asked which items the stacked interaction model should use when rater groups only partly overlap. I chose "shared items only" (Codex's recommendation, which Claude agreed with), so the gap comparison isn't driven by different item sets, and asked for the excluded items to be reported and logged.
+
+Codex asked where to record mistakes during the build. I chose both mistakes.md (as AGENTS.md requires) and the build log, and asked it to tell me each time it adds an entry so I can check it.
+
+Plan reviewed. I approved it with two amendments to the synthetic test: no seed changes after seeing results (report misses instead), and a rating-generation design that keeps the known answers exact.
+
+Stage 1: test A passed; I compared all values with my Excel results and they match. Codex logged a validation mistake. I checked the mistakes.md entry and that the earlier entries are intact.
+Stage 1 mistake: key validation reused the rating column's missing-value codes, so a valid label was rejected. Detected by Codex; reproduced with a two-row input; fixed so blank keys still fail. Test A re-passed; outputs unchanged. I checked the mistakes.md entry.
+
+Stage 2: test B passed. Non-expert gap with means +1.0636, gap difference −2.2938; both match my Excel values (+1.064, −2.294). Item-clustered 95% CI [−2.499, −2.089] vs fresh-session bootstrap [−2.500, −2.086]: two different methods, nearly identical intervals. All 273 stories matched, none excluded. Codex clarified in mistakes.md that the rejected label was "NA" in a test input; I checked the entry.
+
+Stage 3: tests C, D and E passed. All six known values recovered (largest distance 1.39 SE; all six 95% intervals covered the truth; seed 20261203 unchanged). Messy data: 46 → 43 ratings after three missing scores were dropped; the singleton group kept its point estimate, and its HC3 interval and two under-matched interactions were skipped. Broken data: all three fixtures (out-of-range rating, duplicate rater–item pair, missing baseline) stopped with aggregate-only errors and no run folder. Codex logged a crash in its own test script (a generator passed where a list was needed); the ten saved Test D outputs were unaffected. This is the third time on this project that agent-written checking code crashed while the analysis code did not.
+
+My checks:
+
+I confirmed in the build log that the seed, rating formula and true values were recorded before the Test C results.
+I confirmed that results/ratings_tool/ contains no run folders for the broken fixtures; stage_3_verification/ contains only broken_validation.csv and known_answer_comparison.csv, and the error messages contain no IDs or individual ratings.
+Independent recomputation in Excel, without an agent: in the known-answer fixture's reference panel, Target A averaged 3.576214 and the baseline 3.000870 (300 ratings each), a difference of +0.575344, matching the tool's estimate of +0.575. This is the only Stage 3 check not performed by Codex.
+
+Build-log review: (1) the canonical config defaults the interaction reference to "expert" (alphabetical), while the means config uses "non-expert", so the two runs report the gap difference with opposite signs (+2.421 vs −2.294 for the same kind of quantity); to be fixed on 4 December by setting non-expert as the reference in the canonical config. (2) Matplotlib's font cache was written under results/ratings_tool/; to be excluded via .gitignore on 5 December. Both flagged by Claude while reviewing the build log; observations, not errors.
+
+Verification CSV display: in Excel some characters (−, ², ') appeared garbled; in Notepad they are correct, so the file is fine and only Excel's import misread the UTF-8 encoding.
+

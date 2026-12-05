@@ -1,0 +1,26 @@
+# Preserve exact bytes for published inputs and optional checksum-pinned raw inputs.
+/data/source/** -text
+/data/derived/** -text
+/data/raw/train-00000-of-00001.parquet -text
+/data/external/hanna/hanna_stories_annotations.csv -text
+
+# Saved runs, manifests and verification snapshots check files by SHA-256.
+/configs/** -text
+/results/** -text
+/src/** -text
+/verification/** -text
+
+# Additional paths named in the historical verification baselines.
+/AGENTS.md -text
+/README.md -text
+/pyproject.toml -text
+/uv.lock -text
+/references/** -text
+/report/.Rhistory -text
+/report/*_DRAFT.md -text
+/report/agent_error_reflection.md -text
+/report/human_ratings_analysis.md -text
+/scripts/audit_dataset.py -text
+/scripts/audit_source_pool.py -text
+/scripts/check_four_records.py -text
+/scripts/create_personal_rating_pack.py -text

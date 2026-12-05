@@ -1,0 +1,54 @@
+{
+  "provenance": {
+    "repository": "https://github.com/mismayil/creative-story-gen",
+    "commit": "e0a187cd9a54c7a7772ace4c655526efd23bacea",
+    "curated_manifest_sha256": "0f27a76cb918ca114bb5e2bc26b8750f9b04c71b121a8302bf0660e22883684b",
+    "source_manifest_sha256": "b264ee10795a245d06c0a35cf142bf065b7be8962e7d295dfaa34d1129d4681a",
+    "files": [
+      {
+        "path": "inputs/autometric_data.csv",
+        "curated_sha256": "a2fe40c120d7c8b487b981d1d8fa158296b7be31062c3e4ddf7f2711e6c4be47",
+        "original_sha256": "8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443",
+        "records": 431
+      },
+      {
+        "path": "inputs/filtered_non_expert_data.csv",
+        "curated_sha256": "eb803c9a8c82329993ec5421e2ffed43520fcefc064b74c5b795d409e24973c3",
+        "original_sha256": "540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82",
+        "records": 1365
+      },
+      {
+        "path": "inputs/raw_expert_data.csv",
+        "curated_sha256": "3ef00c62455e90e542d455ba79e20debe25debddc01f7396ec3ba50a89fe8c1c",
+        "original_sha256": "8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c",
+        "records": 1078
+      },
+      {
+        "path": "inputs/story_data.csv",
+        "curated_sha256": "6de30ee61a4aa6467922bae591d8a682828e1e701d0a3fee2321c456d6a5b895",
+        "original_sha256": "2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c",
+        "records": 479
+      },
+      {
+        "path": "inputs/story_id_data.csv",
+        "curated_sha256": "04cfa052aa750aa049bb1bbd9305fde2ee41b8e53993ec15fae3c54f5c98ae6f",
+        "original_sha256": "ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce",
+        "records": 479
+      }
+    ]
+  },
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  },
+  "script_sha256": "40fcab220fe48da1a09bc6283660d0e598e0d883aa0afb3d75845830ea3e4aed",
+  "output_sha256": {
+    "descriptive.csv": "2415e3035eebe7acc661e74b10fd6e524add2e31a694e2ad1a30883867495030",
+    "regressions.csv": "f89e8eef2fc327b4749c912a21c4a3201ef1025e4aaeaebce1cdebfee953be0e",
+    "agreement.csv": "06cbc5efbebd7ad4f3f6fcebe9d5687d7a3f235d1db2044f0be98afccf906378",
+    "row_counts.csv": "82298efca66fe6ce41c24a8aa9ebfb13d50a2c4dc1b214ce2e2398cb720c4371"
+  }
+}

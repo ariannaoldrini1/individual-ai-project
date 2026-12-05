@@ -1,0 +1,22 @@
+step,before,after,reason
+Expert test-account filter,1078,1030,Exclude test activity
+Expert creativity filter,1030,958,Require an observed creativity score
+Expert story-map join,958,958,Attach canonical external key and origin
+Expert rater-story aggregation,958,958,Give each judge one weight per story by averaging any repeat ratings
+Non-expert creativity filter,1365,1365,Require an observed creativity score
+Non-expert story-map join,1365,1365,Attach canonical external key and origin
+Non-expert rater-story aggregation,1365,1365,Give each judge one weight per story by averaging any repeat ratings
+Expert story aggregation,958,479,Average judges within each story and retain rating and judge counts
+Non-expert story aggregation,1365,273,Average judges within each story and retain rating and judge counts
+Shared-story join from Expert,479,273,Use stories with ratings from both groups for like-for-like contrasts
+Shared-story join from Non-expert,273,273,Use stories with ratings from both groups for like-for-like contrasts
+Shared stories / Expert / human,273,132,Stratify story summaries by origin
+Shared stories / Expert / AI,273,141,Stratify story summaries by origin
+All stories rated by group / Expert / human,479,236,Stratify story summaries by origin
+All stories rated by group / Expert / AI,479,243,Stratify story summaries by origin
+Shared stories / Non-expert / human,273,132,Stratify story summaries by origin
+Shared stories / Non-expert / AI,273,141,Stratify story summaries by origin
+All stories rated by group / Non-expert / human,273,132,Stratify story summaries by origin
+All stories rated by group / Non-expert / AI,273,141,Stratify story summaries by origin
+Expert shared rater-story join,958,546,Count distinct judges on the shared stories
+Non-expert shared rater-story join,1365,1365,Count distinct judges on the shared stories

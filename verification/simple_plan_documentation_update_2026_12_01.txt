@@ -1,0 +1,20 @@
+Simpler-plan documentation update - 1 December 2026
+Authority: Arianna approved documentation edits in this project chat. Performer: Codex.
+PASS approved research question retained verbatim; 273-story target pool, cleaned expert mean and story-11 raw-versus-cleaned distinction retained.
+PASS all prior bytes preserved: prior plan/decisions/submission/data notes as historical suffixes; audit report and CSV as unchanged prefixes.
+PASS CSV 27 -> 29 entries; reason: append design approval and unresolved account-status records; all 27 original entries unchanged and ordered, no entries dropped.
+PASS active methods checked against simple approved proposal; advanced methods remain only in superseded history.
+PASS origin/guess groups use distinct story counts; empty group means and required contrasts are not estimable.
+PASS 20 protected files unchanged by SHA-256, including raw/source/derived data, personal ratings, scripts/src, instructions, dependencies and mistakes history.
+No account access, sign-in, keys, billing changes, installations, downloads, prompts, sample selection, reference tables, scoring or audit rerun.
+Unresolved: Gemini account availability of both exact model IDs; region/data-use conditions; free/billing tier; RPM/TPM/daily quota; sufficiency and actual cost. No new account check performed. Prior sign-in access was blocked.
+Arianna should inspect her own signed-in AI Studio project. Stop and report paid-access requirements or insufficient quota before suggesting a replacement.
+Implementation validation, supervised guided session, separate clean autonomous session, fresh-session rerun and independent headline verification remain unfinished.
+Backup directory: verification/backups/simpler_plan_2026_12_01_20261201T113746Z
+Updated existing files:
+plan.md
+decisions.md
+submission_requirements.md
+data/README.md
+verification/dataset_audit.txt
+verification/first_report_checks.csv

@@ -1,0 +1,104 @@
+PASS A. Canonical descriptives, regressions, and agreement match the saved reference with absolute tolerance 1e-9. All seven canonical output hashes match the manifest.
+PASS B. Non-expert AI minus human +1.0636. Expert minus non-expert gap -2.293778.
+Item-clustered 95% CI [-2.498556, -2.089000]. Fresh-session story bootstrap 95% CI [-2.500, -2.086].
+Rater exclusions: 1800 -> 1800 rating rows. Apply configured rater exclusions.
+Missing ratings: 1800 -> 1800 rating rows. Keep rows with a recorded rating.
+Panel 1: 1800 -> 900 rating rows. Use the retained ratings for this rater group.
+Item aggregation: 900 -> 300 rows. Summarize ratings within items for equal item weights.
+Descriptive group 1: 300 -> 100 item rows. Summarize this item group within the panel.
+Descriptive group 2: 300 -> 100 item rows. Summarize this item group within the panel.
+Descriptive group 3: 300 -> 100 item rows. Summarize this item group within the panel.
+Agreement eligibility: 300 -> 300 items. Use items with at least two actual raters for pairwise agreement.
+Panel 2: 1800 -> 900 rating rows. Use the retained ratings for this rater group.
+Item aggregation: 900 -> 300 rows. Summarize ratings within items for equal item weights.
+Descriptive group 1: 300 -> 100 item rows. Summarize this item group within the panel.
+Descriptive group 2: 300 -> 100 item rows. Summarize this item group within the panel.
+Descriptive group 3: 300 -> 100 item rows. Summarize this item group within the panel.
+Agreement eligibility: 300 -> 300 items. Use items with at least two actual raters for pairwise agreement.
+Interaction global coverage, group 1: 100 -> 100 items. Count items excluded because only one rater group rated them.
+Interaction global coverage, group 2: 100 -> 100 items. Count items excluded because only one rater group rated them.
+Interaction global coverage, group 3: 100 -> 100 items. Count items excluded because only one rater group rated them.
+Interaction comparison coverage, group 1: 100 -> 100 items. Require the same items in both comparison panels.
+Interaction comparison coverage, group 2: 100 -> 100 items. Require the same items in both comparison panels.
+Interaction comparison coverage, group 3: 100 -> 100 items. Require the same items in both comparison panels.
+Interaction matched summaries: 600 -> 600 item-summary rows. Use the same items in both panels.
+Interaction fit eligibility: 600 -> 600 item-summary rows. Fit the baseline and groups with at least two matched items.
+Ratings analysis completed. Aggregate artifacts and manifest saved.
+Gap, reference, target_a: true +0.60, recovered +0.575344, 95% CI [+0.540626, +0.610061], covered, 1.392 SE from truth, 3-SE check pass.
+Gap, reference, target_b: true -0.50, recovered -0.513860, 95% CI [-0.551400, -0.476320], covered, 0.724 SE from truth, 3-SE check pass.
+Gap, focal, target_a: true +1.00, recovered +0.987463, 95% CI [+0.949844, +1.025081], covered, 0.653 SE from truth, 3-SE check pass.
+Gap, focal, target_b: true -0.80, recovered -0.801934, 95% CI [-0.840226, -0.763642], covered, 0.099 SE from truth, 3-SE check pass.
+Interaction, focal minus reference, target_a: true +0.40, recovered +0.412119, 95% CI [+0.387463, +0.436775], covered, 0.963 SE from truth, 3-SE check pass.
+Interaction, focal minus reference, target_b: true -0.30, recovered -0.288074, 95% CI [-0.313635, -0.262512], covered, 0.914 SE from truth, 3-SE check pass.
+Test C coverage: 6/6 true values in 95% intervals. Three-SE check: 6/6.
+PASS C.
+Rater exclusions: 46 -> 46 rating rows. Apply configured rater exclusions.
+Missing ratings: 46 -> 43 rating rows. Keep rows with a recorded rating.
+Panel 1: 43 -> 15 rating rows. Use the retained ratings for this rater group.
+Item aggregation: 15 -> 8 rows. Summarize ratings within items for equal item weights.
+Descriptive group 1: 8 -> 3 item rows. Summarize this item group within the panel.
+Descriptive group 2: 8 -> 2 item rows. Summarize this item group within the panel.
+Descriptive group 3: 8 -> 3 item rows. Summarize this item group within the panel.
+Agreement eligibility: 8 -> 7 items. Use items with at least two actual raters for pairwise agreement.
+Panel 2: 43 -> 13 rating rows. Use the retained ratings for this rater group.
+Item aggregation: 13 -> 7 rows. Summarize ratings within items for equal item weights.
+Descriptive group 1: 7 -> 3 item rows. Summarize this item group within the panel.
+Descriptive group 2: 7 -> 1 item rows. Summarize this item group within the panel.
+Descriptive group 3: 7 -> 3 item rows. Summarize this item group within the panel.
+Agreement eligibility: 7 -> 6 items. Use items with at least two actual raters for pairwise agreement.
+Panel 3: 43 -> 15 rating rows. Use the retained ratings for this rater group.
+Item aggregation: 15 -> 8 rows. Summarize ratings within items for equal item weights.
+Descriptive group 1: 8 -> 3 item rows. Summarize this item group within the panel.
+Descriptive group 2: 8 -> 2 item rows. Summarize this item group within the panel.
+Descriptive group 3: 8 -> 3 item rows. Summarize this item group within the panel.
+Agreement eligibility: 8 -> 7 items. Use items with at least two actual raters for pairwise agreement.
+Interaction global coverage, group 1: 4 -> 4 items. Count items excluded because only one rater group rated them.
+Interaction global coverage, group 2: 3 -> 2 items. Count items excluded because only one rater group rated them.
+Interaction global coverage, group 3: 4 -> 4 items. Count items excluded because only one rater group rated them.
+Interaction comparison coverage, group 1: 4 -> 2 items. Require the same items in both comparison panels.
+Interaction comparison coverage, group 2: 2 -> 1 items. Require the same items in both comparison panels.
+Interaction comparison coverage, group 3: 4 -> 2 items. Require the same items in both comparison panels.
+Interaction matched summaries: 15 -> 10 item-summary rows. Use the same items in both panels.
+Interaction fit eligibility: 10 -> 8 item-summary rows. Fit the baseline and groups with at least two matched items.
+Interaction comparison coverage, group 1: 4 -> 2 items. Require the same items in both comparison panels.
+Interaction comparison coverage, group 2: 3 -> 1 items. Require the same items in both comparison panels.
+Interaction comparison coverage, group 3: 4 -> 2 items. Require the same items in both comparison panels.
+Interaction matched summaries: 16 -> 10 item-summary rows. Use the same items in both panels.
+Interaction fit eligibility: 10 -> 8 item-summary rows. Fit the baseline and groups with at least two matched items.
+Ratings analysis completed. Aggregate artifacts and manifest saved.
+PASS D. Config-only remapping retained 43/46 ratings across three panels. The singleton HC3 interval and two sparse interactions were skipped.
+Rater exclusions: 2 -> 2 rating rows. Apply configured rater exclusions.
+Missing ratings: 2 -> 2 rating rows. Keep rows with a recorded rating.
+PASS E (out_of_range). 1 retained ratings are outside the configured rating scale.
+Rater exclusions: 3 -> 3 rating rows. Apply configured rater exclusions.
+Missing ratings: 3 -> 3 rating rows. Keep rows with a recorded rating.
+PASS E (duplicate). 1 duplicate rater–item rows beyond the first row per pair.
+Rater exclusions: 2 -> 2 rating rows. Apply configured rater exclusions.
+Missing ratings: 2 -> 2 rating rows. Keep rows with a recorded rating.
+PASS E (missing_baseline). The configured baseline is missing in 1 rater groups.
+2026-12-04 14:25:23.268 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Rater exclusions: 1911 -> 1911 rating rows. Apply configured rater exclusions.
+Missing ratings: 1911 -> 1911 rating rows. Keep rows with a recorded rating.
+Panel 1: 1911 -> 546 rating rows. Use the retained ratings for this rater group.
+Item aggregation: 546 -> 273 rows. Summarize ratings within items for equal item weights.
+Descriptive group 1: 273 -> 141 item rows. Summarize this item group within the panel.
+Descriptive group 2: 273 -> 132 item rows. Summarize this item group within the panel.
+Agreement eligibility: 273 -> 273 items. Use items with at least two actual raters for pairwise agreement.
+Panel 2: 1911 -> 1365 rating rows. Use the retained ratings for this rater group.
+Item aggregation: 1365 -> 273 rows. Summarize ratings within items for equal item weights.
+Descriptive group 1: 273 -> 141 item rows. Summarize this item group within the panel.
+Descriptive group 2: 273 -> 132 item rows. Summarize this item group within the panel.
+Agreement eligibility: 273 -> 273 items. Use items with at least two actual raters for pairwise agreement.
+Interaction global coverage, group 1: 141 -> 141 items. Count items excluded because only one rater group rated them.
+Interaction global coverage, group 2: 132 -> 132 items. Count items excluded because only one rater group rated them.
+Interaction comparison coverage, group 1: 141 -> 141 items. Require the same items in both comparison panels.
+Interaction comparison coverage, group 2: 132 -> 132 items. Require the same items in both comparison panels.
+Interaction matched summaries: 546 -> 546 item-summary rows. Use the same items in both panels.
+Interaction fit eligibility: 546 -> 546 item-summary rows. Fit the baseline and groups with at least two matched items.
+Ratings analysis completed. Aggregate artifacts and manifest saved.
+PASS F. Untouched canonical UI run results/ratings_tool/ui_runs/20261204T132528.582366Z-f4e69954 matches the fresh CLI and saved canonical runs in seven tables at 1e-12.
+PASS F. Changing the config applied it immediately and discarded the stale Run click.
+PASS F. Broken fixture showed its validation error and audit, with no run or config left.
+PASS F. A CSV selected without a config requires an explicit interaction reference.
+PASS F. Reset restores the canonical preset and discards edits made while it is selected.
+Verification outputs: results/ratings_tool/stage_4_verification/20261204T132457Z-8ecbd245

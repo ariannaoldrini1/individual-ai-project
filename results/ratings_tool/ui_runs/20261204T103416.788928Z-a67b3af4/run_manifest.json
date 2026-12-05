@@ -1,0 +1,204 @@
+{
+  "inputs": {
+    "configs/ratings_tool_ui_runs/20261204T103416.788928Z-a67b3af4.json": "f469e1f443bd04df23eb17a19d4719984353315da7deaa6a77136786555cfc09",
+    "data/derived/ui_uploads/873ba52745c4fb0ffee68c55d824e8e8ddfdd9228aa9ef73dad9c2d09e083b52.csv": "873ba52745c4fb0ffee68c55d824e8e8ddfdd9228aa9ef73dad9c2d09e083b52"
+  },
+  "config": {
+    "columns": {
+      "item_id": "item_id",
+      "group": "group",
+      "rating": "rating",
+      "rater_id": "rater_id",
+      "rater_group": "rater_group"
+    },
+    "baseline_group": "human",
+    "aggregation": {
+      "alpha": "mean",
+      "beta": "mean"
+    },
+    "rating_scale": {
+      "min": 1.0,
+      "max": 5.0
+    },
+    "input_csv": "data/derived/ui_uploads/873ba52745c4fb0ffee68c55d824e8e8ddfdd9228aa9ef73dad9c2d09e083b52.csv",
+    "output_folder": "results/ratings_tool/ui_runs/20261204T103416.788928Z-a67b3af4",
+    "configured_exclusion_count": 1
+  },
+  "command": [
+    ".venv-my-analysis/Scripts/python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "src/03_run_ratings_tool.py",
+    "--config",
+    "configs/ratings_tool_ui_runs/20261204T103416.788928Z-a67b3af4.json"
+  ],
+  "python": "3.12.16",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  },
+  "row_counts": [
+    {
+      "step": "Rater exclusions",
+      "before": 16,
+      "after": 16,
+      "unit": "rating rows",
+      "reason": "Apply configured rater exclusions."
+    },
+    {
+      "step": "Missing ratings",
+      "before": 16,
+      "after": 16,
+      "unit": "rating rows",
+      "reason": "Keep rows with a recorded rating."
+    },
+    {
+      "step": "Panel 1",
+      "before": 16,
+      "after": 8,
+      "unit": "rating rows",
+      "reason": "Use the retained ratings for this rater group."
+    },
+    {
+      "step": "Item aggregation",
+      "before": 8,
+      "after": 4,
+      "unit": "rows",
+      "reason": "Summarize ratings within items for equal item weights."
+    },
+    {
+      "step": "Descriptive group 1",
+      "before": 4,
+      "after": 2,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Descriptive group 2",
+      "before": 4,
+      "after": 2,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Agreement eligibility",
+      "before": 4,
+      "after": 4,
+      "unit": "items",
+      "reason": "Use items with at least two actual raters for pairwise agreement."
+    },
+    {
+      "step": "Panel 2",
+      "before": 16,
+      "after": 8,
+      "unit": "rating rows",
+      "reason": "Use the retained ratings for this rater group."
+    },
+    {
+      "step": "Item aggregation",
+      "before": 8,
+      "after": 4,
+      "unit": "rows",
+      "reason": "Summarize ratings within items for equal item weights."
+    },
+    {
+      "step": "Descriptive group 1",
+      "before": 4,
+      "after": 2,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Descriptive group 2",
+      "before": 4,
+      "after": 2,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Agreement eligibility",
+      "before": 4,
+      "after": 4,
+      "unit": "items",
+      "reason": "Use items with at least two actual raters for pairwise agreement."
+    },
+    {
+      "step": "Interaction global coverage, group 1",
+      "before": 2,
+      "after": 2,
+      "unit": "items",
+      "reason": "Count items excluded because only one rater group rated them.",
+      "item_group": "ai",
+      "excluded_items": 0
+    },
+    {
+      "step": "Interaction global coverage, group 2",
+      "before": 2,
+      "after": 2,
+      "unit": "items",
+      "reason": "Count items excluded because only one rater group rated them.",
+      "item_group": "human",
+      "excluded_items": 0
+    },
+    {
+      "step": "Interaction comparison coverage, group 1",
+      "before": 2,
+      "after": 2,
+      "unit": "items",
+      "reason": "Require the same items in both comparison panels.",
+      "item_group": "ai",
+      "rater_group": "beta",
+      "reference_rater_group": "alpha",
+      "excluded_items": 0
+    },
+    {
+      "step": "Interaction comparison coverage, group 2",
+      "before": 2,
+      "after": 2,
+      "unit": "items",
+      "reason": "Require the same items in both comparison panels.",
+      "item_group": "human",
+      "rater_group": "beta",
+      "reference_rater_group": "alpha",
+      "excluded_items": 0
+    },
+    {
+      "step": "Interaction matched summaries",
+      "before": 8,
+      "after": 8,
+      "unit": "item-summary rows",
+      "reason": "Use the same items in both panels."
+    },
+    {
+      "step": "Interaction fit eligibility",
+      "before": 8,
+      "after": 8,
+      "unit": "item-summary rows",
+      "reason": "Fit the baseline and groups with at least two matched items."
+    }
+  ],
+  "scripts": {
+    "src/03_run_ratings_tool.py": "1cf0282a21cccd9cee94210ac9460a6d821cc263f0fb922c035cfa5569c860fd",
+    "src/ratings_tool/__init__.py": "e410a06cc0c7c23581b2cd352ec108f15759c40d80bb0aef738b543478195367",
+    "src/ratings_tool/analysis.py": "b4a52b56c8aa3b2196acf10bba5b76178af160a400bc9a96b2c7f2474960ceed",
+    "src/ratings_tool/inputs.py": "aaa88798999a872a63b5039b0c37570d0b7f6e012e9669197d03fb9e87227670",
+    "src/ratings_tool/interaction.py": "ad9f1395dcf7c7f1e2b2dec7dff5403781b72ec35b9dacc7b62de2e716be4d4d",
+    "src/ratings_tool/outputs.py": "68476de85c4699dea88fe3d9ddae52b36bdcbc824566fd5086697599436eea19"
+  },
+  "artifacts": {
+    "agreement.csv": "7668849e089d77e9a9c5b23626019a7dd37e04890ce0ffc400163a63ea15731b",
+    "baseline_differences.png": "4384c3cd159551bfd922304f0065f4c9bef51c54bad4d932df356f0818b15245",
+    "descriptives.csv": "c3e9c9d5fd7f94454b71d91600010a01f16ac91de185e9112309b44299572ebe",
+    "distributions.png": "819b541dcd6dd6ad5f05f386f9050d1fa5ecc886ddae514c115c415643ac45ca",
+    "interaction_comparison_coverage.csv": "d935e577cefaaa5bbfd0cd369bb64826c823a6dfef1723023c6238ab56d6d6a8",
+    "interaction_item_coverage.csv": "5e447635ceaae33d62b6972d660c4770d032fb49f6f9eed2bd2169ec44cd7e1f",
+    "interactions.csv": "ac30287b89e783088cc3965e503ecc6c12f9fe87e145f7f484c355516169ff5e",
+    "regressions.csv": "1a19b0565e36172e9de1a3dcfffd8409b5f57127b9b347b99301bc12eb6bcfeb",
+    "report.md": "72dd153cf8c61e55ce441368e634ff05daf703a81f179e3c0d75ff727d846deb",
+    "row_counts.csv": "737bee99965ad62450968bf5de908d5ff7e2b53d25f91a25090e014bdef2cd08"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "producing_script": "src/workflow_guided/01_inputs_pool.py",
+  "source_commit": "e0a187cd9a54c7a7772ace4c655526efd23bacea",
+  "source_hashes": {
+    "human_eval/filtered_non_expert_data.csv": {
+      "sha256": "540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82",
+      "matches_manifest": true
+    },
+    "human_eval/autometric_data.csv": {
+      "sha256": "8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443",
+      "matches_manifest": true
+    },
+    "human_eval/story_data.csv": {
+      "sha256": "2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c",
+      "matches_manifest": true
+    },
+    "human_eval/story_id_data.csv": {
+      "sha256": "ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce",
+      "matches_manifest": true
+    },
+    "human_eval/raw_expert_data.csv": {
+      "sha256": "8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c",
+      "matches_manifest": true
+    }
+  },
+  "input_rows": {
+    "filtered_non_expert_data.csv": 1365,
+    "autometric_data.csv": 431,
+    "story_data.csv": 479,
+    "story_id_data.csv": 479,
+    "raw_expert_data.csv": 1078
+  },
+  "story_matching_columns": {
+    "external_key_by_file": {
+      "autometric_data.csv": "story_ext_id",
+      "filtered_non_expert_data.csv": "story_ext_id",
+      "story_data.csv": "story_ext_id",
+      "story_id_data.csv": "story_ext_id"
+    },
+    "internal_key_by_file": {
+      "raw_expert_data.csv": "story_id",
+      "story_id_data.csv": "story_id",
+      "filtered_non_expert_data.csv": "story_id"
+    },
+    "bridge": "Use story_id_data.csv to map story_id to story_ext_id."
+  },
+  "row_count_audit": [
+    {
+      "operation": "Collect distinct non-expert story keys",
+      "before": 1365,
+      "after": 273,
+      "reason": "Count stories for pool membership."
+    },
+    {
+      "operation": "Collect distinct autometric story keys",
+      "before": 431,
+      "after": 431,
+      "reason": "Check autometric coverage and uniqueness."
+    },
+    {
+      "operation": "Intersect story keys",
+      "before": {
+        "filtered_non_expert": 273,
+        "autometric": 431
+      },
+      "after": 273,
+      "reason": "Apply the documented shared pool definition."
+    },
+    {
+      "operation": "Take the autometric set difference",
+      "before": 431,
+      "after": 158,
+      "reason": "Characterize the 158 stories present in autometric_data.csv and absent from filtered_non_expert_data.csv."
+    },
+    {
+      "operation": "Identify cleaned expert stories outside the autometric file",
+      "before": 479,
+      "after": 48,
+      "reason": "Reconcile the remaining cleaned expert rows."
+    },
+    {
+      "operation": "Exclude the expert test account",
+      "before": 1078,
+      "after": 1030,
+      "reason": "Apply the planned expert test-account exclusion."
+    },
+    {
+      "operation": "Drop blank or literal NULL expert creativity",
+      "before": 1030,
+      "after": 958,
+      "reason": "Require a recorded expert creativity score."
+    },
+    {
+      "operation": "Link expert rows through the story mapping",
+      "before": 958,
+      "after": 958,
+      "reason": "Translate expert story keys to the key used for pool membership."
+    },
+    {
+      "operation": "Keep expert rows in the shared pool",
+      "before": 958,
+      "after": 546,
+      "reason": "Restrict the expert analysis to the eligible pool."
+    },
+    {
+      "operation": "Keep non-expert rows in the shared pool",
+      "before": 1365,
+      "after": 1365,
+      "reason": "Confirm that all filtered non-expert ratings belong to the eligible pool."
+    }
+  ],
+  "pool_stories": 273,
+  "pool_origin_counts": {
+    "human": 132,
+    "AI": 141
+  },
+  "filtered_non_expert_only_stories": 0,
+  "present_in_autometric_absent_from_filtered_non_expert": {
+    "description": "158 stories present in autometric_data.csv and absent from filtered_non_expert_data.csv",
+    "stories": 158,
+    "in_story_data": 158,
+    "in_story_id_data": 158,
+    "in_filtered_non_expert": 0,
+    "duplicate_story_key_groups": 0,
+    "duplicate_rows_beyond_first": 0,
+    "interpretation": "The pinned files do not establish why these stories are absent from the filtered non-expert file."
+  },
+  "cleaned_expert_reconciliation": {
+    "pool": {
+      "stories": 273,
+      "cleaned_expert_rows": 546,
+      "stories_by_cleaned_expert_row_count": {
+        "2": 273
+      }
+    },
+    "present_in_autometric_absent_from_filtered_non_expert": {
+      "description": "158 stories present in autometric_data.csv and absent from filtered_non_expert_data.csv",
+      "stories": 158,
+      "cleaned_expert_rows": 316,
+      "stories_by_cleaned_expert_row_count": {
+        "2": 158
+      }
+    },
+    "outside_both_pool_files": {
+      "stories": 48,
+      "cleaned_expert_rows": 96,
+      "stories_by_cleaned_expert_row_count": {
+        "2": 48
+      },
+      "in_story_data": 48,
+      "in_story_id_data": 48,
+      "in_filtered_non_expert": 0
+    },
+    "total_cleaned_expert_rows": 958,
+    "total_distinct_stories_with_cleaned_expert_rows": 479
+  },
+  "rating_coverage": {
+    "expert": {
+      "stories_passing": 273,
+      "rating_rows": 546,
+      "ratings_per_story": 2,
+      "distinct_raters_per_story": 2
+    },
+    "non_expert": {
+      "stories_passing": 273,
+      "rating_rows": 1365,
+      "ratings_per_story": 5,
+      "distinct_raters_per_story": 5
+    }
+  }
+}

@@ -1,0 +1,1250 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "synthetic expert disagreement",
+      "passed": true
+    },
+    {
+      "check": "synthetic exact agreement",
+      "passed": true
+    },
+    {
+      "check": "synthetic nonexpert actual pairs",
+      "passed": true
+    },
+    {
+      "check": "synthetic mean differs from median",
+      "passed": true
+    },
+    {
+      "check": "synthetic OLS group difference",
+      "passed": true
+    },
+    {
+      "check": "analysis first run completed",
+      "passed": true
+    },
+    {
+      "check": "analysis second run completed",
+      "passed": true
+    },
+    {
+      "check": "same numerical artifact set",
+      "passed": true
+    },
+    {
+      "check": "repeated CSV bytes descriptive_by_origin.csv",
+      "passed": true
+    },
+    {
+      "check": "repeated CSV bytes input_checksums.csv",
+      "passed": true
+    },
+    {
+      "check": "repeated CSV bytes regression_by_reference.csv",
+      "passed": true
+    },
+    {
+      "check": "repeated CSV bytes report_number_trace.csv",
+      "passed": true
+    },
+    {
+      "check": "repeated CSV bytes row_counts.csv",
+      "passed": true
+    },
+    {
+      "check": "repeated CSV bytes sanity_checks.csv",
+      "passed": true
+    },
+    {
+      "check": "repeated CSV bytes within_group_agreement.csv",
+      "passed": true
+    },
+    {
+      "check": "repeated scientific report bytes",
+      "passed": true
+    },
+    {
+      "check": "independent input checksum filtered_non_expert_data.csv",
+      "passed": true
+    },
+    {
+      "check": "independent input checksum autometric_data.csv",
+      "passed": true
+    },
+    {
+      "check": "independent input checksum story_data.csv",
+      "passed": true
+    },
+    {
+      "check": "independent input checksum story_id_data.csv",
+      "passed": true
+    },
+    {
+      "check": "independent input checksum raw_expert_data.csv",
+      "passed": true
+    },
+    {
+      "check": "independent pool and origin counts",
+      "passed": true
+    },
+    {
+      "check": "independent expert completeness",
+      "passed": true
+    },
+    {
+      "check": "independent nonexpert completeness",
+      "passed": true
+    },
+    {
+      "check": "independent cleaned story-11 mean",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/human/n_stories",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/human/mean",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/human/sd",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/human/median",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/human/q1",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/human/q3",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/human/minimum",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/human/maximum",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/ai/n_stories",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/ai/mean",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/ai/sd",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/ai/median",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/ai/q1",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/ai/q3",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/ai/minimum",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive expert_mean/ai/maximum",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 expert_mean/n_stories",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 expert_mean/human_intercept",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 expert_mean/ai_minus_human",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 expert_mean/hc3_se",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 expert_mean/ci95_low",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 expert_mean/ci95_high",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 expert_mean/r_squared",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/human/n_stories",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/human/mean",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/human/sd",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/human/median",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/human/q1",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/human/q3",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/human/minimum",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/human/maximum",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/ai/n_stories",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/ai/mean",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/ai/sd",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/ai/median",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/ai/q1",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/ai/q3",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/ai/minimum",
+      "passed": true
+    },
+    {
+      "check": "independent descriptive nonexpert_median/ai/maximum",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 nonexpert_median/n_stories",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 nonexpert_median/human_intercept",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 nonexpert_median/ai_minus_human",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 nonexpert_median/hc3_se",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 nonexpert_median/ci95_low",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 nonexpert_median/ci95_high",
+      "passed": true
+    },
+    {
+      "check": "independent OLS/HC3 nonexpert_median/r_squared",
+      "passed": true
+    },
+    {
+      "check": "independent agreement exact expert",
+      "passed": true
+    },
+    {
+      "check": "independent agreement distance expert",
+      "passed": true
+    },
+    {
+      "check": "independent agreement exact nonexpert",
+      "passed": true
+    },
+    {
+      "check": "independent agreement distance nonexpert",
+      "passed": true
+    },
+    {
+      "check": "report trace value 0",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 0",
+      "passed": true
+    },
+    {
+      "check": "report trace value 1",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 1",
+      "passed": true
+    },
+    {
+      "check": "report trace value 2",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 2",
+      "passed": true
+    },
+    {
+      "check": "report trace value 3",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 3",
+      "passed": true
+    },
+    {
+      "check": "report trace value 4",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 4",
+      "passed": true
+    },
+    {
+      "check": "report trace value 5",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 5",
+      "passed": true
+    },
+    {
+      "check": "report trace value 6",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 6",
+      "passed": true
+    },
+    {
+      "check": "report trace value 7",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 7",
+      "passed": true
+    },
+    {
+      "check": "report trace value 8",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 8",
+      "passed": true
+    },
+    {
+      "check": "report trace value 9",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 9",
+      "passed": true
+    },
+    {
+      "check": "report trace value 10",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 10",
+      "passed": true
+    },
+    {
+      "check": "report trace value 11",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 11",
+      "passed": true
+    },
+    {
+      "check": "report trace value 12",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 12",
+      "passed": true
+    },
+    {
+      "check": "report trace value 13",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 13",
+      "passed": true
+    },
+    {
+      "check": "report trace value 14",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 14",
+      "passed": true
+    },
+    {
+      "check": "report trace value 15",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 15",
+      "passed": true
+    },
+    {
+      "check": "report trace value 16",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 16",
+      "passed": true
+    },
+    {
+      "check": "report trace value 17",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 17",
+      "passed": true
+    },
+    {
+      "check": "report trace value 18",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 18",
+      "passed": true
+    },
+    {
+      "check": "report trace value 19",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 19",
+      "passed": true
+    },
+    {
+      "check": "report trace value 20",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 20",
+      "passed": true
+    },
+    {
+      "check": "report trace value 21",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 21",
+      "passed": true
+    },
+    {
+      "check": "report trace value 22",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 22",
+      "passed": true
+    },
+    {
+      "check": "report trace value 23",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 23",
+      "passed": true
+    },
+    {
+      "check": "report trace value 24",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 24",
+      "passed": true
+    },
+    {
+      "check": "report trace value 25",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 25",
+      "passed": true
+    },
+    {
+      "check": "report trace value 26",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 26",
+      "passed": true
+    },
+    {
+      "check": "report trace value 27",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 27",
+      "passed": true
+    },
+    {
+      "check": "report trace value 28",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 28",
+      "passed": true
+    },
+    {
+      "check": "report trace value 29",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 29",
+      "passed": true
+    },
+    {
+      "check": "report trace value 30",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 30",
+      "passed": true
+    },
+    {
+      "check": "report trace value 31",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 31",
+      "passed": true
+    },
+    {
+      "check": "report trace value 32",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 32",
+      "passed": true
+    },
+    {
+      "check": "report trace value 33",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 33",
+      "passed": true
+    },
+    {
+      "check": "report trace value 34",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 34",
+      "passed": true
+    },
+    {
+      "check": "report trace value 35",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 35",
+      "passed": true
+    },
+    {
+      "check": "report trace value 36",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 36",
+      "passed": true
+    },
+    {
+      "check": "report trace value 37",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 37",
+      "passed": true
+    },
+    {
+      "check": "report trace value 38",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 38",
+      "passed": true
+    },
+    {
+      "check": "report trace value 39",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 39",
+      "passed": true
+    },
+    {
+      "check": "report trace value 40",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 40",
+      "passed": true
+    },
+    {
+      "check": "report trace value 41",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 41",
+      "passed": true
+    },
+    {
+      "check": "report trace value 42",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 42",
+      "passed": true
+    },
+    {
+      "check": "report trace value 43",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 43",
+      "passed": true
+    },
+    {
+      "check": "report trace value 44",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 44",
+      "passed": true
+    },
+    {
+      "check": "report trace value 45",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 45",
+      "passed": true
+    },
+    {
+      "check": "report trace value 46",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 46",
+      "passed": true
+    },
+    {
+      "check": "report trace value 47",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 47",
+      "passed": true
+    },
+    {
+      "check": "report trace value 48",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 48",
+      "passed": true
+    },
+    {
+      "check": "report trace value 49",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 49",
+      "passed": true
+    },
+    {
+      "check": "report trace value 50",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 50",
+      "passed": true
+    },
+    {
+      "check": "report trace value 51",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 51",
+      "passed": true
+    },
+    {
+      "check": "report trace value 52",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 52",
+      "passed": true
+    },
+    {
+      "check": "report trace value 53",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 53",
+      "passed": true
+    },
+    {
+      "check": "report trace value 54",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 54",
+      "passed": true
+    },
+    {
+      "check": "report trace value 55",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 55",
+      "passed": true
+    },
+    {
+      "check": "report trace value 56",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 56",
+      "passed": true
+    },
+    {
+      "check": "report trace value 57",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 57",
+      "passed": true
+    },
+    {
+      "check": "report trace value 58",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 58",
+      "passed": true
+    },
+    {
+      "check": "report trace value 59",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 59",
+      "passed": true
+    },
+    {
+      "check": "report trace value 60",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 60",
+      "passed": true
+    },
+    {
+      "check": "report trace value 61",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 61",
+      "passed": true
+    },
+    {
+      "check": "report trace value 62",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 62",
+      "passed": true
+    },
+    {
+      "check": "report trace value 63",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 63",
+      "passed": true
+    },
+    {
+      "check": "report trace value 64",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 64",
+      "passed": true
+    },
+    {
+      "check": "report trace value 65",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 65",
+      "passed": true
+    },
+    {
+      "check": "report trace value 66",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 66",
+      "passed": true
+    },
+    {
+      "check": "report trace value 67",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 67",
+      "passed": true
+    },
+    {
+      "check": "report trace value 68",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 68",
+      "passed": true
+    },
+    {
+      "check": "report trace value 69",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 69",
+      "passed": true
+    },
+    {
+      "check": "report trace value 70",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 70",
+      "passed": true
+    },
+    {
+      "check": "report trace value 71",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 71",
+      "passed": true
+    },
+    {
+      "check": "report trace value 72",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 72",
+      "passed": true
+    },
+    {
+      "check": "report trace value 73",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 73",
+      "passed": true
+    },
+    {
+      "check": "report trace value 74",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 74",
+      "passed": true
+    },
+    {
+      "check": "report trace value 75",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 75",
+      "passed": true
+    },
+    {
+      "check": "report trace value 76",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 76",
+      "passed": true
+    },
+    {
+      "check": "report trace value 77",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 77",
+      "passed": true
+    },
+    {
+      "check": "report trace value 78",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 78",
+      "passed": true
+    },
+    {
+      "check": "report trace value 79",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 79",
+      "passed": true
+    },
+    {
+      "check": "report trace value 80",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 80",
+      "passed": true
+    },
+    {
+      "check": "report trace value 81",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 81",
+      "passed": true
+    },
+    {
+      "check": "report trace value 82",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 82",
+      "passed": true
+    },
+    {
+      "check": "report trace value 83",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 83",
+      "passed": true
+    },
+    {
+      "check": "report trace value 84",
+      "passed": true
+    },
+    {
+      "check": "report trace displayed 84",
+      "passed": true
+    },
+    {
+      "check": "report has no deadline/personal time rationale",
+      "passed": true
+    },
+    {
+      "check": "scientific report no source identifiers story_ext_id",
+      "passed": true
+    },
+    {
+      "check": "scientific report no source identifiers eval_id",
+      "passed": true
+    },
+    {
+      "check": "scientific report no source identifiers user_id",
+      "passed": true
+    },
+    {
+      "check": "scientific report no source identifiers b65a1a3c906d",
+      "passed": true
+    },
+    {
+      "check": "scientific report no source identifiers R_8LtUJwc0nMwsLzG_Q1",
+      "passed": true
+    },
+    {
+      "check": "artifact hash report/human_ratings_analysis.md",
+      "passed": true
+    },
+    {
+      "check": "artifact hash results/human_ratings/descriptive_by_origin.csv",
+      "passed": true
+    },
+    {
+      "check": "artifact hash results/human_ratings/input_checksums.csv",
+      "passed": true
+    },
+    {
+      "check": "artifact hash results/human_ratings/origin_differences.png",
+      "passed": true
+    },
+    {
+      "check": "artifact hash results/human_ratings/rating_distributions.png",
+      "passed": true
+    },
+    {
+      "check": "artifact hash results/human_ratings/regression_by_reference.csv",
+      "passed": true
+    },
+    {
+      "check": "artifact hash results/human_ratings/report_number_trace.csv",
+      "passed": true
+    },
+    {
+      "check": "artifact hash results/human_ratings/row_counts.csv",
+      "passed": true
+    },
+    {
+      "check": "artifact hash results/human_ratings/sanity_checks.csv",
+      "passed": true
+    },
+    {
+      "check": "artifact hash results/human_ratings/within_group_agreement.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged AGENTS.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged README.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged data/derived/Personal_ratings_15",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged data/derived/audit_export.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged data/derived/personal_rating_pack.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged data/raw/train-00000-of-00001.parquet",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged data/source/creative-story-gen/human_eval/autometric_data.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged data/source/creative-story-gen/human_eval/filtered_non_expert_data.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged data/source/creative-story-gen/human_eval/raw_expert_data.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged data/source/creative-story-gen/human_eval/story_data.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged data/source/creative-story-gen/human_eval/story_id_data.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged data/source/creative-story-gen/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged pyproject.toml",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged references/AI_Creativity_Project_Revised_Steps_3_to_10.docx",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged references/Individual-AI-Project-Brief.pdf",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged scripts/audit_dataset.py",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged scripts/audit_source_pool.py",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged scripts/check_four_records.py",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged scripts/create_personal_rating_pack.py",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged src/creative_judges/__init__.py",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged uv.lock",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/Screenshot_Powershell_2026_11_24.png",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/documentation_update_2026_12_01_20261201T104358Z/application_verification.txt",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/documentation_update_2026_12_01_20261201T104358Z/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/documentation_update_2026_12_01_20261201T104358Z/originals/data/README.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/documentation_update_2026_12_01_20261201T104358Z/originals/decisions.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/documentation_update_2026_12_01_20261201T104358Z/originals/mistakes.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/documentation_update_2026_12_01_20261201T104358Z/originals/plan.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/documentation_update_2026_12_01_20261201T104358Z/originals/submission_requirements.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/documentation_update_2026_12_01_20261201T104358Z/originals/verification/dataset_audit.txt",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/documentation_update_2026_12_01_20261201T104358Z/originals/verification/first_report_checks.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/simpler_plan_2026_12_01_20261201T113746Z/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/simpler_plan_2026_12_01_20261201T113746Z/originals/data/README.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/simpler_plan_2026_12_01_20261201T113746Z/originals/decisions.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/simpler_plan_2026_12_01_20261201T113746Z/originals/plan.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/simpler_plan_2026_12_01_20261201T113746Z/originals/submission_requirements.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/simpler_plan_2026_12_01_20261201T113746Z/originals/verification/dataset_audit.txt",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/backups/simpler_plan_2026_12_01_20261201T113746Z/originals/verification/first_report_checks.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/checks.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/documentation_update_2026_12_01.txt",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/environment_rebuild_2026_11_30.txt",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/gemini_quota_check_2026_12_01.txt",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/personal_rating_key.csv",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/project_path_change_2026_11_30.md",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/simple_plan_documentation_update_2026_12_01.txt",
+      "passed": true
+    },
+    {
+      "check": "protected file unchanged verification/source_pool_audit.txt",
+      "passed": true
+    }
+  ],
+  "first_run_returncode": 0,
+  "no_ui_workflow_claim": true,
+  "not_a_personal_independent_check": true,
+  "performer": "Codex assistant",
+  "repeated_numeric_artifacts": [
+    "descriptive_by_origin.csv",
+    "input_checksums.csv",
+    "regression_by_reference.csv",
+    "report_number_trace.csv",
+    "row_counts.csv",
+    "sanity_checks.csv",
+    "within_group_agreement.csv"
+  ],
+  "script_sha256": "18b117bf2c9ffb4c5aabb070173152b5be80fa67035355a01a5e019659041378",
+  "second_run_returncode": 0,
+  "separate_calculation": "standard-library CSV/statistics and explicit HC3 matrix covariance, compared against pandas/statsmodels outputs",
+  "verifier_sha256": "a6ed899b52f95afa063b1add7c5e6898668db49c6653c3c242a82daff1209606"
+}

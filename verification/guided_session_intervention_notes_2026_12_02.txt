@@ -1,0 +1,32 @@
+Guided session — intervention notes
+Date: 2 December 2026
+Codex model (as displayed): GPT-6.2 Sol Medium (this was not recorded in the session.log)
+
+Stage 1 — Inputs and pool
+
+Intervention 1 — Code executed in Plan mode
+What happened: In Plan mode, Codex ran inline Python checks (read-only, no files written) before I had approved any execution. The brief says Plan mode should only read and propose.
+What I did: Asked Codex to record this in the session log.
+Outcome: Codex acknowledged it and will log it. A second check (the reconciliation below) also ran in Plan mode, after my approval.
+
+Intervention 2 — Incomplete accounting of expert rows
+What happened: Codex reported 958 cleaned expert rows but only accounted for 546 (pool) + 316 (158 autometric-only stories) = 862, leaving 96 unexplained.
+Outcome: Codex confirmed the 96 rows are 48 stories present in neither the pool nor the autometric file (2 ratings each). 273 + 158 + 48 = 479 stories; 546 + 316 + 96 = 958 rows. Fully reconciled.
+
+Observation for limitations (corrected 3 December 2026)
+All 206 stories outside the pool (158 present in autometric_data.csv and absent from filtered_non_expert_data.csv, plus 48 outside both files) have two clean expert ratings, so an expert-only analysis could use all 479 stories instead of 273. The frozen design keeps 273 so both rater groups rate the same stories. The fresh session ran this as a sensitivity check: expert AI − human = −1.282 with 479 stories, vs −1.230 with 273.
+
+
+The frozen design keeps 273 so both rater groups rate the same stories. Possible robustness check if time allows.
+
+Intervention 3 (noticed by me): two wording/reproducibility corrections, as above.
+Two corrections before Stage 2:
+1. Replace "autometric-only stories" with "158 stories present in autometric_data.csv and absent from filtered_non_expert_data.csv" in the saved JSON and in all later reporting, since these stories also have expert ratings and metadata.
+2. Name the exact CSV column used to match stories across files (and both names if they differ between files), and record it in the Stage 1 JSON.
+
+Observation 1: One thing to check before continuing: Codex wrote to mistakes.md without being asked. The link says "Correction record". AGENTS.md does tell it to log mistakes there, so this isn't necessarily wrong.
+
+Observation 2: I checked the differences between Claude's expected results and Codex's. The only minor difference was 28.718% vs 28.72%: rounding only, same value.
+
+After step 4
+I recalculated the 14 headline statistics from the 273 stories in the Excel workbook. All matched the reported values to three decimal places. I also checked the numerical differences recorded in the comparison JSON and read the session log. The analysis itself has three main limitations. First, the available files do not explain why 158 stories were absent from the filtered non-expert data, so it is unclear whether the findings generalize beyond the 273 included stories. Second, each story’s expert score was the mean of two ratings, while its non-expert score was the median of five. Because both the raters and the scoring method changed, the opposite results cannot be attributed to expertise alone. Third, the two regressions estimate the AI–human gap separately for each group. They do not directly test whether those gaps differ, and their HC3 standard errors do not account for writers or raters contributing to multiple stories.

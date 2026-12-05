@@ -1,0 +1,5 @@
+PASS. The canonical config is applied on startup and displays the 1,911-row summary.
+PASS. Locked temporary CSV and config report the read operation, path and error type.
+PASS. Temporary copies are readable after their locks are released.
+PASS. Existing temporary config reports the write operation, path and error type.
+PASS. The real server ran the canonical config and served a complete PDF download.

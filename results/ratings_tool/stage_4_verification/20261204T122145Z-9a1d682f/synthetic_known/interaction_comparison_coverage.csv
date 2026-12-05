@@ -1,0 +1,4 @@
+rater_group,reference_rater_group,group,candidate_items,matched_items,excluded_items
+focal,reference,base,100,100,0
+focal,reference,target_a,100,100,0
+focal,reference,target_b,100,100,0

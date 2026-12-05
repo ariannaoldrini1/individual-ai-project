@@ -1,0 +1,110 @@
+Environment rebuild documented on 30 November 2026 (Europe/Rome).
+Working directory: C:\Users\arian\Documents\my-analysis
+Historical source audit retained unchanged: verification/source_pool_audit.txt
+uv version: uv 0.13.7 (316c827e0 2026-11-03 x86_64-pc-windows-msvc)
+Protected project files hashed before sync: 31
+Old environment configuration files hashed before sync: 5
+$env:UV_PROJECT_ENVIRONMENT = "$PWD\.venv-my-analysis"
+$env:UV_PYTHON_INSTALL_DIR = "$PWD\.uv-python-my-analysis"
+$env:UV_CACHE_DIR = "$PWD\.uv-cache-my-analysis"
+Command: uv sync --locked --python 3.12.16 --managed-python --no-progress
+Sync exit code: 0
+Downloading cpython-3.12.16-windows-x86_64-none (download) (21.0MiB)
+ Downloaded cpython-3.12.16-windows-x86_64-none (download)
+Using CPython 3.12.16
+Creating virtual environment at: .venv-my-analysis
+Resolved 22 packages in 1ms
+   Building creative-judges @ file:///C:/Users/arian/Documents/my-analysis
+      Built creative-judges @ file:///C:/Users/arian/Documents/my-analysis
+Downloading pillow (6.9MiB)
+Downloading pandas (10.3MiB)
+Downloading fonttools (2.4MiB)
+Downloading statsmodels (10.8MiB)
+Downloading scipy (35.0MiB)
+Downloading matplotlib (8.9MiB)
+Downloading pyarrow (27.7MiB)
+Downloading numpy (12.0MiB)
+ Downloaded fonttools
+ Downloaded pillow
+ Downloaded matplotlib
+ Downloaded numpy
+ Downloaded pandas
+ Downloaded statsmodels
+ Downloaded pyarrow
+ Downloaded scipy
+Prepared 22 packages in 5.54s
+Installed 22 packages in 1.23s
+ + contourpy==1.4.0
+ + creative-judges==0.1.0 (from file:///C:/Users/arian/Documents/my-analysis)
+ + cycler==0.12.1
+ + fonttools==4.68.0
+ + formulaic==1.2.2
+ + interface-meta==2.0.1
+ + kiwisolver==1.5.1
+ + matplotlib==3.11.2
+ + narwhals==2.28.0
+ + numpy==2.5.4
+ + packaging==26.3
+ + pandas==3.1.1
+ + patsy==1.0.3
+ + pillow==13.0.0
+ + pyarrow==26.0.1
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + scipy==1.18.1
+ + statsmodels==0.15.0
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+ + wrapt==2.5.2
+Validation command: & .\.venv-my-analysis\Scripts\python.exe -B -I -X utf8 -c <validation code below>
+Validation code:
+import importlib
+import importlib.metadata
+import json
+from pathlib import Path
+import sys
+import tomllib
+root = Path.cwd().resolve()
+expected_env = root / ".venv-my-analysis"
+assert Path(sys.executable).resolve() == (expected_env / "Scripts/python.exe").resolve(), "unexpected interpreter executable"
+assert Path(sys.prefix).resolve() == expected_env.resolve(), "unexpected environment prefix"
+assert Path(sys.base_prefix).resolve().is_relative_to((root / ".uv-python-my-analysis").resolve()), "base Python outside new managed storage"
+assert sys.version_info[:3] == (3, 12, 16), "unexpected Python version"
+print("PASS Python version: " + sys.version.split()[0])
+print("PASS interpreter: " + sys.executable)
+print("PASS environment prefix: " + sys.prefix)
+print("PASS managed Python base: " + sys.base_prefix)
+lock = tomllib.loads((root / "uv.lock").read_text(encoding="utf-8"))
+locked = {p["name"]: p["version"] for p in lock["package"]}
+for name in ("pandas", "statsmodels", "matplotlib", "numpy", "scipy", "pyarrow"):
+    importlib.import_module(name)
+    actual = importlib.metadata.version(name)
+    assert actual == locked[name], "installed dependency differs from lockfile: " + name
+    print("PASS import and locked version: " + name + " " + actual)
+package = importlib.import_module("creative_judges")
+expected_file = (root / "src/creative_judges/__init__.py").resolve()
+assert Path(package.__file__).resolve() == expected_file, "editable package points outside relocated project"
+direct = json.loads(importlib.metadata.distribution("creative-judges").read_text("direct_url.json"))
+assert direct.get("dir_info", {}).get("editable") is True, "project not editable"
+assert direct["url"].rstrip("/").casefold() == root.as_uri().rstrip("/").casefold(), "editable metadata does not point to new root"
+print("PASS editable package source: " + str(expected_file))
+print("PASS editable package URL: " + direct["url"])
+print("PASS all environment validation checks")
+Validation exit code: 0
+PASS Python version: 3.12.16
+PASS interpreter: C:\Users\arian\Documents\my-analysis\.venv-my-analysis\Scripts\python.exe
+PASS environment prefix: C:\Users\arian\Documents\my-analysis\.venv-my-analysis
+PASS managed Python base: C:\Users\arian\Documents\my-analysis\.uv-python-my-analysis\cpython-3.12.16-windows-x86_64-none
+PASS import and locked version: pandas 3.1.1
+PASS import and locked version: statsmodels 0.15.0
+PASS import and locked version: matplotlib 3.11.2
+PASS import and locked version: numpy 2.5.4
+PASS import and locked version: scipy 1.18.1
+PASS import and locked version: pyarrow 26.0.1
+PASS editable package source: C:\Users\arian\Documents\my-analysis\src\creative_judges\__init__.py
+PASS editable package URL: file:///C:/Users/arian/Documents/my-analysis
+PASS all environment validation checks
+PASS pre-existing project-file checksums unchanged after sync/checks; old environment configuration checksums and old directory timestamps unchanged.
+PASS sync and checks completed; README updated with portable project-root instructions and .gitignore extended for new directories.
+Final status: SUCCESS
+PASS final hashes: all pre-existing files outside README.md, .gitignore, and append-only logs/setup.md unchanged.

@@ -1,0 +1,5 @@
+rater_group,reference_rater_group,group,baseline_group,matched_group_items,matched_baseline_items,model_items,stacked_rows,estimate,clustered_se,ci95_low,ci95_high,status
+beta,alpha,rare,base,1,2,,,,,,,Skipped because the item group has fewer than two matched items.
+beta,alpha,target,base,2,2,4,8,1.2500000000000011,1.1133657679906166,-0.93215680688138502,3.4321568068813875,ok
+gamma,alpha,rare,base,1,2,,,,,,,Skipped because the item group has fewer than two matched items.
+gamma,alpha,target,base,2,2,4,8,4.4408920985006262e-16,1.5275252316519479,-2.9938944395140203,2.9938944395140212,ok

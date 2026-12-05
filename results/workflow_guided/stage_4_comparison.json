@@ -1,0 +1,739 @@
+{
+  "producing_script": "src/workflow_guided/04_compare_results.py",
+  "absolute_comparison_tolerance": "1E-12",
+  "coefficient_identity_and_excel_comparison": {
+    "expert": {
+      "human_mean": "3.606060606060606",
+      "ai_mean": "2.375886524822695",
+      "ai_minus_human": "-1.230174081237911",
+      "regression_beta": "-1.2301740812379143",
+      "absolute_difference": "3.3E-15",
+      "excel_as_provided": {
+        "human_mean": "3.606",
+        "ai_mean": "2.376",
+        "ai_minus_human": "-1.230",
+        "hc3_se": "0.083",
+        "ci_95_lower": "-1.392",
+        "ci_95_upper": "-1.068",
+        "r_squared": "0.457"
+      },
+      "guided_rounded_to_three_decimals": {
+        "human_mean": "3.606",
+        "ai_mean": "2.376",
+        "ai_minus_human": "-1.230",
+        "hc3_se": "0.083",
+        "ci_95_lower": "-1.392",
+        "ci_95_upper": "-1.068",
+        "r_squared": "0.457"
+      }
+    },
+    "non_expert": {
+      "human_mean": "2.4545454545454546",
+      "ai_mean": "3.645390070921986",
+      "ai_minus_human": "1.1908446163765314",
+      "regression_beta": "1.1908446163765305",
+      "absolute_difference": "9E-16",
+      "excel_as_provided": {
+        "human_mean": "2.455",
+        "ai_mean": "3.645",
+        "ai_minus_human": "1.191",
+        "hc3_se": "0.094",
+        "ci_95_lower": "1.007",
+        "ci_95_upper": "1.374",
+        "r_squared": "0.375"
+      },
+      "guided_rounded_to_three_decimals": {
+        "human_mean": "2.455",
+        "ai_mean": "3.645",
+        "ai_minus_human": "1.191",
+        "hc3_se": "0.094",
+        "ci_95_lower": "1.007",
+        "ci_95_upper": "1.374",
+        "r_squared": "0.375"
+      }
+    }
+  },
+  "canonical_shared_result_tables": {
+    "descriptives": {
+      "row_key_mapping": [
+        {
+          "guided": [
+            "expert",
+            "human"
+          ],
+          "canonical": [
+            "expert_mean",
+            "human"
+          ]
+        },
+        {
+          "guided": [
+            "expert",
+            "AI"
+          ],
+          "canonical": [
+            "expert_mean",
+            "ai"
+          ]
+        },
+        {
+          "guided": [
+            "non_expert",
+            "human"
+          ],
+          "canonical": [
+            "nonexpert_median",
+            "human"
+          ]
+        },
+        {
+          "guided": [
+            "non_expert",
+            "AI"
+          ],
+          "canonical": [
+            "nonexpert_median",
+            "ai"
+          ]
+        }
+      ],
+      "guided_to_canonical_columns": {
+        "n": "n_stories",
+        "mean": "mean",
+        "sd": "sd",
+        "median": "median",
+        "q1": "q1",
+        "q3": "q3",
+        "min": "minimum",
+        "max": "maximum"
+      },
+      "numeric_cells_compared": 32,
+      "serialized_cell_differences": [
+        {
+          "guided_row": [
+            "expert",
+            "human"
+          ],
+          "guided_column": "sd",
+          "canonical_row": [
+            "expert_mean",
+            "human"
+          ],
+          "canonical_column": "sd",
+          "guided_value": "0.7815386639967131",
+          "canonical_value": "0.78153866399671323",
+          "absolute_decimal_difference": "1.3E-16",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "expert",
+            "human"
+          ],
+          "guided_column": "q1",
+          "canonical_row": [
+            "expert_mean",
+            "human"
+          ],
+          "canonical_column": "q1",
+          "guided_value": "3.0",
+          "canonical_value": "3",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "expert",
+            "human"
+          ],
+          "guided_column": "q3",
+          "canonical_row": [
+            "expert_mean",
+            "human"
+          ],
+          "canonical_column": "q3",
+          "guided_value": "4.0",
+          "canonical_value": "4",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "expert",
+            "human"
+          ],
+          "guided_column": "max",
+          "canonical_row": [
+            "expert_mean",
+            "human"
+          ],
+          "canonical_column": "maximum",
+          "guided_value": "5.0",
+          "canonical_value": "5",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "expert",
+            "AI"
+          ],
+          "guided_column": "sd",
+          "canonical_row": [
+            "expert_mean",
+            "ai"
+          ],
+          "canonical_column": "sd",
+          "guided_value": "0.5514786240151961",
+          "canonical_value": "0.55147862401519609",
+          "absolute_decimal_difference": "1E-17",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "expert",
+            "AI"
+          ],
+          "guided_column": "q1",
+          "canonical_row": [
+            "expert_mean",
+            "ai"
+          ],
+          "canonical_column": "q1",
+          "guided_value": "2.0",
+          "canonical_value": "2",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "expert",
+            "AI"
+          ],
+          "guided_column": "max",
+          "canonical_row": [
+            "expert_mean",
+            "ai"
+          ],
+          "canonical_column": "maximum",
+          "guided_value": "4.0",
+          "canonical_value": "4",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "human"
+          ],
+          "guided_column": "sd",
+          "canonical_row": [
+            "nonexpert_median",
+            "human"
+          ],
+          "canonical_column": "sd",
+          "guided_value": "0.7653132508743815",
+          "canonical_value": "0.7653132508743814",
+          "absolute_decimal_difference": "1E-16",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "human"
+          ],
+          "guided_column": "median",
+          "canonical_row": [
+            "nonexpert_median",
+            "human"
+          ],
+          "canonical_column": "median",
+          "guided_value": "2.0",
+          "canonical_value": "2",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "human"
+          ],
+          "guided_column": "q1",
+          "canonical_row": [
+            "nonexpert_median",
+            "human"
+          ],
+          "canonical_column": "q1",
+          "guided_value": "2.0",
+          "canonical_value": "2",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "human"
+          ],
+          "guided_column": "q3",
+          "canonical_row": [
+            "nonexpert_median",
+            "human"
+          ],
+          "canonical_column": "q3",
+          "guided_value": "3.0",
+          "canonical_value": "3",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "human"
+          ],
+          "guided_column": "min",
+          "canonical_row": [
+            "nonexpert_median",
+            "human"
+          ],
+          "canonical_column": "minimum",
+          "guided_value": "1.0",
+          "canonical_value": "1",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "human"
+          ],
+          "guided_column": "max",
+          "canonical_row": [
+            "nonexpert_median",
+            "human"
+          ],
+          "canonical_column": "maximum",
+          "guided_value": "4.0",
+          "canonical_value": "4",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "AI"
+          ],
+          "guided_column": "sd",
+          "canonical_row": [
+            "nonexpert_median",
+            "ai"
+          ],
+          "canonical_column": "sd",
+          "guided_value": "0.7758382726633694",
+          "canonical_value": "0.77583827266336935",
+          "absolute_decimal_difference": "5E-17",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "AI"
+          ],
+          "guided_column": "median",
+          "canonical_row": [
+            "nonexpert_median",
+            "ai"
+          ],
+          "canonical_column": "median",
+          "guided_value": "4.0",
+          "canonical_value": "4",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "AI"
+          ],
+          "guided_column": "q1",
+          "canonical_row": [
+            "nonexpert_median",
+            "ai"
+          ],
+          "canonical_column": "q1",
+          "guided_value": "3.0",
+          "canonical_value": "3",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "AI"
+          ],
+          "guided_column": "q3",
+          "canonical_row": [
+            "nonexpert_median",
+            "ai"
+          ],
+          "canonical_column": "q3",
+          "guided_value": "4.0",
+          "canonical_value": "4",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "AI"
+          ],
+          "guided_column": "min",
+          "canonical_row": [
+            "nonexpert_median",
+            "ai"
+          ],
+          "canonical_column": "minimum",
+          "guided_value": "2.0",
+          "canonical_value": "2",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert",
+            "AI"
+          ],
+          "guided_column": "max",
+          "canonical_row": [
+            "nonexpert_median",
+            "ai"
+          ],
+          "canonical_column": "maximum",
+          "guided_value": "5.0",
+          "canonical_value": "5",
+          "absolute_decimal_difference": "0.0",
+          "reason": "Equivalent values serialized with different trailing precision."
+        }
+      ],
+      "largest_absolute_decimal_difference": "1.3E-16"
+    },
+    "models": {
+      "row_key_mapping": [
+        {
+          "guided": [
+            "expert"
+          ],
+          "canonical": [
+            "expert_mean"
+          ]
+        },
+        {
+          "guided": [
+            "non_expert"
+          ],
+          "canonical": [
+            "nonexpert_median"
+          ]
+        }
+      ],
+      "guided_to_canonical_columns": {
+        "n": "n_stories",
+        "intercept": "human_intercept",
+        "beta_ai_origin": "ai_minus_human",
+        "hc3_se": "hc3_se",
+        "ci_95_lower": "ci95_low",
+        "ci_95_upper": "ci95_high",
+        "r_squared": "r_squared"
+      },
+      "numeric_cells_compared": 14,
+      "serialized_cell_differences": [
+        {
+          "guided_row": [
+            "expert"
+          ],
+          "guided_column": "intercept",
+          "canonical_row": [
+            "expert_mean"
+          ],
+          "canonical_column": "human_intercept",
+          "guided_value": "3.606060606060608",
+          "canonical_value": "3.6060606060606082",
+          "absolute_decimal_difference": "2E-16",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "expert"
+          ],
+          "guided_column": "beta_ai_origin",
+          "canonical_row": [
+            "expert_mean"
+          ],
+          "canonical_column": "ai_minus_human",
+          "guided_value": "-1.2301740812379143",
+          "canonical_value": "-1.2301740812379138",
+          "absolute_decimal_difference": "5E-16",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "expert"
+          ],
+          "guided_column": "hc3_se",
+          "canonical_row": [
+            "expert_mean"
+          ],
+          "canonical_column": "hc3_se",
+          "guided_value": "0.08267383845987103",
+          "canonical_value": "0.082673838459871071",
+          "absolute_decimal_difference": "4.1E-17",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "expert"
+          ],
+          "guided_column": "ci_95_lower",
+          "canonical_row": [
+            "expert_mean"
+          ],
+          "canonical_column": "ci95_low",
+          "guided_value": "-1.3922118270829438",
+          "canonical_value": "-1.3922118270829436",
+          "absolute_decimal_difference": "2E-16",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "expert"
+          ],
+          "guided_column": "ci_95_upper",
+          "canonical_row": [
+            "expert_mean"
+          ],
+          "canonical_column": "ci95_high",
+          "guided_value": "-1.0681363353928848",
+          "canonical_value": "-1.0681363353928841",
+          "absolute_decimal_difference": "7E-16",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "expert"
+          ],
+          "guided_column": "r_squared",
+          "canonical_row": [
+            "expert_mean"
+          ],
+          "canonical_column": "r_squared",
+          "guided_value": "0.4569890930983418",
+          "canonical_value": "0.45698909309834201",
+          "absolute_decimal_difference": "2.1E-16",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "non_expert"
+          ],
+          "guided_column": "intercept",
+          "canonical_row": [
+            "nonexpert_median"
+          ],
+          "canonical_column": "human_intercept",
+          "guided_value": "2.4545454545454537",
+          "canonical_value": "2.4545454545454524",
+          "absolute_decimal_difference": "1.3E-15",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "non_expert"
+          ],
+          "guided_column": "beta_ai_origin",
+          "canonical_row": [
+            "nonexpert_median"
+          ],
+          "canonical_column": "ai_minus_human",
+          "guided_value": "1.1908446163765305",
+          "canonical_value": "1.1908446163765354",
+          "absolute_decimal_difference": "4.9E-15",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "non_expert"
+          ],
+          "guided_column": "hc3_se",
+          "canonical_row": [
+            "nonexpert_median"
+          ],
+          "canonical_column": "hc3_se",
+          "guided_value": "0.09365089538717865",
+          "canonical_value": "0.093650895387178704",
+          "absolute_decimal_difference": "5.4E-17",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "non_expert"
+          ],
+          "guided_column": "ci_95_lower",
+          "canonical_row": [
+            "nonexpert_median"
+          ],
+          "canonical_column": "ci95_low",
+          "guided_value": "1.007292234297732",
+          "canonical_value": "1.0072922342977368",
+          "absolute_decimal_difference": "4.8E-15",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "non_expert"
+          ],
+          "guided_column": "ci_95_upper",
+          "canonical_row": [
+            "nonexpert_median"
+          ],
+          "canonical_column": "ci95_high",
+          "guided_value": "1.374396998455329",
+          "canonical_value": "1.3743969984553339",
+          "absolute_decimal_difference": "4.9E-15",
+          "reason": "Floating-point difference within the comparison tolerance."
+        },
+        {
+          "guided_row": [
+            "non_expert"
+          ],
+          "guided_column": "r_squared",
+          "canonical_row": [
+            "nonexpert_median"
+          ],
+          "canonical_column": "r_squared",
+          "guided_value": "0.375200865399162",
+          "canonical_value": "0.37520086539916175",
+          "absolute_decimal_difference": "2.5E-16",
+          "reason": "Floating-point difference within the comparison tolerance."
+        }
+      ],
+      "largest_absolute_decimal_difference": "4.9E-15"
+    },
+    "agreement": {
+      "row_key_mapping": [
+        {
+          "guided": [
+            "expert"
+          ],
+          "canonical": [
+            "expert"
+          ]
+        },
+        {
+          "guided": [
+            "non_expert"
+          ],
+          "canonical": [
+            "nonexpert"
+          ]
+        }
+      ],
+      "guided_to_canonical_columns": {
+        "n_stories": "n_stories",
+        "pairs_per_story": "pairs_per_story",
+        "n_pairs": "pair_comparisons",
+        "exact_match_pct": "exact_match_percent",
+        "mean_absolute_difference": "mean_absolute_difference"
+      },
+      "numeric_cells_compared": 10,
+      "serialized_cell_differences": [
+        {
+          "guided_row": [
+            "expert"
+          ],
+          "guided_column": "mean_absolute_difference",
+          "canonical_row": [
+            "expert"
+          ],
+          "canonical_column": "mean_absolute_difference",
+          "guided_value": "0.8205128205128205",
+          "canonical_value": "0.82051282051282048",
+          "absolute_decimal_difference": "2E-17",
+          "reason": "Equivalent values serialized with different trailing precision."
+        },
+        {
+          "guided_row": [
+            "non_expert"
+          ],
+          "guided_column": "exact_match_pct",
+          "canonical_row": [
+            "nonexpert"
+          ],
+          "canonical_column": "exact_match_percent",
+          "guided_value": "28.717948717948715",
+          "canonical_value": "28.717948717948723",
+          "absolute_decimal_difference": "8E-15",
+          "reason": "Floating-point difference within the comparison tolerance."
+        }
+      ],
+      "largest_absolute_decimal_difference": "8E-15"
+    }
+  },
+  "canonical_row_count_transitions_matched": {
+    "documented overlap": [
+      273,
+      273
+    ],
+    "autometric overlap diagnostic": [
+      431,
+      273
+    ],
+    "expert test-account exclusion": [
+      1078,
+      1030
+    ],
+    "expert missing-creativity exclusion": [
+      1030,
+      958
+    ],
+    "expert ID mapping": [
+      958,
+      958
+    ],
+    "expert target-pool selection": [
+      958,
+      546
+    ],
+    "nonexpert target-pool selection": [
+      1365,
+      1365
+    ],
+    "join story rating summaries": [
+      273,
+      273
+    ],
+    "attach actual origins": [
+      273,
+      273
+    ],
+    "descriptive group expert_mean/human": [
+      273,
+      132
+    ],
+    "descriptive group expert_mean/ai": [
+      273,
+      141
+    ],
+    "descriptive group nonexpert_median/human": [
+      273,
+      132
+    ],
+    "descriptive group nonexpert_median/ai": [
+      273,
+      141
+    ]
+  },
+  "canonical_distinct_pool_rater_counts_matched": {
+    "expert": 2,
+    "non_expert": 90
+  },
+  "canonical_input_sha256_matches": 5
+}

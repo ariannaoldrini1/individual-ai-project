@@ -1,0 +1,56 @@
+Notes on the UI: 04/12/2026
+Model used: GPT - 6.2 Sol medium
+
+Codex asked where the corrected canonical run should go. I chose a new folder (creative_story_canonical_nonexpert) to preserve yesterday's verified run, with the old folder marked as superseded.
+
+Codex asked what to do with uploaded CSVs. I chose to keep a local copy (named by hash, recorded in the manifest) so UI runs stay reproducible, with uploads excluded from download zips and to be excluded from GitHub.
+
+UI plan reviewed and approved. Added: report the lockfile changes before syncing, and log the extra uv folders for .gitignore.
+
+Approved uv contacting PyPI to resolve Streamlit (package metadata only; no project data sent).
+
+Stage 1 lockfile reviewed: Streamlit 1.68.0 + 24 dependencies added; all 22 existing package versions unchanged. Approved the sync.
+
+Approved uv downloading and installing the locked packages into .venv-my-analysis.
+
+Stage 1: Streamlit 1.68.0 + 24 dependencies installed into .venv-my-analysis; Codex reports all 22 existing package versions unchanged. I opened .streamlit/config.toml and confirmed gatherUsageStats = false and address = "localhost".
+
+Stage 2: canonical interaction reference set to non-expert; new run in creative_story_canonical_nonexpert. Gap difference −2.421 (item-clustered 95% CI [−2.654, −2.188]; fresh-session bootstrap [−2.654, −2.187]). Test A passed. Descriptives, regressions, agreement and both plots byte-identical to the old run; only interaction-related files, report, row log and manifest changed. Old folder intact and marked SUPERSEDED.
+
+Stage 3: app built. Codex logged two mistakes in its smoke-test harness (button timing; plot assertion); I checked the mistakes.md entries. I launched the app myself, ran the canonical config, and confirmed [the numbers / no individual data shown / ZIP contents]. Screenshot: verification/ui_check_2026_12_04.png.
+
+Stage 3 mistakes (both in Codex's smoke-test script, detected by Codex): (1) the test clicked "Load config" before the widget was enabled; fixed by re-rendering first. (2) The plot check searched for the wrong element name ("imgs" instead of "image"); the saved run was unaffected. I read both entries in mistakes.md
+
+My own UI check: launching the app for real, loading the canonical config and the project file showed "A project file could not be read or saved." Codex's smoke tests had passed. Detected by me; reported to Codex.
+
+The app error became "PermissionError, errno 13". Excel was not open. I tried to open the CSV in Notepad: "You do not have permission to open this file." So it is a file-permission problem, not a lock. Suspected cause: Codex's live lock-reproduction test changed the file's permissions; reported to Codex to confirm and fix.
+
+Codex found the cause: files created in its sandbox and moved into the project kept sandbox-only permissions (owner CodexSandboxOffline; no entry for my account). 68 files in data/derived/ and results/ were affected; permissions restored, all 68 SHA-256 hashes unchanged. Claude had suspected the lock test; Codex showed the cause was the file move instead. Detected by me through the real app launch and Notepad.
+
+Second UI run, after clicking Load config, matched the canonical results exactly (descriptives, regressions, CIs, R², agreement, interaction −2.421). Asked Codex to make the canonical config the default on startup, apply configs on selection, show the active settings before Run, and drop the alphabetical "Automatic" interaction default.
+
+Codex's sandbox could not read the 22 files created by my two UI runs (created under my account), the reverse of the earlier permission issue. Approved a read-only check of owners, permissions and hashes.
+
+Approved restoring inherited permissions on the 22 UI-run files (contents unchanged; hashes re-verified by Codex), so both my account and Codex can read all project files.
+
+Relaunched app without touching anything: canonical settings applied and all results correct (−1.2302 / +1.1908, gap −2.421, CI [−2.654, −2.188]). Observation: the data file was pre-selected but the config dropdown was empty, so the app did not show which config was active. Reported for the redesign.
+
+Correction: on the relaunch used for the evidence screenshots, the config box did show configs/creative_story_canonical.json, so the empty dropdown was not reproduced. Evidence: verification/ui_check_2026_12_04_settings_1.png, _settings_2.png, _results.png (run folder results/ratings_tool/ui_runs/20261204T111302.043831Z-fe7aefe3).
+
+Design decisions (mine): light theme with dark-blue accent; two pages, a technical but clean "Setup" page and a "Results" page where every table and plot is explained and interpreted in plain language for non-statisticians; technical details hidden behind "Show details"; PDF export of the Results page; only two plots, the reversal plot and rater-by-rater gaps, replacing the earlier plots in the app; extras: intro text, headline box, friendlier labels, help tooltips, example data button, automatic column detection with a visible "please check" notice, ready-to-run checklist, glossary, and comparison of two runs. Claude listed the options; I chose. (Claude's first draft of the redesign prompt made these choices itself; I asked to decide them myself.)
+
+Codex asked the minimum ratings per group for a rater to appear in plot D. I chose 5 (adjustable, default 5) instead of the recommended 2, because dots based on two ratings would be too noisy and could suggest disagreement that is really chance.
+
+Codex asked when to flag low shared-item coverage. I chose fewer than 10 shared items in either group, plus a second caution when fewer than half of the candidate items are matched.
+
+Redesign plan reviewed and approved. I added one requirement: the generated interpretations must use non-causal language, with a statement that results are associations, and a test that checks for causal phrases.
+
+Denied a Codex command that would have deleted the two exported PDF reports after its own visual review; asked to keep them as evidence for my own check. Temporary renders could be removed.
+
+The agent checked from its own point of view, not yours. In its own words: Codex "verified content from the sandbox account without checking inherited access for the intended user". Every file looked fine to Codex because Codex could read it. Only you, as the actual user, could see the problem. This is the clearest example in your project of why the agent can't be its only tester.
+The checking code keeps being wrong. Count the mistakes in test or verification code rather than in the analysis itself: the autonomous verifier, the fresh comparison, the Test D script, the button timing, the element name, the websocket probe, the outdated Test F assertion, the PDF probe timing, the coverage-test wording and the null-selection test. That's about 10, against almost no errors in the analysis code. Update the "checks themselves had bugs" section of the draft with this.
+
+On my first UI run this morning I had not clicked "Load config" (a button since removed in the redesign). So the cause was a usability gap: the app allowed a visible config selection with different active settings and no warning. Fixed in Stage 4.
+
+I reviewed the exported PDF: all numbers correct; caution and association statement present. Plot D shows both experts individually rate AI lower and nearly all qualifying non-experts higher. Asked for wording polish: display names, rounding, specific captions, rater-plot interpretation, technical appendix.
+

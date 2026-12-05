@@ -1,0 +1,38 @@
+{
+  "historical_cli": "results/ratings_tool/hanna_surprise",
+  "historical_ui": "results/ratings_tool/ui_runs/20261204T155816.258316Z-9e5f2e98",
+  "fresh_cli": "results/ratings_tool/hanna_surprise_recovery_20261205",
+  "fresh_ui": "results/ratings_tool/ui_runs/20261205T141127.034285Z-0233807c",
+  "input_sha256": "879e09c83cd0b9d5fe9a95e3cc9a6a7364b3e049b9c1486c91eb6b69d184f220",
+  "matched_artifacts": {
+    "agreement.csv": "a4de24c489a5df64271b302229ab700df4266a20768ae04b577009623f1e426f",
+    "baseline_differences.png": "a27c48e0815f502e3a4c0cf84f854ab723c4437ff44c31c8d090898f9aad25be",
+    "descriptives.csv": "623f789488178e7bd4bd3e7519f9bc696d809df597de82c2a34468195f4be3cb",
+    "distributions.png": "bc9b96510b93f42686951b6cd80624cbce937cbd171a8bb4482934700e86dc17",
+    "interaction_comparison_coverage.csv": "c9ca6ab479390b94631d6c710d8b2e1e93d26e634cb5e0ee4c2bd058ab143a30",
+    "interaction_item_coverage.csv": "0e2e27656f08bcb28816fc2e77b21f44019a6eec80b0eefff22c5f748a0dd9f7",
+    "interactions.csv": "84917af4ee9ce500b42c85b242ae1c5f1b1e1362b911aefe90f9ede65dc11df9",
+    "rater_gap_coverage.csv": "4e046c472927ade1811fa7d4b4d9d649ae5a7d735ce7394a6d455f22e0a12c66",
+    "rater_gaps.csv": "66ee6b0d185711401019d52306cca686298c63c394f69b436262773af5d8ff05",
+    "regressions.csv": "f8a5851b1fcc7f8288de2dc30d2ab96eef629a0994b3c501d01ca30ade0f854d",
+    "report.md": "ff1b13c1ad9586693f976d6cdd8f2f7969f45847a5f9903c955acce23022ce16",
+    "reversal_means.csv": "090ad07205a9f50e2d64e97965c7b82be5c526146f0aa3fccfe2c1ad853a92e0",
+    "row_counts.csv": "181bab80bd524f243409916f3ab38f663a21a3379dfbf559a589eb25fa01384b"
+  },
+  "pdf": "results/ratings_tool/hanna_surprise_recovery_20261205/hanna_surprise_report.pdf",
+  "pdf_sha256": "f07d5ddf7d99c4757ab2e7e9f07636a08b18d4262b5a693aae06c8f325a24cd0",
+  "duplicate_header": {
+    "file": "data/derived/hanna_long.csv",
+    "name": "",
+    "positions": [
+      6,
+      7
+    ],
+    "rows_before": 3168,
+    "rows_after": 3168
+  },
+  "derived_sha256_before_repair": "ff0af5213aeefd2f9aa586703682c37ed6f2938d9e428e8613538ae80e26b30e",
+  "raw_sha256": "ef59054d27fa32def06cfdc57243b1dd09c7e71f40b6d9d43fecfbf60e59026b",
+  "validator_sha256": "e07a8fc5a8c0aba76c23a44b8fbb819504ec0e1d19d0197e66a62f4ee93ae742",
+  "pdf_a4_pages_reviewed": 7
+}

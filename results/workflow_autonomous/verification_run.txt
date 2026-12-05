@@ -1,0 +1,10 @@
+Source origin selection  479 -> 273. Retain the shared pool.
+Expert cleaning  1078 -> 1030 -> 958 -> 546. Remove the test account, remove missing creativity, then retain the shared pool.
+Non-expert coverage  1365 -> 1365. Require every filtered record to belong to the shared pool.
+expert human descriptive partition  273 -> 132. Group story outcomes by actual origin.
+expert AI descriptive partition  273 -> 141. Group story outcomes by actual origin.
+non_expert human descriptive partition  273 -> 132. Group story outcomes by actual origin.
+non_expert AI descriptive partition  273 -> 141. Group story outcomes by actual origin.
+descriptive: all 40 saved cells agree with independent code.
+regressions: all 32 saved cells agree with independent code.
+agreement: all 14 saved cells agree with independent code.

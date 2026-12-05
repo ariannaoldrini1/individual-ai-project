@@ -1,0 +1,3 @@
+rater_group,group,baseline_group,minimum,candidate_raters,qualified_raters,excluded_raters,reason
+expert,ai,human,5,2,2,0,Require the minimum retained rating count in both item groups.
+nonexpert,ai,human,5,90,76,14,Require the minimum retained rating count in both item groups.

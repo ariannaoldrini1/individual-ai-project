@@ -1,0 +1,156 @@
+Staged repository inventory | 2026-12-05 | sizes are exact bytes
+Folder totals include all staged descendants. The tree displays three folder levels.
+File sizes are Git blob sizes. The inventory includes its own size.
+
+./ | 1280 files | 15430254 bytes
+  .gitattributes | 821 bytes
+  .gitignore | 831 bytes
+  .python-version | 5 bytes
+  AGENTS.md | 658 bytes
+  decisions.md | 15869 bytes
+  mistakes.md | 33322 bytes
+  plan.md | 31947 bytes
+  pyproject.toml | 468 bytes
+  README.md | 6445 bytes
+  submission_requirements.md | 22070 bytes
+  uv.lock | 400177 bytes
+  .streamlit/ | 1 files | 136 bytes
+  app/ | 4 files | 92139 bytes
+    app/app.py | 34596 bytes
+    app/pdf_report.py | 11354 bytes
+    app/presentation_style.py | 5579 bytes
+    app/results_view.py | 40610 bytes
+  configs/ | 51 files | 31237 bytes
+    configs/creative_story_canonical.json | 628 bytes
+    configs/creative_story_means.json | 612 bytes
+    configs/hanna_surprise_recovery_20261205.json | 853 bytes
+    configs/hanna_surprise.json | 803 bytes
+    configs/synthetic_duplicate.json | 330 bytes
+    configs/synthetic_known.json | 451 bytes
+    configs/synthetic_messy.json | 407 bytes
+    configs/synthetic_missing_baseline.json | 344 bytes
+    configs/synthetic_out_of_range.json | 336 bytes
+    configs/ratings_tool_ui_runs/ | 42 files | 26473 bytes
+      configs/ratings_tool_ui_runs/20261204T103416.788928Z-a67b3af4.json | 565 bytes
+      configs/ratings_tool_ui_runs/20261204T105508.359295Z-2e2e0aab.json | 450 bytes
+      configs/ratings_tool_ui_runs/20261204T110137.298462Z-09e87c69.json | 504 bytes
+      configs/ratings_tool_ui_runs/20261204T110948.597947Z-09ea666b.json | 504 bytes
+      configs/ratings_tool_ui_runs/20261204T111302.043831Z-fe7aefe3.json | 504 bytes
+      configs/ratings_tool_ui_runs/20261204T122025.435202Z-5c292d3f.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T122209.923945Z-0edf7469.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T122244.217347Z-6bebd08a.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T122404.633531Z-0bcd5aec.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T122747.715305Z-2def30ef.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T122943.333115Z-fb849992.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T123010.962508Z-ed989d41.json | 582 bytes
+      configs/ratings_tool_ui_runs/20261204T123028.980168Z-b3f838b4.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T123151.325517Z-eb306a1f.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T123206.641911Z-7f67dc97.json | 582 bytes
+      configs/ratings_tool_ui_runs/20261204T123225.001816Z-bb86c1ea.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T123354.436689Z-dc647612.json | 582 bytes
+      configs/ratings_tool_ui_runs/20261204T123414.295220Z-4e6da91c.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T123528.798417Z-73c26c61.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T124245.520266Z-040645bd.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T125602.008952Z-4902dfc5.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261204T125657.443052Z-2c211866.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261204T125709.738520Z-8b082ae9.json | 582 bytes
+      configs/ratings_tool_ui_runs/20261204T125718.304381Z-28d05586.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T125832.805959Z-2729e633.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261204T130844.248108Z-06d6dff0.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261204T132528.582366Z-f4e69954.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261204T132627.582475Z-17089af5.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261204T132641.373692Z-20620c20.json | 582 bytes
+      configs/ratings_tool_ui_runs/20261204T132650.826950Z-21f9dea8.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T135815.221393Z-44d7cf58.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261204T140541.199246Z-08554736.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261204T140714.817130Z-7b7504bc.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261204T140759.790953Z-70df33ea.json | 582 bytes
+      configs/ratings_tool_ui_runs/20261204T140828.559873Z-0eaef0f3.json | 552 bytes
+      configs/ratings_tool_ui_runs/20261204T155748.878250Z-642e3e30.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261204T155816.258316Z-9e5f2e98.json | 865 bytes
+      configs/ratings_tool_ui_runs/20261205T133558.486325Z-2f5e8eae.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261205T134922.347143Z-2051090c.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261205T135753.771954Z-58d04fa7.json | 746 bytes
+      configs/ratings_tool_ui_runs/20261205T141127.034285Z-0233807c.json | 865 bytes
+      configs/ratings_tool_ui_runs/20261205T142131.201189Z-0fabebcf.json | 746 bytes
+  data/ | 16 files | 1260266 bytes
+    data/derived/ | 8 files | 188858 bytes
+    data/source/ | 7 files | 1033924 bytes
+      data/source/creative-story-gen/ | 7 files | 1033924 bytes
+  logs/ | 1 files | 6242 bytes
+  prompts/ | 3 files | 4005 bytes
+    prompts/human_ratings_autonomous_session.md | 1687 bytes
+    prompts/human_ratings_fresh_session.md | 960 bytes
+    prompts/human_ratings_guided_session.md | 1358 bytes
+  report/ | 4 files | 213588 bytes
+    report/error_analysis.md | 15843 bytes
+    report/final_analysis_report.md | 16837 bytes
+    report/reflection.md | 3603 bytes
+    report/figures/ | 1 files | 177305 bytes
+      report/figures/reversal_plot.png | 177305 bytes
+  results/ | 1049 files | 7804807 bytes
+    results/human_ratings/ | 10 files | 104843 bytes
+    results/ratings_tool/ | 1010 files | 7599622 bytes
+      results/ratings_tool/creative_story_canonical/ | 12 files | 82577 bytes
+      results/ratings_tool/creative_story_canonical_nonexpert/ | 11 files | 82302 bytes
+      results/ratings_tool/creative_story_means/ | 11 files | 82261 bytes
+      results/ratings_tool/hanna_surprise/ | 14 files | 315433 bytes
+      results/ratings_tool/hanna_surprise_recovery_20261205/ | 15 files | 301046 bytes
+      results/ratings_tool/stage_3_verification/ | 2 files | 1247 bytes
+      results/ratings_tool/stage_4_verification/ | 348 files | 2645159 bytes
+      results/ratings_tool/synthetic_known/ | 11 files | 105467 bytes
+      results/ratings_tool/synthetic_messy/ | 11 files | 127089 bytes
+      results/ratings_tool/ui_runs/ | 571 files | 3797399 bytes
+    results/workflow_autonomous/ | 12 files | 35024 bytes
+    results/workflow_fresh/ | 11 files | 23455 bytes
+    results/workflow_guided/ | 6 files | 41863 bytes
+  scripts/ | 9 files | 106806 bytes
+    scripts/audit_dataset.py | 15755 bytes
+    scripts/audit_source_pool.py | 10217 bytes
+    scripts/check_four_records.py | 4823 bytes
+    scripts/create_personal_rating_pack.py | 6975 bytes
+    scripts/make_synthetic_data.py | 3011 bytes
+    scripts/smoke_ratings_app.py | 10333 bytes
+    scripts/test_ratings_redesign.py | 22264 bytes
+    scripts/test_ratings_tool.py | 23064 bytes
+    scripts/verify_human_ratings.py | 10364 bytes
+  src/ | 17 files | 126649 bytes
+    src/01_analyze_human_ratings.py | 26816 bytes
+    src/02_prepare_creative_story.py | 10129 bytes
+    src/03_run_ratings_tool.py | 2058 bytes
+    src/04_prepare_hanna.py | 9625 bytes
+    src/ratings_tool/ | 6 files | 31831 bytes
+      src/ratings_tool/__init__.py | 45 bytes
+      src/ratings_tool/analysis.py | 5221 bytes
+      src/ratings_tool/inputs.py | 9774 bytes
+      src/ratings_tool/interaction.py | 6081 bytes
+      src/ratings_tool/outputs.py | 7907 bytes
+      src/ratings_tool/plot_data.py | 2803 bytes
+    src/workflow_fresh/ | 3 files | 17720 bytes
+      src/workflow_fresh/analyze.py | 8786 bytes
+      src/workflow_fresh/compare.py | 6608 bytes
+      src/workflow_fresh/inspect_sources.py | 2326 bytes
+    src/workflow_guided/ | 4 files | 28470 bytes
+      src/workflow_guided/01_inputs_pool.py | 11787 bytes
+      src/workflow_guided/02_story_descriptives.py | 3003 bytes
+      src/workflow_guided/03_models_agreement.py | 4473 bytes
+      src/workflow_guided/04_compare_results.py | 9207 bytes
+  submission/ | 1 files | 3350 bytes
+  verification/ | 113 files | 5268416 bytes
+    verification/backups/ | 23 files | 351471 bytes
+      verification/backups/documentation_update_2026_12_01_20261201T104358Z/ | 9 files | 89291 bytes
+      verification/backups/human_ratings_scope_20261201T122348Z/ | 7 files | 146327 bytes
+      verification/backups/simpler_plan_2026_12_01_20261201T113746Z/ | 7 files | 115853 bytes
+    verification/earlier_drafts/ | 2 files | 13315 bytes
+    verification/hanna_surprise/ | 1 files | 5211 bytes
+    verification/ratings_design/ | 9 files | 601892 bytes
+    verification/ratings_final/ | 8 files | 462093 bytes
+    verification/ratings_group_layout/ | 3 files | 347207 bytes
+    verification/ratings_redesign/ | 7 files | 356387 bytes
+    verification/ratings_redesign_render/ | 4 files | 658607 bytes
+    verification/ratings_wording/ | 9 files | 667476 bytes
+    verification/workflow_inputs/ | 8 files | 165589 bytes
+      verification/workflow_inputs/human_ratings/ | 8 files | 165589 bytes
+
+Staged files larger than 10 MB (10,000,000 bytes)
+None.

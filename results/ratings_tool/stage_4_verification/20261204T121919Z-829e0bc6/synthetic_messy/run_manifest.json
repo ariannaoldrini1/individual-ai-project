@@ -1,0 +1,329 @@
+{
+  "inputs": {
+    "results/ratings_tool/stage_4_verification/20261204T121919Z-829e0bc6/configs/synthetic_messy.json": "0ad1c32b379bdc54fa528f1d2d75ea1c5bbf58f5bc65bce8f3837f585c62b826",
+    "data/derived/ratings_synthetic_messy.csv": "ff641bb665ca50e2223312d570ea4d1102fafa5999e693682e43ca35b95b6a26"
+  },
+  "config": {
+    "input_csv": "data/derived/ratings_synthetic_messy.csv",
+    "columns": {
+      "item_id": "asset",
+      "group": "category",
+      "rating": "score",
+      "rater_id": "reviewer",
+      "rater_group": "panel"
+    },
+    "baseline_group": "base",
+    "aggregation": {
+      "alpha": "mean",
+      "beta": "median",
+      "gamma": "mean"
+    },
+    "rating_scale": {
+      "min": 1,
+      "max": 5
+    },
+    "output_folder": "results/ratings_tool/stage_4_verification/20261204T121919Z-829e0bc6/synthetic_messy",
+    "configured_exclusion_count": 0
+  },
+  "command": [
+    ".venv-my-analysis/Scripts/python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "src/03_run_ratings_tool.py",
+    "--config",
+    "results/ratings_tool/stage_4_verification/20261204T121919Z-829e0bc6/configs/synthetic_messy.json"
+  ],
+  "python": "3.12.16",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  },
+  "row_counts": [
+    {
+      "step": "Rater exclusions",
+      "before": 46,
+      "after": 46,
+      "unit": "rating rows",
+      "reason": "Apply configured rater exclusions."
+    },
+    {
+      "step": "Missing ratings",
+      "before": 46,
+      "after": 43,
+      "unit": "rating rows",
+      "reason": "Keep rows with a recorded rating."
+    },
+    {
+      "step": "Panel 1",
+      "before": 43,
+      "after": 15,
+      "unit": "rating rows",
+      "reason": "Use the retained ratings for this rater group."
+    },
+    {
+      "step": "Item aggregation",
+      "before": 15,
+      "after": 8,
+      "unit": "rows",
+      "reason": "Summarize ratings within items for equal item weights."
+    },
+    {
+      "step": "Descriptive group 1",
+      "before": 8,
+      "after": 3,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Descriptive group 2",
+      "before": 8,
+      "after": 2,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Descriptive group 3",
+      "before": 8,
+      "after": 3,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Agreement eligibility",
+      "before": 8,
+      "after": 7,
+      "unit": "items",
+      "reason": "Use items with at least two actual raters for pairwise agreement."
+    },
+    {
+      "step": "Panel 2",
+      "before": 43,
+      "after": 13,
+      "unit": "rating rows",
+      "reason": "Use the retained ratings for this rater group."
+    },
+    {
+      "step": "Item aggregation",
+      "before": 13,
+      "after": 7,
+      "unit": "rows",
+      "reason": "Summarize ratings within items for equal item weights."
+    },
+    {
+      "step": "Descriptive group 1",
+      "before": 7,
+      "after": 3,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Descriptive group 2",
+      "before": 7,
+      "after": 1,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Descriptive group 3",
+      "before": 7,
+      "after": 3,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Agreement eligibility",
+      "before": 7,
+      "after": 6,
+      "unit": "items",
+      "reason": "Use items with at least two actual raters for pairwise agreement."
+    },
+    {
+      "step": "Panel 3",
+      "before": 43,
+      "after": 15,
+      "unit": "rating rows",
+      "reason": "Use the retained ratings for this rater group."
+    },
+    {
+      "step": "Item aggregation",
+      "before": 15,
+      "after": 8,
+      "unit": "rows",
+      "reason": "Summarize ratings within items for equal item weights."
+    },
+    {
+      "step": "Descriptive group 1",
+      "before": 8,
+      "after": 3,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Descriptive group 2",
+      "before": 8,
+      "after": 2,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Descriptive group 3",
+      "before": 8,
+      "after": 3,
+      "unit": "item rows",
+      "reason": "Summarize this item group within the panel."
+    },
+    {
+      "step": "Agreement eligibility",
+      "before": 8,
+      "after": 7,
+      "unit": "items",
+      "reason": "Use items with at least two actual raters for pairwise agreement."
+    },
+    {
+      "step": "Interaction global coverage, group 1",
+      "before": 4,
+      "after": 4,
+      "unit": "items",
+      "reason": "Count items excluded because only one rater group rated them.",
+      "item_group": "base",
+      "excluded_items": 0
+    },
+    {
+      "step": "Interaction global coverage, group 2",
+      "before": 3,
+      "after": 2,
+      "unit": "items",
+      "reason": "Count items excluded because only one rater group rated them.",
+      "item_group": "rare",
+      "excluded_items": 1
+    },
+    {
+      "step": "Interaction global coverage, group 3",
+      "before": 4,
+      "after": 4,
+      "unit": "items",
+      "reason": "Count items excluded because only one rater group rated them.",
+      "item_group": "target",
+      "excluded_items": 0
+    },
+    {
+      "step": "Interaction comparison coverage, group 1",
+      "before": 4,
+      "after": 2,
+      "unit": "items",
+      "reason": "Require the same items in both comparison panels.",
+      "item_group": "base",
+      "rater_group": "beta",
+      "reference_rater_group": "alpha",
+      "excluded_items": 2
+    },
+    {
+      "step": "Interaction comparison coverage, group 2",
+      "before": 2,
+      "after": 1,
+      "unit": "items",
+      "reason": "Require the same items in both comparison panels.",
+      "item_group": "rare",
+      "rater_group": "beta",
+      "reference_rater_group": "alpha",
+      "excluded_items": 1
+    },
+    {
+      "step": "Interaction comparison coverage, group 3",
+      "before": 4,
+      "after": 2,
+      "unit": "items",
+      "reason": "Require the same items in both comparison panels.",
+      "item_group": "target",
+      "rater_group": "beta",
+      "reference_rater_group": "alpha",
+      "excluded_items": 2
+    },
+    {
+      "step": "Interaction matched summaries",
+      "before": 15,
+      "after": 10,
+      "unit": "item-summary rows",
+      "reason": "Use the same items in both panels."
+    },
+    {
+      "step": "Interaction fit eligibility",
+      "before": 10,
+      "after": 8,
+      "unit": "item-summary rows",
+      "reason": "Fit the baseline and groups with at least two matched items."
+    },
+    {
+      "step": "Interaction comparison coverage, group 1",
+      "before": 4,
+      "after": 2,
+      "unit": "items",
+      "reason": "Require the same items in both comparison panels.",
+      "item_group": "base",
+      "rater_group": "gamma",
+      "reference_rater_group": "alpha",
+      "excluded_items": 2
+    },
+    {
+      "step": "Interaction comparison coverage, group 2",
+      "before": 3,
+      "after": 1,
+      "unit": "items",
+      "reason": "Require the same items in both comparison panels.",
+      "item_group": "rare",
+      "rater_group": "gamma",
+      "reference_rater_group": "alpha",
+      "excluded_items": 2
+    },
+    {
+      "step": "Interaction comparison coverage, group 3",
+      "before": 4,
+      "after": 2,
+      "unit": "items",
+      "reason": "Require the same items in both comparison panels.",
+      "item_group": "target",
+      "rater_group": "gamma",
+      "reference_rater_group": "alpha",
+      "excluded_items": 2
+    },
+    {
+      "step": "Interaction matched summaries",
+      "before": 16,
+      "after": 10,
+      "unit": "item-summary rows",
+      "reason": "Use the same items in both panels."
+    },
+    {
+      "step": "Interaction fit eligibility",
+      "before": 10,
+      "after": 8,
+      "unit": "item-summary rows",
+      "reason": "Fit the baseline and groups with at least two matched items."
+    }
+  ],
+  "scripts": {
+    "src/03_run_ratings_tool.py": "d59a8ffb22312668330a76caa5baf9fa1b0e1cb0fc132de4cade9292871dbfa8",
+    "src/ratings_tool/__init__.py": "e410a06cc0c7c23581b2cd352ec108f15759c40d80bb0aef738b543478195367",
+    "src/ratings_tool/analysis.py": "b4a52b56c8aa3b2196acf10bba5b76178af160a400bc9a96b2c7f2474960ceed",
+    "src/ratings_tool/inputs.py": "3e0220c7d0b4398cef4d983e12ac8bddf1caf3714d8d361c35fc6df47890d0f6",
+    "src/ratings_tool/interaction.py": "ad9f1395dcf7c7f1e2b2dec7dff5403781b72ec35b9dacc7b62de2e716be4d4d",
+    "src/ratings_tool/outputs.py": "2b311a69f0bb034eff5ff7f7b9099791bb8f407b3c12aadc62b5c0f4901bf330",
+    "src/ratings_tool/plot_data.py": "1fcb8a22bb510829777e3ff702d0802102d3abcdb651f856160f0c50d03498be"
+  },
+  "artifacts": {
+    "agreement.csv": "ee0700cd3f94a2314bb70c4192e103d82ed926019f2a8153705409024c1aa021",
+    "baseline_differences.png": "1a5dce512d7444ad7a771b7e6ab9c0ffca81f95a9a61f949dead1122b3f0c733",
+    "descriptives.csv": "a7ee555de67a20d9a5e353afb4009c91ffbace7fd72daebf61be215f1937bc9b",
+    "distributions.png": "66d428fdd0c2b936a78870c3d740c984946b73ffa81a6eff0327faa1ba7ee65c",
+    "interaction_comparison_coverage.csv": "3bd1ad671520da8084c9a37cc6d4c21396cb325a926dd3738a9ccb47dc08ff99",
+    "interaction_item_coverage.csv": "2bbf5bb7b18a10405b58aa239c08406313a870d9ee23e9c40fae4c200c0e8842",
+    "interactions.csv": "7e9b811552bddb5096986349c7dddd91557e3a88fc928adf614ac8234bd2c65f",
+    "regressions.csv": "57bb70c8f200125f7328628db94e02b52ecce612ac43c569be18d2881ff3eb7d",
+    "report.md": "ca0687f29cbf70c212836b9eed3f4bc67a4838c3a51667aeb02058e9557362f7",
+    "row_counts.csv": "198ec7a4ce375316d7f18aa958cfa004939977483736ae59bea652e2ff175dbb"
+  }
+}

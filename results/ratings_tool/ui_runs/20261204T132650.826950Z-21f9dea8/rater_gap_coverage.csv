@@ -1,0 +1,5 @@
+rater_group,group,baseline_group,minimum,candidate_raters,qualified_raters,excluded_raters,reason
+focal,target_a,base,5,3,3,0,Require the minimum retained rating count in both item groups.
+focal,target_b,base,5,3,3,0,Require the minimum retained rating count in both item groups.
+reference,target_a,base,5,3,3,0,Require the minimum retained rating count in both item groups.
+reference,target_b,base,5,3,3,0,Require the minimum retained rating count in both item groups.

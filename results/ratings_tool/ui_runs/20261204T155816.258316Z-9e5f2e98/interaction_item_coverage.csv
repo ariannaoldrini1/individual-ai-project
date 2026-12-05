@@ -1,0 +1,12 @@
+group,all_items,shared_items,only_one_panel_items
+BertGeneration,96,0,96
+CTRL,96,0,96
+Fusion,96,0,96
+GPT,96,0,96
+GPT-2,96,0,96
+GPT-2 (tag),96,0,96
+HINT,96,0,96
+Human,96,0,96
+RoBERTa,96,0,96
+TD-VAE,96,0,96
+XLNet,96,0,96

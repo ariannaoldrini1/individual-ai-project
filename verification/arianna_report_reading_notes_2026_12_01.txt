@@ -1,0 +1,37 @@
+Reading notes on human_ratings_analysis.md | 1 December 2026
+
+Passages where I paused
+
+• Research question, “Do expert and non-expert creativity ratings differ between human-written and AI-written stories?” I initially expected a direct test of whether experts and non-experts respond differently to origin. The two regressions each answer a narrower question: within this rater group, how far apart are the human-story and AI-story averages? The reversal is visible, but there is no formal test here comparing the two gaps.
+
+• Study design, “273 stories in the previously defined shared pool.” Shared by which files? Reading this report on its own, I only learn near the end that the selection uses story IDs shared by the filtered non-expert data and the automated-metric data. I would also introduce the 1–5 creativity scale here so that a one-point gap has meaning.
+
+• Study design, “Group means below average these story-level summaries.” Why is a non-expert median something like 2.455? Each story has five non-expert scores. The middle score is that story’s median. Averaging the medians across the 132 human stories gives 2.455. An expert story score instead averages two ratings, so it can end in .5.
+
+• Study design, “it is not merely a completed-status filter.” What exactly qualified a rating? The practical rule is to exclude user 106, keep numeric creativity ratings, then keep ratings for the selected stories. “Student-chosen scope” and “professor-approved revision” also interrupt the methods section. As a reader, I only need to know why the analysis uses existing human judgments.
+
+• Descriptive results, “SD is across stories; quartiles use linear interpolation.” I would explain what the columns tell me before explaining their calculation. For example, the expert SD of 0.782 describes how much the scores of human stories vary. It does not measure how much the two experts disagree on a given story.
+
+• Regression, “the reference groups and aggregation methods differ.” This is the sentence I would correct first. Human-written stories are the reference in BOTH models. The people providing the ratings and the way their ratings are combined differ. “AI-origin indicator” just means 0 for a human story and 1 for an AI story.
+
+• Regression, “HC3 heteroskedasticity-robust standard errors and normal-approximation confidence intervals,” and limitations, “conditional model-based summaries.” I would read these together: the intervals allow score variability to differ between groups, but the calculation treats stories as independent. If the same people judge many stories, that assumption can matter. The R-squared column also needs a definition: 0.457 describes the share of variation in expert story scores accounted for by origin in this sample.
+
+• Agreement, “Source identities are not replaced with repeating pseudo-rater slots.” I could not picture a “slot.” Five distinct people rate each story, and comparing every two of them gives ten pairs. A single rating appears in four pairs. That makes “dependent” much easier to understand.
+
+• Limitations, “personal/LLM verbal anchors” and “bounded ordinal scores.” Anchors are labels attached to scale points, such as “Creative” for 4 on Arianna’s rubric. We know the scores are ordered from 1 to 5. We cannot tell from the numbers alone what wording the original human judges saw, or whether the jump from 1 to 2 felt the same as the jump from 4 to 5.
+
+• Reproducibility and selection, “checksum-pinned,” “full raw-list reconciliation,” “autometric overlap diagnostic,” “DSI,” and “approved shared IDs.” I would need to know which files were compared, which comparison was impossible, what DSI measures, and who or what defined the selection. The table switches between individual ratings and stories, and the final rows split groups rather than removing stories. The sentence listing four unfinished verification activities also needs a short explanation of what evidence counts for each. Arianna built the workbook herself, following step-by-step instructions written by Claude. All results matched the Codex report.
+
+What surprised me
+
+• The direction reverses. Human stories score about 1.23 points higher among experts, while AI stories score about 1.19 points higher among non-experts. The two groups judged the same stories. I would want to know whether the reversal persists if both groups use the same summary, such as a per-story mean.
+• The non-expert medians have striking endpoints. No human story has a non-expert median of 5, and no AI story has a median of 1. An individual judge could still have given either extreme.
+• Just two experts supply all the cleaned expert ratings in the selected pool, compared with 90 distinct non-experts. Even the experts give exactly the same score on only about 37% of stories. I would keep that in mind when reading “expert” as a group label.
+
+Numbers I would check
+
+• Already checked against the supplied CSVs: 132 human + 141 AI = 273 stories. Expert means are 3.606 and 2.376; non-expert means of story medians are 2.455 and 3.645, respectively. Using full precision gives AI minus human differences of −1.230 and +1.191. Subtracting the displayed non-expert values gives +1.190 because each value has already been rounded.
+• Expert cleaning, checked: 1,078 records → 1,030 after excluding user 106 → 958 after dropping missing creativity → 546 for the selected stories. The last reduction is 412 ratings for other story IDs. The 546 retained ratings equal two per story. Non-experts contributed 1,365 ratings, five per story.
+• Agreement, checked: 102 of 273 expert pairs match (37.363%); 784 of 2,730 non-expert pairs match (28.718%). Mean absolute gaps are 0.821 and 1.075 rating points. These are counts of paired ratings, not counts of distinct people.
+• I would reproduce the HC3 standard errors (0.083 and 0.094), the two 95% intervals (−1.392 to −1.068 and 1.007 to 1.374), and the R-squared values (0.457 and 0.375). Matching group means alone does not verify the uncertainty estimates.
+• I would trace the automated-metric step from 431 records to 273 in the underlying source file. The two ratings CSVs confirm that 273 stories were scored, but they cannot establish what the other 158 automated-metric records represent.

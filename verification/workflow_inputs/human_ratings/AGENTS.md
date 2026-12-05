@@ -1,0 +1,3 @@
+# Clean autonomous analysis rules
+
+Work only within my-analysis. Do not modify these inputs, raw/source data or personal ratings. Verify hashes; stop on unexpected input discrepancies. Use local code and existing packages only; never send records/story text/IDs to hosted services. Print aggregate results and row counts/reasons after filters/merges. Preserve actual rater identities locally. Do not read prior analysis code/results/conclusions until your own results are saved. Do not invent completed checks, results, errors or workflow evidence. Keep human questionnaire/provenance/dependence limitations explicit.

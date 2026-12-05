@@ -1,0 +1,8 @@
+table,aggregate_rows,abs_tol
+agreement.csv,2,1e-12
+descriptives.csv,4,1e-12
+interaction_comparison_coverage.csv,2,1e-12
+interaction_item_coverage.csv,2,1e-12
+interactions.csv,1,1e-12
+regressions.csv,2,1e-12
+row_counts.csv,18,1e-12

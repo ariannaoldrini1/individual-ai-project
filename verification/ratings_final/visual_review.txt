@@ -1,0 +1,9 @@
+4 December 2026 — final canonical PDF verification
+
+scripts/smoke_ratings_app.py downloaded the refreshed canonical PDF from
+the local Streamlit app. Poppler rendered all six A4 portrait pages at
+120 dpi. The visual review checked the two panel headlines, the gap
+difference line, the caution, and the final appendix at printable size.
+PyPDF confirmed the exact two-decimal difference and interval, the full
+caution sentence, capitalised item labels and the two named audit rows.
+The appendix kept the previously broken Non-experts label intact.

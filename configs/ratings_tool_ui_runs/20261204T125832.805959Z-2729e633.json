@@ -1,0 +1,32 @@
+{
+  "columns": {
+    "item_id": "item_id",
+    "group": "group",
+    "rating": "rating",
+    "rater_id": "rater_id",
+    "rater_group": "rater_group"
+  },
+  "baseline_group": "human",
+  "aggregation": {
+    "expert": "mean",
+    "nonexpert": "median"
+  },
+  "rating_scale": {
+    "min": 1.0,
+    "max": 5.0
+  },
+  "minimum_ratings_per_group_for_rater_dot": 5,
+  "display_names": {
+    "groups": {
+      "ai": "AI-written",
+      "human": "human-written"
+    },
+    "rater_groups": {
+      "expert": "Experts",
+      "nonexpert": "Non-experts"
+    }
+  },
+  "interaction_reference_rater_group": "nonexpert",
+  "input_csv": "data/derived/creative_story_long.csv",
+  "output_folder": "results/ratings_tool/ui_runs/20261204T125832.805959Z-2729e633"
+}

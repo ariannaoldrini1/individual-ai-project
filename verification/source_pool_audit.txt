@@ -1,0 +1,101 @@
+Working directory: C:\Users\arian\Documents\creative-judges
+Command: & .\.venv\Scripts\python.exe -B .\scripts\audit_source_pool.py
+Script SHA-256: 9c9675f72e0ef45ddb43374dcc331d25346df63d431d6f92276571304f8d6a45
+Exit code: 0
+
+PASS manifest repository matches required public repository: observed=True; expected=True
+PASS manifest commit matches pinned commit: observed=True; expected=True
+PASS source commit: e0a187cd9a54c7a7772ace4c655526efd23bacea
+PASS manifest file entries: observed=5; expected=5
+PASS manifest paths match five required CSVs: observed=True; expected=True
+PASS SHA-256 format for human_eval/filtered_non_expert_data.csv: observed=True; expected=True
+PASS SHA-256 for human_eval/filtered_non_expert_data.csv: observed=True; expected=True
+PASS SHA-256 format for human_eval/autometric_data.csv: observed=True; expected=True
+PASS SHA-256 for human_eval/autometric_data.csv: observed=True; expected=True
+PASS SHA-256 format for human_eval/story_data.csv: observed=True; expected=True
+PASS SHA-256 for human_eval/story_data.csv: observed=True; expected=True
+PASS SHA-256 format for human_eval/story_id_data.csv: observed=True; expected=True
+PASS SHA-256 for human_eval/story_id_data.csv: observed=True; expected=True
+PASS SHA-256 format for human_eval/raw_expert_data.csv: observed=True; expected=True
+PASS SHA-256 for human_eval/raw_expert_data.csv: observed=True; expected=True
+PASS unique column names in filtered_non_expert_data.csv: observed=19; expected=19
+PASS required column filtered_non_expert_data.csv/story_ext_id: observed=True; expected=True
+PASS required column filtered_non_expert_data.csv/story_id: observed=True; expected=True
+PASS required column filtered_non_expert_data.csv/story_author: observed=True; expected=True
+PASS required column filtered_non_expert_data.csv/user_id: observed=True; expected=True
+PASS required column filtered_non_expert_data.csv/eval_id: observed=True; expected=True
+PASS required column filtered_non_expert_data.csv/creativity: observed=True; expected=True
+PASS CSV parsed filtered_non_expert_data.csv: rows=1365
+PASS unique column names in autometric_data.csv: observed=38; expected=38
+PASS required column autometric_data.csv/story_ext_id: observed=True; expected=True
+PASS CSV parsed autometric_data.csv: rows=431
+PASS unique column names in story_data.csv: observed=4; expected=4
+PASS required column story_data.csv/story_ext_id: observed=True; expected=True
+PASS required column story_data.csv/story_author: observed=True; expected=True
+PASS CSV parsed story_data.csv: rows=479
+PASS unique column names in story_id_data.csv: observed=4; expected=4
+PASS required column story_id_data.csv/story_id: observed=True; expected=True
+PASS required column story_id_data.csv/story_ext_id: observed=True; expected=True
+PASS CSV parsed story_id_data.csv: rows=479
+PASS unique column names in raw_expert_data.csv: observed=10; expected=10
+PASS required column raw_expert_data.csv/story_id: observed=True; expected=True
+PASS required column raw_expert_data.csv/user_id: observed=True; expected=True
+PASS required column raw_expert_data.csv/eval_id: observed=True; expected=True
+PASS required column raw_expert_data.csv/creativity: observed=True; expected=True
+PASS CSV parsed raw_expert_data.csv: rows=1078
+PASS filtered non-expert rating records: observed=1365; expected=1365
+PASS raw expert rating records: observed=1078; expected=1078
+PASS non-expert blank story_ext_id: observed=0; expected=0
+PASS non-expert blank story_id: observed=0; expected=0
+PASS autometric blank story_ext_id: observed=0; expected=0
+PASS source story blank story_ext_id: observed=0; expected=0
+PASS ID mapping blank story_id: observed=0; expected=0
+PASS ID mapping blank story_ext_id: observed=0; expected=0
+PASS expert blank story_id: observed=0; expected=0
+PASS filtered non-expert unique stories: observed=273; expected=273
+PASS autometric unique stories: observed=431; expected=431
+PASS duplicate autometric story-ID groups: observed=0; expected=0
+PASS shared story IDs: observed=273; expected=273
+PASS filtered-only story IDs: observed=0; expected=0
+PASS autometric-only story IDs: observed=158; expected=158
+PASS non-expert shared-ID selection: rows 1365 -> 1365; reason=retain shared story IDs
+PASS shared non-expert records: observed=1365; expected=1365
+PASS duplicate mapping internal-ID groups: observed=0; expected=0
+PASS duplicate mapping external-ID groups: observed=0; expected=0
+PASS duplicate source-origin story-ID groups: observed=0; expected=0
+PASS mapping shared-ID selection: rows 479 -> 273; reason=retain shared story IDs
+PASS shared mapping records: observed=273; expected=273
+PASS source-origin shared-ID selection: rows 479 -> 273; reason=retain shared story IDs
+PASS shared source-origin records: observed=273; expected=273
+PASS shared IDs missing source origins: observed=0; expected=0
+PASS non-expert ID-mapping disagreements: observed=0; expected=0
+PASS non-expert/source-origin disagreements: observed=0; expected=0
+PASS shared human origin: observed=132; expected=132
+PASS shared AI origin: observed=141; expected=141
+PASS shared missing or other origins: observed=0; expected=0
+PASS non-expert shared stories: observed=273; expected=273
+PASS non-expert records-per-story histogram: observed={5: 273}; expected={5: 273}
+PASS non-expert stories with wrong distinct-rater count: observed=0; expected=0
+PASS non-expert blank rater IDs: observed=0; expected=0
+PASS non-expert missing or nonnumeric creativity: observed=0; expected=0
+PASS non-expert blank evaluation IDs: observed=0; expected=0
+PASS non-expert duplicate evaluation-ID groups: observed=0; expected=0
+PASS expert test-account exclusion: rows 1078 -> 1030; reason=exclude user_id 106
+PASS expert records after test exclusion: observed=1030; expected=1030
+PASS expert missing-creativity exclusion: rows 1030 -> 958; reason=exclude missing or literal NULL creativity
+PASS expert records after missing-creativity exclusion: observed=958; expected=958
+PASS cleaned expert records without ID mapping: observed=0; expected=0
+PASS expert ID mapping: rows 958 -> 958; reason=attach one-to-one story_id to story_ext_id mapping; keep all records
+PASS expert shared-ID selection: rows 958 -> 546; reason=retain shared story IDs
+PASS shared cleaned expert records: observed=546; expected=546
+PASS expert shared stories: observed=273; expected=273
+PASS expert records-per-story histogram: observed={2: 273}; expected={2: 273}
+PASS expert stories with wrong distinct-rater count: observed=0; expected=0
+PASS expert blank rater IDs: observed=0; expected=0
+PASS expert missing or nonnumeric creativity: observed=0; expected=0
+PASS expert blank evaluation IDs: observed=0; expected=0
+PASS expert duplicate evaluation-ID groups: observed=0; expected=0
+PASS stories with both rating groups: observed=273; expected=273
+PASS all implemented source-file audit checks matched the documented results
+PASS scope: creativity completeness checked; other rating dimensions not established
+PASS read-only audit: no input files or notes modified

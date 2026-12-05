@@ -1,0 +1,2 @@
+rater_group,n_items,actual_raters,pair_comparisons,exact_match_percent,mean_absolute_difference,status
+crowd,1056,22,3168,26.893939393939391,1.2468434343434343,ok

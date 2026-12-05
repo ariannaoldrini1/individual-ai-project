@@ -1,0 +1,3 @@
+rater_group,reference_rater_group,group,candidate_items,matched_items,excluded_items
+beta,alpha,ai,2,2,0
+beta,alpha,human,2,2,0

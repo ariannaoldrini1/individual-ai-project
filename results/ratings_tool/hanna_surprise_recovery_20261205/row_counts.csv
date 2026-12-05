@@ -1,0 +1,28 @@
+step,before,after,unit,reason,item_group,excluded_items
+Rater exclusions,3168,3168,rating rows,Apply configured rater exclusions.,,
+Missing ratings,3168,3168,rating rows,Keep rows with a recorded rating.,,
+Panel 1,3168,3168,rating rows,Use the retained ratings for this rater group.,,
+Item aggregation,3168,1056,rows,Summarize ratings within items for equal item weights.,,
+Descriptive group 1,1056,96,item rows,Summarize this item group within the panel.,,
+Descriptive group 2,1056,96,item rows,Summarize this item group within the panel.,,
+Descriptive group 3,1056,96,item rows,Summarize this item group within the panel.,,
+Descriptive group 4,1056,96,item rows,Summarize this item group within the panel.,,
+Descriptive group 5,1056,96,item rows,Summarize this item group within the panel.,,
+Descriptive group 6,1056,96,item rows,Summarize this item group within the panel.,,
+Descriptive group 7,1056,96,item rows,Summarize this item group within the panel.,,
+Descriptive group 8,1056,96,item rows,Summarize this item group within the panel.,,
+Descriptive group 9,1056,96,item rows,Summarize this item group within the panel.,,
+Descriptive group 10,1056,96,item rows,Summarize this item group within the panel.,,
+Descriptive group 11,1056,96,item rows,Summarize this item group within the panel.,,
+Agreement eligibility,1056,1056,items,Use items with at least two actual raters for pairwise agreement.,,
+"Interaction global coverage, group 1",96,0,items,Count items excluded because only one rater group rated them.,BertGeneration,96
+"Interaction global coverage, group 2",96,0,items,Count items excluded because only one rater group rated them.,CTRL,96
+"Interaction global coverage, group 3",96,0,items,Count items excluded because only one rater group rated them.,Fusion,96
+"Interaction global coverage, group 4",96,0,items,Count items excluded because only one rater group rated them.,GPT,96
+"Interaction global coverage, group 5",96,0,items,Count items excluded because only one rater group rated them.,GPT-2,96
+"Interaction global coverage, group 6",96,0,items,Count items excluded because only one rater group rated them.,GPT-2 (tag),96
+"Interaction global coverage, group 7",96,0,items,Count items excluded because only one rater group rated them.,HINT,96
+"Interaction global coverage, group 8",96,0,items,Count items excluded because only one rater group rated them.,Human,96
+"Interaction global coverage, group 9",96,0,items,Count items excluded because only one rater group rated them.,RoBERTa,96
+"Interaction global coverage, group 10",96,0,items,Count items excluded because only one rater group rated them.,TD-VAE,96
+"Interaction global coverage, group 11",96,0,items,Count items excluded because only one rater group rated them.,XLNet,96

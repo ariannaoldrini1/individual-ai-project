@@ -1,0 +1,14 @@
+4 December 2026 — canonical design PDF verification
+
+scripts/smoke_ratings_app.py downloaded the final canonical PDF from
+the local Streamlit server. Poppler rendered all six pages at 120 dpi.
+The visual review checked page margins, the title and dark heading
+bars, table lines and headers, callout text, both plots, and the final
+provenance footer. No content was clipped.
+
+PyPDF verified every MediaBox at 595.276 × 841.890 points (A4 portrait),
+the embedded local Georgia and Arial fonts, sequential page numbers,
+two-decimal headlines, three-decimal estimates, plot descriptions and
+interpretations, the final row-count appendix, and a single provenance
+footer on the last page. The extracted text passed the non-causal
+wording check.

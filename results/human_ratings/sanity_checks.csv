@@ -1,0 +1,83 @@
+check,observed,expected,passed
+pinned commit,e0a187cd9a54c7a7772ace4c655526efd23bacea,e0a187cd9a54c7a7772ace4c655526efd23bacea,True
+source repository,https://github.com/mismayil/creative-story-gen,https://github.com/mismayil/creative-story-gen,True
+manifest paths,"['human_eval/autometric_data.csv', 'human_eval/filtered_non_expert_data.csv', 'human_eval/raw_expert_data.csv', 'human_eval/story_data.csv', 'human_eval/story_id_data.csv']","['human_eval/autometric_data.csv', 'human_eval/filtered_non_expert_data.csv', 'human_eval/raw_expert_data.csv', 'human_eval/story_data.csv', 'human_eval/story_id_data.csv']",True
+input hash filtered_non_expert_data.csv,540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82,540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82,True
+manifest hash filtered_non_expert_data.csv,['540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82'],['540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82'],True
+input hash autometric_data.csv,8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443,8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443,True
+manifest hash autometric_data.csv,['8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443'],['8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443'],True
+input hash story_data.csv,2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c,2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c,True
+manifest hash story_data.csv,['2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c'],['2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c'],True
+input hash story_id_data.csv,ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce,ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce,True
+manifest hash story_id_data.csv,['ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce'],['ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce'],True
+input hash raw_expert_data.csv,8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c,8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c,True
+manifest hash raw_expert_data.csv,['8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c'],['8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c'],True
+duplicate columns filtered_non_expert_data.csv,0,0,True
+required columns filtered_non_expert_data.csv,True,True,True
+CSV width filtered_non_expert_data.csv,19,19,True
+duplicate columns autometric_data.csv,0,0,True
+required columns autometric_data.csv,True,True,True
+CSV width autometric_data.csv,38,38,True
+duplicate columns story_data.csv,0,0,True
+required columns story_data.csv,True,True,True
+CSV width story_data.csv,4,4,True
+duplicate columns story_id_data.csv,0,0,True
+required columns story_id_data.csv,True,True,True
+CSV width story_id_data.csv,4,4,True
+duplicate columns raw_expert_data.csv,0,0,True
+required columns raw_expert_data.csv,True,True,True
+CSV width raw_expert_data.csv,10,10,True
+duplicate IDs mapping,0,0,True
+blank IDs mapping,0,0,True
+duplicate IDs mapping external,0,0,True
+blank IDs mapping external,0,0,True
+duplicate IDs story table,0,0,True
+blank IDs story table,0,0,True
+duplicate IDs autometric,0,0,True
+blank IDs autometric,0,0,True
+mapping records,479,479,True
+source story records,479,479,True
+raw expert records,1078,1078,True
+filtered nonexpert records,1365,1365,True
+autometric stories,431,431,True
+target pool,273,273,True
+filtered-only IDs,0,0,True
+pool IDs missing source stories,0,0,True
+pool IDs missing mapping,0,0,True
+nonfinite target DSI,0,0,True
+experts after test exclusion,1030,1030,True
+cleaned expert records before pool,958,958,True
+cleaned expert IDs without mapping,0,0,True
+pool expert ratings,546,546,True
+pool nonexpert ratings,1365,1365,True
+nonexpert mapping disagreements,0,0,True
+expert blank rater IDs,0,0,True
+expert duplicate evaluation IDs,0,0,True
+expert blank evaluation IDs,0,0,True
+expert duplicate story/rater rows,0,0,True
+expert nonfinite creativity,0,0,True
+expert observed release categories,True,True,True
+expert complete story count,273,273,True
+expert records per story,True,True,True
+expert distinct raters per story,True,True,True
+expert actual source raters,2,2,True
+nonexpert blank rater IDs,0,0,True
+nonexpert duplicate evaluation IDs,0,0,True
+nonexpert blank evaluation IDs,0,0,True
+nonexpert duplicate story/rater rows,0,0,True
+nonexpert nonfinite creativity,0,0,True
+nonexpert observed release categories,True,True,True
+nonexpert complete story count,273,273,True
+nonexpert records per story,True,True,True
+nonexpert distinct raters per story,True,True,True
+nonexpert actual source raters,90,90,True
+mapping/source origins,0,0,True
+nonexpert/source origins,0,0,True
+other/missing origins,0,0,True
+eligible human stories,132,132,True
+eligible AI stories,141,141,True
+eligible stories,273,273,True
+story-11 mapping,True,True,True
+story-11 cleaned mean,2.5,2.5,True
+OLS equals mean difference expert_mean,True,True,True
+OLS equals mean difference nonexpert_median,True,True,True

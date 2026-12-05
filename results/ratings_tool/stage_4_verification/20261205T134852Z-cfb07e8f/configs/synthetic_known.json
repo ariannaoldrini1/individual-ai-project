@@ -1,0 +1,21 @@
+{
+  "input_csv": "data/derived/ratings_synthetic_known.csv",
+  "columns": {
+    "item_id": "item_id",
+    "group": "group",
+    "rating": "rating",
+    "rater_id": "rater_id",
+    "rater_group": "rater_group"
+  },
+  "baseline_group": "base",
+  "aggregation": {
+    "reference": "mean",
+    "focal": "mean"
+  },
+  "rating_scale": {
+    "min": 1,
+    "max": 5
+  },
+  "interaction_reference_rater_group": "reference",
+  "output_folder": "results/ratings_tool/stage_4_verification/20261205T134852Z-cfb07e8f/synthetic_known"
+}

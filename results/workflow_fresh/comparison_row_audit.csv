@@ -1,0 +1,19 @@
+step,before,after,reason
+Expert test-account filter,1078,1030,Exclude test activity
+Expert creativity filter,1030,958,Require an observed creativity score
+Expert story-map join,958,958,Attach canonical external key and origin
+Expert rater-story aggregation,958,958,Give each judge one weight per story by averaging any repeat ratings
+Non-expert creativity filter,1365,1365,Require an observed creativity score
+Non-expert story-map join,1365,1365,Attach canonical external key and origin
+Non-expert rater-story aggregation,1365,1365,Give each judge one weight per story by averaging any repeat ratings
+Non-expert unique story grouping,1365,273,Identify the distinct stories with non-expert creativity ratings
+Metric overlap join from non-expert stories,273,273,Recreate the earlier study's story eligibility
+Metric overlap join from metrics,431,273,Measure metric coverage on non-expert rated stories
+Expert target join,958,546,Use the earlier metric-overlap story pool
+Non-expert target join,1365,1365,Use the earlier metric-overlap story pool
+Expert mean and median aggregation,546,273,Compute earlier and fresh story-level outcomes on the same stories
+Non-expert mean and median aggregation,1365,273,Compute earlier and fresh story-level outcomes on the same stories
+Comparison summary join from Expert,273,273,Align outcomes from both groups for the same story
+Comparison summary join from Non-expert,273,273,Align outcomes from both groups for the same story
+Comparison split by human,273,132,Use origin-specific stories for paired bootstrap and group summaries
+Comparison split by AI,273,141,Use origin-specific stories for paired bootstrap and group summaries

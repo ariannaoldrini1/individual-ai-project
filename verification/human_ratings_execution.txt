@@ -1,0 +1,41 @@
+Performer: Codex assistant. Two local script runs; not a guided/autonomous/fresh-chat or personal check.
+
+COMMAND: C:\Users\arian\Documents\my-analysis\.venv-my-analysis\Scripts\python.exe -B -I -X utf8 C:\Users\arian\Documents\my-analysis\src\01_analyze_human_ratings.py
+
+RUN 1
+PASS all five source checksums verified before outcome calculations
+FLOW documented overlap: 273 -> 273 stories; reason=filtered nonexpert IDs shared with autometric IDs
+FLOW autometric overlap diagnostic: 431 -> 273 records; reason=check DSI on target IDs; no DSI-based new exclusions
+FLOW expert test-account exclusion: 1078 -> 1030 records; reason=documented source test-account rule
+FLOW expert missing-creativity exclusion: 1030 -> 958 records; reason=repository rule excludes missing/NULL creativity; not a completed-status rule
+FLOW expert ID mapping: 958 -> 958 records; reason=one-to-one source story mapping; retain all cleaned records
+FLOW expert target-pool selection: 958 -> 546 records; reason=retain the approved shared IDs
+FLOW nonexpert target-pool selection: 1365 -> 1365 records; reason=retain the approved shared IDs
+FLOW join story rating summaries: 273 -> 273 stories; reason=one expert mean and one nonexpert median for each shared story
+FLOW attach actual origins: 273 -> 273 stories; reason=source human/AI origin; never use authorship guesses
+FLOW descriptive group expert_mean/human: 273 -> 132 stories; reason=report the two actual-origin groups without changing eligibility
+FLOW descriptive group expert_mean/ai: 273 -> 141 stories; reason=report the two actual-origin groups without changing eligibility
+FLOW descriptive group nonexpert_median/human: 273 -> 132 stories; reason=report the two actual-origin groups without changing eligibility
+FLOW descriptive group nonexpert_median/ai: 273 -> 141 stories; reason=report the two actual-origin groups without changing eligibility
+RESULT expert_mean: AI-minus-human=-1.230174; HC3 95% CI [-1.392212, -1.068136]; n=273
+RESULT nonexpert_median: AI-minus-human=1.190845; HC3 95% CI [1.007292, 1.374397]; n=273
+PASS analysis completed locally; only aggregate artifacts and report written
+
+RUN 2
+PASS all five source checksums verified before outcome calculations
+FLOW documented overlap: 273 -> 273 stories; reason=filtered nonexpert IDs shared with autometric IDs
+FLOW autometric overlap diagnostic: 431 -> 273 records; reason=check DSI on target IDs; no DSI-based new exclusions
+FLOW expert test-account exclusion: 1078 -> 1030 records; reason=documented source test-account rule
+FLOW expert missing-creativity exclusion: 1030 -> 958 records; reason=repository rule excludes missing/NULL creativity; not a completed-status rule
+FLOW expert ID mapping: 958 -> 958 records; reason=one-to-one source story mapping; retain all cleaned records
+FLOW expert target-pool selection: 958 -> 546 records; reason=retain the approved shared IDs
+FLOW nonexpert target-pool selection: 1365 -> 1365 records; reason=retain the approved shared IDs
+FLOW join story rating summaries: 273 -> 273 stories; reason=one expert mean and one nonexpert median for each shared story
+FLOW attach actual origins: 273 -> 273 stories; reason=source human/AI origin; never use authorship guesses
+FLOW descriptive group expert_mean/human: 273 -> 132 stories; reason=report the two actual-origin groups without changing eligibility
+FLOW descriptive group expert_mean/ai: 273 -> 141 stories; reason=report the two actual-origin groups without changing eligibility
+FLOW descriptive group nonexpert_median/human: 273 -> 132 stories; reason=report the two actual-origin groups without changing eligibility
+FLOW descriptive group nonexpert_median/ai: 273 -> 141 stories; reason=report the two actual-origin groups without changing eligibility
+RESULT expert_mean: AI-minus-human=-1.230174; HC3 95% CI [-1.392212, -1.068136]; n=273
+RESULT nonexpert_median: AI-minus-human=1.190845; HC3 95% CI [1.007292, 1.374397]; n=273
+PASS analysis completed locally; only aggregate artifacts and report written

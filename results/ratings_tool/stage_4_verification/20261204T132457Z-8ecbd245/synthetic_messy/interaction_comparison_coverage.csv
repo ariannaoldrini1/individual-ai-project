@@ -1,0 +1,7 @@
+rater_group,reference_rater_group,group,candidate_items,matched_items,excluded_items
+beta,alpha,base,4,2,2
+beta,alpha,rare,2,1,1
+beta,alpha,target,4,2,2
+gamma,alpha,base,4,2,2
+gamma,alpha,rare,3,1,2
+gamma,alpha,target,4,2,2

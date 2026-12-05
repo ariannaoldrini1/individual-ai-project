@@ -1,0 +1,25 @@
+2026-12-04 13:35:17.392 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Rater exclusions: 1911 -> 1911 rating rows. Apply configured rater exclusions.
+Missing ratings: 1911 -> 1911 rating rows. Keep rows with a recorded rating.
+Panel 1: 1911 -> 546 rating rows. Use the retained ratings for this rater group.
+Item aggregation: 546 -> 273 rows. Summarize ratings within items for equal item weights.
+Descriptive group 1: 273 -> 141 item rows. Summarize this item group within the panel.
+Descriptive group 2: 273 -> 132 item rows. Summarize this item group within the panel.
+Agreement eligibility: 273 -> 273 items. Use items with at least two actual raters for pairwise agreement.
+Panel 2: 1911 -> 1365 rating rows. Use the retained ratings for this rater group.
+Item aggregation: 1365 -> 273 rows. Summarize ratings within items for equal item weights.
+Descriptive group 1: 273 -> 141 item rows. Summarize this item group within the panel.
+Descriptive group 2: 273 -> 132 item rows. Summarize this item group within the panel.
+Agreement eligibility: 273 -> 273 items. Use items with at least two actual raters for pairwise agreement.
+Interaction global coverage, group 1: 141 -> 141 items. Count items excluded because only one rater group rated them.
+Interaction global coverage, group 2: 132 -> 132 items. Count items excluded because only one rater group rated them.
+Interaction comparison coverage, group 1: 141 -> 141 items. Require the same items in both comparison panels.
+Interaction comparison coverage, group 2: 132 -> 132 items. Require the same items in both comparison panels.
+Interaction matched summaries: 546 -> 546 item-summary rows. Use the same items in both panels.
+Interaction fit eligibility: 546 -> 546 item-summary rows. Fit the baseline and groups with at least two matched items.
+Ratings analysis completed. Aggregate artifacts and manifest saved.
+PASS F. Untouched canonical UI run results/ratings_tool/ui_runs/20261204T123528.798417Z-73c26c61 matches the fresh CLI and saved canonical runs in seven tables at 1e-12.
+PASS F. Changing the config applied it immediately and discarded the stale Run click.
+PASS F. Broken fixture showed its validation error and audit, with no run or config left.
+PASS F. A CSV selected without a config requires an explicit interaction reference.
+Verification outputs: results/ratings_tool/stage_4_verification/20261204T123516Z-6c597f8d

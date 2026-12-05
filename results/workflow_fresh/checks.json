@@ -1,0 +1,13 @@
+{
+  "expert_valid_with_noncompleted_status": 0,
+  "nonexpert_story_ext_id_mismatches": 0,
+  "nonexpert_story_author_mismatches": 0,
+  "Expert unique raters": 2,
+  "Non-expert unique raters": 90,
+  "Expert unique raters on shared stories": 2,
+  "Non-expert unique raters on shared stories": 90,
+  "verified": [
+    "Direct difference of within-story group gaps agrees with interaction contrast",
+    "Shared rating totals agree between the story-level and rater-story joins"
+  ]
+}

@@ -1,0 +1,2 @@
+rater_group,reference_rater_group,group,baseline_group,matched_group_items,matched_baseline_items,model_items,stacked_rows,estimate,clustered_se,ci95_low,ci95_high,status
+beta,alpha,ai,human,2,2,4,8,-0.34999999999999909,0.054006172486731958,-0.45585015301685172,-0.24414984698314648,ok

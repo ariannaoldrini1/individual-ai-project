@@ -1,0 +1,9 @@
+4 December 2026 — canonical PDF verification
+
+scripts/smoke_ratings_app.py downloaded the final PDF from the local
+Streamlit server. Poppler rendered all eight pages at 120 dpi. The
+review checked the display names in the tables and plots, position
+of the captions, and both Technical appendix pages. PyPDF extraction
+confirmed the named reversal caption, aggregation and ratings per
+item, one-decimal percentages, all six signed counts, hidden all-ok
+status columns, and the absence of the tested causal phrases.

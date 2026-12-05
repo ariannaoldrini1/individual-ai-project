@@ -1,0 +1,57 @@
+{
+  "tests": {
+    "ratings_tool_A_through_F": "passed",
+    "live_streamlit_smoke": "passed",
+    "non_causal_and_multiple_comparisons_wording": "passed",
+    "single_rater_group_and_many_comparison_layouts": "passed",
+    "saved_hanna_results_page_and_pdf": "passed"
+  },
+  "creative_story": {
+    "pdf": "verification/ratings_group_layout/creative_story_canonical.pdf",
+    "sha256": "6f1f94feab4294b627962ec78fae9bc1dfe0c79edc38ca7e7a331e3208a2717c",
+    "pages": 6,
+    "non_appendix_pages_rendered_identically": 5,
+    "appendix_label_changes": [
+      {
+        "row": 5,
+        "column": "Step",
+        "before": "Descriptive group 1",
+        "after": "AI-written"
+      },
+      {
+        "row": 6,
+        "column": "Step",
+        "before": "Descriptive group 2",
+        "after": "Human-written"
+      },
+      {
+        "row": 10,
+        "column": "Step",
+        "before": "Descriptive group 1",
+        "after": "AI-written"
+      },
+      {
+        "row": 11,
+        "column": "Step",
+        "before": "Descriptive group 2",
+        "after": "Human-written"
+      }
+    ],
+    "fresh_run": "results/ratings_tool/ui_runs/20261205T135753.771954Z-58d04fa7",
+    "matching_analytical_artifacts": 13
+  },
+  "hanna": {
+    "pdf_sha256": "37aa3e7c90f8909157190ba244409a05e5b0213704b9df34f1d2c06641d6163d",
+    "verified_archived_run": "results/ratings_tool/hanna_surprise",
+    "appendix_rows_before": 27,
+    "appendix_rows_after": 16,
+    "pdf": "verification/ratings_group_layout/hanna_surprise.pdf",
+    "pages": 7,
+    "chart_title_and_image_pages": {
+      "Mean scores by group": 4,
+      "Rater-by-rater gaps": 5
+    },
+    "analytics": "Validated saved manifest and artifacts. No fresh run used the duplicate-header input.",
+    "current_derived_csv_sha256": "ff0af5213aeefd2f9aa586703682c37ed6f2938d9e428e8613538ae80e26b30e"
+  }
+}

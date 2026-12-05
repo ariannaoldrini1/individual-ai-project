@@ -1,0 +1,22 @@
+{
+  "columns": {
+    "item_id": "Story ID",
+    "group": "Origin",
+    "rating": "Creativity Score",
+    "rater_id": "Reviewer ID",
+    "rater_group": "Panel"
+  },
+  "baseline_group": "human",
+  "aggregation": {
+    "expert": "mean",
+    "nonexpert": "mean"
+  },
+  "rating_scale": {
+    "min": 1.0,
+    "max": 5.0
+  },
+  "minimum_ratings_per_group_for_rater_dot": 2,
+  "interaction_reference_rater_group": "nonexpert",
+  "input_csv": "data/derived/.ratings-redesign-6s8tqh9u/privacy_fixture.csv",
+  "output_folder": "results/ratings_tool/ui_runs/20261204T125709.738520Z-8b082ae9"
+}

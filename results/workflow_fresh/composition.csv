@@ -1,0 +1,9 @@
+pool,group,origin,stories,ratings,rater_story_pairs,min_judges_per_story,max_judges_per_story
+Shared stories,Expert,human,132,264,264,2,2
+Shared stories,Expert,AI,141,282,282,2,2
+All stories rated by group,Expert,human,236,472,472,2,2
+All stories rated by group,Expert,AI,243,486,486,2,2
+Shared stories,Non-expert,human,132,660,660,5,5
+Shared stories,Non-expert,AI,141,705,705,5,5
+All stories rated by group,Non-expert,human,132,660,660,5,5
+All stories rated by group,Non-expert,AI,141,705,705,5,5

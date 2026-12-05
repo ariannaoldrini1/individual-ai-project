@@ -1,0 +1,6 @@
+rater_group,group,baseline_group,anonymous_code,gap
+expert,ai,human,dot-0001,-1
+expert,ai,human,dot-0002,2
+expert,ai,human,dot-0003,4
+nonexpert,ai,human,dot-0001,-1
+nonexpert,ai,human,dot-0002,1

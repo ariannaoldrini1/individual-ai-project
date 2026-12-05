@@ -1,0 +1,4 @@
+fixture,input_rows,retained_rows,exit_status,diagnostic
+out_of_range,2,2,1,1 retained ratings are outside the configured rating scale.
+duplicate,3,3,1,1 duplicate rater–item rows beyond the first row per pair.
+missing_baseline,2,2,1,The configured baseline is missing in 1 rater groups.

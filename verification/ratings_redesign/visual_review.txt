@@ -1,0 +1,16 @@
+4 December 2026 — PDF verification, Codex
+
+The final canonical PDF was downloaded from the localhost Streamlit
+server using scripts/smoke_ratings_app.py. The final synthetic PDF was
+produced by scripts/test_ratings_redesign.py. The local PyPDF reader
+verified the association statement, plot headings, settings, eligibility
+counts, glossary, and manifest. The synthetic checks also verified the
+selected comparison and absence of planted source identifiers and
+anonymous dot codes from extracted text.
+
+Poppler pdftoppm rendered the eight canonical pages and nine synthetic
+pages at 120 dpi. Codex reviewed the page layouts, plot legends,
+table headers, pagination, and side-by-side comparison. The final
+comparison and its text were rechecked after a wording correction.
+Earlier reviewed PDF copies are retained for Arianna at the two
+original verification paths.

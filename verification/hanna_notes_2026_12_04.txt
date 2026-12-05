@@ -1,0 +1,34 @@
+HANNA demonstration — notes
+Date: 4 December 2026
+Codex model (as displayed in the UI): GPT-6.2 Sol Medium
+
+1. Plan review
+Codex's plan reviewed and approved. At Claude's suggestion, I added a requirement: an automatic caution about unadjusted multiple comparisons whenever a rater group has several comparisons against the baseline (10 here). The creative-story outputs (one comparison) were to be unaffected.
+
+2. Stage 1 — privacy-safe adapter
+All expected counts met: 3,168 ratings, 1,056 stories, 11 groups × 96 stories, 3 distinct raters per story, Surprise ratings 1–5, no missing values, no duplicate story–rater pairs. Story text, prompts, the reference human story, the Name field, Assignment IDs and work time were excluded at import; Worker IDs were replaced by codes and no lookup was saved; no private values were displayed.
+Only 22 distinct crowd raters produced all ratings (about 144 each on average; Claude pointed this out), so results depend strongly on a small group of people.
+I opened .gitignore and confirmed /data/external/ and /data/derived/hanna_long.csv are listed, along with the virtual-environment and uv cache folders.
+
+3. Stage 2 — results (Surprise, baseline Human-written)
+All ten systems were rated lower than Human-written stories, by 0.94 (GPT-2 (tag)) to 1.60 (HINT) points; all 95% HC3 intervals exclude zero. The intervals are not adjusted for the 10 comparisons; the report says so.
+Crowd agreement: 26.9% exact matches, average gap 1.247 points.
+Rater-by-rater: only 5–7 of 22 raters qualified per comparison (the work was spread unevenly); nearly all qualifying raters were below zero for every system.
+The interaction was skipped because there is only one rater group. UI and command-line tables were byte-identical.
+This is a demonstration that the tool works on another dataset, not evidence on my research question: the systems are older story generators (GPT-2, BERT, CTRL, …), the criterion is Surprise rather than overall creativity, and raters saw the human reference story alongside each story.
+
+4. My Excel check (without an agent)
+On data/derived/hanna_long.csv: Human mean 3.152778 (tool 3.153); HINT minus Human −1.59722 (tool −1.597). Each story has exactly 3 ratings, so the mean of ratings equals the mean of story means.
+Evidence: verification/hanna_excel_check_2026_12_04.png
+
+5. PDF review and fix round
+I sent the first HANNA PDF to Claude for review. All numbers were correct, but Claude found that the report text was designed for two rater groups and one comparison: a ten-sentence headline, R² repeated ten times, empty interaction sections, and "96 items left out" rows suggesting lost data. I decided to fix it and asked Codex to adapt the report text for many comparison groups and a single rater group (presentation only).
+
+6. After the fix
+HANNA text fix done; creative-story report changed only in the appendix labels. Codex reported that a "pre-existing duplicate header" blocked a fresh HANNA run and regenerated the PDF from the saved run instead. I asked it to explain, fix and rerun from scratch.
+Checked the fixed HANNA PDF: ranked headline list, R² once, multiple-comparisons caution, no empty interaction sections, system names in the appendix. Codex found data/derived/hanna_long.csv had been altered (two empty-header columns added; analysis values unchanged); the adapter restored the exact original and a fresh run reproduced all 4 December results byte for byte.
+Likely cause: I saved data/derived/hanna_long.csv in Excel after my manual check, which added two empty-header columns. My mistake; Claude's instructions had not said to work on a copy. Detected because the tool's validation refused the altered file; the adapter restored the exact original and a fresh run reproduced all results.
+
+Checked the source paper myself (arXiv:2411.02316, HTML version) on 5 December: creativity table confirms experts human 3.58 vs AI 2.33 and non-experts human 2.45 vs AI 3.65 (standard deviations also close to mine); experts were trained research assistants; non-experts recruited on Prolific. [Explanation sentence: found / not found.] [431 stories: confirmed / differs.]
+
+Checked the source paper myself (arXiv:2411.02316 v5, HTML) on 5 December: the creativity table confirms experts human 3.58 vs AI 2.33 and non-experts human 2.45 vs AI 3.65; the text reports experts 1.25 points higher for human stories (t = −19.34, p < .001) and non-experts 1.19 points higher for AI stories (t = 12.76, p < .001); experts were trained research assistants; non-experts were recruited on Prolific. Explanation sentence (experts vs non-experts tracking different features) not found within the time I allowed; removed from the report. Added instead what I read: experts identified the author correctly 94% of the time, non-experts 81%; the study's metrics describe AI stories as linguistically more complex and verbose yet less creative.

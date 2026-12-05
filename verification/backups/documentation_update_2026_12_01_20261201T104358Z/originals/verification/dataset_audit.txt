@@ -1,0 +1,242 @@
+Audit UTC timestamp: "2026-11-30T14:52:59.653665+00:00"
+Working directory: "C:\\Users\\arian\\Documents\\my-analysis"
+Command: "& .\\.venv-my-analysis\\Scripts\\python.exe -B -I -X utf8 .\\scripts\\audit_dataset.py"
+Python / PyArrow: ["3.12.16", "26.0.1"]
+Scope: "479-row raw release, separate from approved 273-story pool; no human references, sampling, scoring, cleaning, or exclusions"
+Output privacy: "Aggregate only; no IDs, story text, individual ratings, rater IDs, or authorship guesses"
+SHA-256 data/raw/train-00000-of-00001.parquet: "364aed74294510697084bda4e171773d1e42f3e9402f01e051832236c102e65a"
+SHA-256 data/source/creative-story-gen/manifest.json: "b264ee10795a245d06c0a35cf142bf065b7be8962e7d295dfaa34d1129d4681a"
+SHA-256 scripts/audit_dataset.py: "b61aac5443b8141a57c72d53c0010d4638beef7f568254c9e8d5211e80d2f4ab"
+SHA-256 plan.md: "85c2a4d7f7a9d14eedc3840505447b93d248e7730d9e5fc4f23bc52a2d304412"
+SHA-256 data/derived/Personal_ratings_15: "558bb9224972e9b291d0ecde17ffffd0fb4a35959c6477ce4edf1aa68f579e59"
+SHA-256 data/source/creative-story-gen/human_eval/filtered_non_expert_data.csv: "540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82"
+SHA-256 data/source/creative-story-gen/human_eval/autometric_data.csv: "8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443"
+SHA-256 data/source/creative-story-gen/human_eval/story_data.csv: "2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c"
+SHA-256 data/source/creative-story-gen/human_eval/story_id_data.csv: "ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce"
+SHA-256 data/source/creative-story-gen/human_eval/raw_expert_data.csv: "8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c"
+PASS source repository: {"expected": "https://github.com/mismayil/creative-story-gen", "observed": "https://github.com/mismayil/creative-story-gen"}
+PASS source commit: {"expected": "e0a187cd9a54c7a7772ace4c655526efd23bacea", "observed": "e0a187cd9a54c7a7772ace4c655526efd23bacea"}
+PASS manifest file count: {"expected": 5, "observed": 5}
+PASS manifest paths: {"expected": ["human_eval/autometric_data.csv", "human_eval/filtered_non_expert_data.csv", "human_eval/raw_expert_data.csv", "human_eval/story_data.csv", "human_eval/story_id_data.csv"], "observed": ["human_eval/autometric_data.csv", "human_eval/filtered_non_expert_data.csv", "human_eval/raw_expert_data.csv", "human_eval/story_data.csv", "human_eval/story_id_data.csv"]}
+PASS pinned bytes filtered_non_expert_data.csv: {"expected": "540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82", "observed": "540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82"}
+PASS manifest checksum filtered_non_expert_data.csv: {"expected": ["540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82"], "observed": ["540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82"]}
+PASS pinned bytes autometric_data.csv: {"expected": "8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443", "observed": "8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443"}
+PASS manifest checksum autometric_data.csv: {"expected": ["8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443"], "observed": ["8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443"]}
+PASS pinned bytes story_data.csv: {"expected": "2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c", "observed": "2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c"}
+PASS manifest checksum story_data.csv: {"expected": ["2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c"], "observed": ["2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c"]}
+PASS pinned bytes story_id_data.csv: {"expected": "ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce", "observed": "ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce"}
+PASS manifest checksum story_id_data.csv: {"expected": ["ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce"], "observed": ["ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce"]}
+PASS pinned bytes raw_expert_data.csv: {"expected": "8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c", "observed": "8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c"}
+PASS manifest checksum raw_expert_data.csv: {"expected": ["8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c"], "observed": ["8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c"]}
+PASS raw checksum against recorded inventory (not proof of remote provenance): {"expected": "364aed74294510697084bda4e171773d1e42f3e9402f01e051832236c102e65a", "observed": "364aed74294510697084bda4e171773d1e42f3e9402f01e051832236c102e65a"}
+PASS duplicate source column names filtered_non_expert_data.csv: {"expected": 0, "observed": 0}
+PASS malformed CSV row widths filtered_non_expert_data.csv: {"expected": 0, "observed": 0}
+source rows filtered_non_expert_data.csv: 1365
+PASS duplicate source column names autometric_data.csv: {"expected": 0, "observed": 0}
+PASS malformed CSV row widths autometric_data.csv: {"expected": 0, "observed": 0}
+source rows autometric_data.csv: 431
+PASS duplicate source column names story_data.csv: {"expected": 0, "observed": 0}
+PASS malformed CSV row widths story_data.csv: {"expected": 0, "observed": 0}
+source rows story_data.csv: 479
+PASS duplicate source column names story_id_data.csv: {"expected": 0, "observed": 0}
+PASS malformed CSV row widths story_id_data.csv: {"expected": 0, "observed": 0}
+source rows story_id_data.csv: 479
+PASS duplicate source column names raw_expert_data.csv: {"expected": 0, "observed": 0}
+PASS malformed CSV row widths raw_expert_data.csv: {"expected": 0, "observed": 0}
+source rows raw_expert_data.csv: 1078
+PASS raw row count: {"expected": 479, "observed": 479}
+PASS raw columns and order: {"expected": ["id", "item_id", "author", "story", "expert_creativity", "non_expert_creativity", "expert_originality", "non_expert_originality", "expert_surprise", "non_expert_surprise", "expert_value", "non_expert_value", "expert_author", "non_expert_author"], "observed": ["id", "item_id", "author", "story", "expert_creativity", "non_expert_creativity", "expert_originality", "non_expert_originality", "expert_surprise", "non_expert_surprise", "expert_value", "non_expert_value", "expert_author", "non_expert_author"]}
+PASS duplicate Parquet column names: {"expected": 0, "observed": 0}
+Parquet schema (field names/types only): {"author": "string", "expert_author": "list<element: string>", "expert_creativity": "list<element: double>", "expert_originality": "list<element: double>", "expert_surprise": "list<element: double>", "expert_value": "list<element: double>", "id": "string", "item_id": "string", "non_expert_author": "list<element: string>", "non_expert_creativity": "list<element: double>", "non_expert_originality": "list<element: double>", "non_expert_surprise": "list<element: double>", "non_expert_value": "list<element: double>", "story": "string"}
+missingness id: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type id: {"expected": true, "observed": true}
+missingness item_id: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type item_id: {"expected": true, "observed": true}
+missingness author: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type author: {"expected": true, "observed": true}
+missingness story: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type story: {"expected": true, "observed": true}
+missingness expert_creativity: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type expert_creativity: {"expected": true, "observed": true}
+missingness non_expert_creativity: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type non_expert_creativity: {"expected": true, "observed": true}
+missingness expert_originality: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type expert_originality: {"expected": true, "observed": true}
+missingness non_expert_originality: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type non_expert_originality: {"expected": true, "observed": true}
+missingness expert_surprise: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type expert_surprise: {"expected": true, "observed": true}
+missingness non_expert_surprise: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type non_expert_surprise: {"expected": true, "observed": true}
+missingness expert_value: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type expert_value: {"expected": true, "observed": true}
+missingness non_expert_value: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type non_expert_value: {"expected": true, "observed": true}
+missingness expert_author: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type expert_author: {"expected": true, "observed": true}
+missingness non_expert_author: {"blank_strings": 0, "missing_marker_strings": 0, "null_cells": 0}
+PASS field type non_expert_author: {"expected": true, "observed": true}
+PASS missing scalar id: {"expected": 0, "observed": 0}
+PASS missing scalar item_id: {"expected": 0, "observed": 0}
+PASS missing scalar author: {"expected": 0, "observed": 0}
+PASS missing scalar story: {"expected": 0, "observed": 0}
+unique values id: 479
+unique values item_id: 4
+PASS duplicate raw ID excess rows: {"expected": 0, "observed": 0}
+duplicate complete records: {"excess_rows": 0, "groups": 0, "rows_in_groups": 0}
+duplicate exact story text: {"excess_rows": 0, "groups": 0, "rows_in_groups": 0}
+duplicate diagnostic normalized story text: {"excess_rows": 0, "groups": 0, "rows_in_groups": 0}
+Normalization policy: "NFKC + casefold + whitespace collapse for duplicate diagnostic only; no stored text changed or rows removed"
+list-cell diagnostic selection expert_creativity: {"reason": "inspect list cells only; count malformed cells separately; retain raw dataset", "rows_after": 479, "rows_before": 479}
+PASS malformed non-list cells expert_creativity: {"expected": 0, "observed": 0}
+list lengths expert_creativity: {"2": 455, "3": 24}
+list element missingness expert_creativity: {"elements": 982, "missing_elements": 0, "rows_with_missing_elements": 0}
+PASS invalid element types expert_creativity: {"expected": 0, "observed": 0}
+PASS infinite numeric elements expert_creativity: {"expected": 0, "observed": 0}
+list-cell diagnostic selection non_expert_creativity: {"reason": "inspect list cells only; count malformed cells separately; retain raw dataset", "rows_after": 479, "rows_before": 479}
+PASS malformed non-list cells non_expert_creativity: {"expected": 0, "observed": 0}
+list lengths non_expert_creativity: {"0": 79, "1": 5, "2": 6, "3": 21, "4": 46, "5": 306, "21": 4, "22": 4, "23": 2, "24": 4, "25": 1, "27": 1}
+list element missingness non_expert_creativity: {"elements": 2160, "missing_elements": 0, "rows_with_missing_elements": 0}
+PASS invalid element types non_expert_creativity: {"expected": 0, "observed": 0}
+PASS infinite numeric elements non_expert_creativity: {"expected": 0, "observed": 0}
+list-cell diagnostic selection expert_originality: {"reason": "inspect list cells only; count malformed cells separately; retain raw dataset", "rows_after": 479, "rows_before": 479}
+PASS malformed non-list cells expert_originality: {"expected": 0, "observed": 0}
+list lengths expert_originality: {"2": 455, "3": 24}
+list element missingness expert_originality: {"elements": 982, "missing_elements": 0, "rows_with_missing_elements": 0}
+PASS invalid element types expert_originality: {"expected": 0, "observed": 0}
+PASS infinite numeric elements expert_originality: {"expected": 0, "observed": 0}
+list-cell diagnostic selection non_expert_originality: {"reason": "inspect list cells only; count malformed cells separately; retain raw dataset", "rows_after": 479, "rows_before": 479}
+PASS malformed non-list cells non_expert_originality: {"expected": 0, "observed": 0}
+list lengths non_expert_originality: {"0": 79, "1": 5, "2": 6, "3": 21, "4": 46, "5": 306, "21": 4, "22": 4, "23": 2, "24": 4, "25": 1, "27": 1}
+list element missingness non_expert_originality: {"elements": 2160, "missing_elements": 0, "rows_with_missing_elements": 0}
+PASS invalid element types non_expert_originality: {"expected": 0, "observed": 0}
+PASS infinite numeric elements non_expert_originality: {"expected": 0, "observed": 0}
+list-cell diagnostic selection expert_surprise: {"reason": "inspect list cells only; count malformed cells separately; retain raw dataset", "rows_after": 479, "rows_before": 479}
+PASS malformed non-list cells expert_surprise: {"expected": 0, "observed": 0}
+list lengths expert_surprise: {"2": 455, "3": 24}
+list element missingness expert_surprise: {"elements": 982, "missing_elements": 0, "rows_with_missing_elements": 0}
+PASS invalid element types expert_surprise: {"expected": 0, "observed": 0}
+PASS infinite numeric elements expert_surprise: {"expected": 0, "observed": 0}
+list-cell diagnostic selection non_expert_surprise: {"reason": "inspect list cells only; count malformed cells separately; retain raw dataset", "rows_after": 479, "rows_before": 479}
+PASS malformed non-list cells non_expert_surprise: {"expected": 0, "observed": 0}
+list lengths non_expert_surprise: {"0": 79, "1": 5, "2": 6, "3": 21, "4": 46, "5": 306, "21": 4, "22": 4, "23": 2, "24": 4, "25": 1, "27": 1}
+list element missingness non_expert_surprise: {"elements": 2160, "missing_elements": 0, "rows_with_missing_elements": 0}
+PASS invalid element types non_expert_surprise: {"expected": 0, "observed": 0}
+PASS infinite numeric elements non_expert_surprise: {"expected": 0, "observed": 0}
+list-cell diagnostic selection expert_value: {"reason": "inspect list cells only; count malformed cells separately; retain raw dataset", "rows_after": 479, "rows_before": 479}
+PASS malformed non-list cells expert_value: {"expected": 0, "observed": 0}
+list lengths expert_value: {"2": 455, "3": 24}
+list element missingness expert_value: {"elements": 982, "missing_elements": 0, "rows_with_missing_elements": 0}
+PASS invalid element types expert_value: {"expected": 0, "observed": 0}
+PASS infinite numeric elements expert_value: {"expected": 0, "observed": 0}
+list-cell diagnostic selection non_expert_value: {"reason": "inspect list cells only; count malformed cells separately; retain raw dataset", "rows_after": 479, "rows_before": 479}
+PASS malformed non-list cells non_expert_value: {"expected": 0, "observed": 0}
+list lengths non_expert_value: {"0": 79, "1": 5, "2": 6, "3": 21, "4": 46, "5": 306, "21": 4, "22": 4, "23": 2, "24": 4, "25": 1, "27": 1}
+list element missingness non_expert_value: {"elements": 2160, "missing_elements": 0, "rows_with_missing_elements": 0}
+PASS invalid element types non_expert_value: {"expected": 0, "observed": 0}
+PASS infinite numeric elements non_expert_value: {"expected": 0, "observed": 0}
+list-cell diagnostic selection expert_author: {"reason": "inspect list cells only; count malformed cells separately; retain raw dataset", "rows_after": 479, "rows_before": 479}
+PASS malformed non-list cells expert_author: {"expected": 0, "observed": 0}
+list lengths expert_author: {"2": 455, "3": 24}
+list element missingness expert_author: {"elements": 982, "missing_elements": 0, "rows_with_missing_elements": 0}
+PASS invalid element types expert_author: {"expected": 0, "observed": 0}
+list-cell diagnostic selection non_expert_author: {"reason": "inspect list cells only; count malformed cells separately; retain raw dataset", "rows_after": 479, "rows_before": 479}
+PASS malformed non-list cells non_expert_author: {"expected": 0, "observed": 0}
+list lengths non_expert_author: {"0": 79, "1": 5, "2": 6, "3": 21, "4": 46, "5": 306, "21": 4, "22": 4, "23": 2, "24": 4, "25": 1, "27": 1}
+list element missingness non_expert_author: {"elements": 2160, "missing_elements": 0, "rows_with_missing_elements": 0}
+PASS invalid element types non_expert_author: {"expected": 0, "observed": 0}
+PASS within-group list length misalignment expert: {"expected": 0, "observed": 0}
+PASS within-group list length misalignment non_expert: {"expected": 0, "observed": 0}
+stories with both creativity lists nonempty: 400
+PASS duplicate external ID excess rows story table: {"expected": 0, "observed": 0}
+PASS missing external IDs story table: {"expected": 0, "observed": 0}
+PASS duplicate external ID excess rows mapping: {"expected": 0, "observed": 0}
+PASS missing external IDs mapping: {"expected": 0, "observed": 0}
+PASS duplicate internal mapping ID excess rows: {"expected": 0, "observed": 0}
+PASS raw IDs absent from source: {"expected": 0, "observed": 0}
+PASS source IDs absent from raw: {"expected": 0, "observed": 0}
+PASS mapping external IDs absent from raw: {"expected": 0, "observed": 0}
+PASS raw IDs absent from mapping: {"expected": 0, "observed": 0}
+ID-match diagnostic join: {"reason": "compare matching raw/source IDs; unmatched counts above; no saved merged dataset", "rows_after": 479, "rows_before": 479}
+PASS exact source mismatch story: {"expected": 0, "observed": 0}
+PASS exact source mismatch item_id: {"expected": 0, "observed": 0}
+PASS binary origin mismatch: {"expected": 0, "observed": 0}
+author representation: {"distinct_nonhuman_raw_labels": 61, "distinct_raw_labels": 62, "human_rows": 236, "literal_label_differences": 243}
+author interpretation: "Source story table uses binary human/AI labels; raw retains model names. Binary agreement does not verify model identities. No guesses used as origin."
+PASS mapping/story-table mismatch story_item_id: {"expected": 0, "observed": 0}
+PASS mapping/story-table mismatch story_author: {"expected": 0, "observed": 0}
+PASS approved shared pool IDs: {"expected": 273, "observed": 273}
+PASS approved pool IDs absent from raw: {"expected": 0, "observed": 0}
+Raw/pool distinction: {"pool_shared_IDs": 273, "raw_IDs_outside_pool": 206, "raw_rows": 479, "selection_performed": false}
+PASS filtered nonexpert ID mapping disagreements: {"expected": 0, "observed": 0}
+PASS filtered-source ratings not contained in raw multiset, stories: creativity: {"expected": 0, "observed": 0}
+PASS filtered-source ratings not contained in raw multiset, stories: originality: {"expected": 0, "observed": 0}
+PASS filtered-source ratings not contained in raw multiset, stories: surprise: {"expected": 0, "observed": 0}
+PASS filtered-source ratings not contained in raw multiset, stories: value: {"expected": 0, "observed": 0}
+PASS raw expert records without ID mapping: {"expected": 0, "observed": 0}
+expert diagnostic selection all source records: {"reason": "test release representation; no eligibility or exclusion decision; no source changes", "rows_after": 1078, "rows_before": 1078}
+DISCREPANCY raw/source expert representation difference, stories / creativity: {"expected": 0, "observed": 48}
+DISCREPANCY raw/source expert representation difference, stories / originality: {"expected": 0, "observed": 48}
+DISCREPANCY raw/source expert representation difference, stories / surprise: {"expected": 0, "observed": 48}
+DISCREPANCY raw/source expert representation difference, stories / value: {"expected": 0, "observed": 48}
+expert diagnostic selection completed-status diagnostic: {"reason": "test release representation; no eligibility or exclusion decision; no source changes", "rows_after": 982, "rows_before": 1078}
+expert multiset mismatch stories / completed-status diagnostic / creativity: 0
+PASS expert release vs completed source / creativity: {"expected": 0, "observed": 0}
+expert multiset mismatch stories / completed-status diagnostic / originality: 0
+PASS expert release vs completed source / originality: {"expected": 0, "observed": 0}
+expert multiset mismatch stories / completed-status diagnostic / surprise: 0
+PASS expert release vs completed source / surprise: {"expected": 0, "observed": 0}
+expert multiset mismatch stories / completed-status diagnostic / value: 0
+PASS expert release vs completed source / value: {"expected": 0, "observed": 0}
+Expert representation interpretation: "All 1078 source records vs 982 released entries: 96 source records are absent from the release; completed-status comparison is a diagnostic, not an approved exclusion or reconstruction of cleaned experts."
+Exit-code semantics: "0 means audit completed, not absence of discrepancies; inspect discrepancy labels and limitations. 1 means incomplete audit."
+Numeric bounds status: "NOT VERIFIED: five pinned CSVs do not include a rubric defining numeric endpoints. No bounds inferred from observed ratings, list lengths, or authorship guesses. No values invalidated for range."
+Rubric lookup context: "https://arxiv.org/html/2411.02316v3 (Story Evaluation by Judges; Table 2). Paper mentions a five-point creativity scale but does not establish endpoints for every released field here. No local pinned rubric available."
+Limitations: ["raw_non_expert_data.csv absent from pinned manifest: cannot reconcile full raw nonexpert lists or rater identities", "Filtered nonexpert comparison checks multiset containment, not exact raw-list equality or rating order", "Expert comparison ignores list order; duplicate numeric values alone do not establish duplicate raters", "No means/medians, human-reference tables, scoring samples, or AI calls created", "Local checksum and source matches do not prove remote HuggingFace revision; remote release revision unknown", "Prior paper/release 480-vs-479 and 60-vs-61 nonhuman-label differences remain unresolved; no exclusions decided"]
+Discrepancy labels: ["raw/source expert representation difference, stories / creativity", "raw/source expert representation difference, stories / originality", "raw/source expert representation difference, stories / surprise", "raw/source expert representation difference, stories / value"]
+Audit completion: "All implemented diagnostics completed; limitations and discrepancies retained without data changes"
+PASS protected bytes unchanged data/raw/train-00000-of-00001.parquet: {"expected": "364aed74294510697084bda4e171773d1e42f3e9402f01e051832236c102e65a", "observed": "364aed74294510697084bda4e171773d1e42f3e9402f01e051832236c102e65a"}
+PASS protected bytes unchanged data/source/creative-story-gen/manifest.json: {"expected": "b264ee10795a245d06c0a35cf142bf065b7be8962e7d295dfaa34d1129d4681a", "observed": "b264ee10795a245d06c0a35cf142bf065b7be8962e7d295dfaa34d1129d4681a"}
+PASS protected bytes unchanged scripts/audit_dataset.py: {"expected": "b61aac5443b8141a57c72d53c0010d4638beef7f568254c9e8d5211e80d2f4ab", "observed": "b61aac5443b8141a57c72d53c0010d4638beef7f568254c9e8d5211e80d2f4ab"}
+PASS protected bytes unchanged plan.md: {"expected": "85c2a4d7f7a9d14eedc3840505447b93d248e7730d9e5fc4f23bc52a2d304412", "observed": "85c2a4d7f7a9d14eedc3840505447b93d248e7730d9e5fc4f23bc52a2d304412"}
+PASS protected bytes unchanged data/derived/Personal_ratings_15: {"expected": "558bb9224972e9b291d0ecde17ffffd0fb4a35959c6477ce4edf1aa68f579e59", "observed": "558bb9224972e9b291d0ecde17ffffd0fb4a35959c6477ce4edf1aa68f579e59"}
+PASS protected bytes unchanged data/source/creative-story-gen/human_eval/filtered_non_expert_data.csv: {"expected": "540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82", "observed": "540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82"}
+PASS protected bytes unchanged data/source/creative-story-gen/human_eval/autometric_data.csv: {"expected": "8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443", "observed": "8abd33d946f94995ec0fc48700ecb053db234b2caed52e8f643d02fd75b24443"}
+PASS protected bytes unchanged data/source/creative-story-gen/human_eval/story_data.csv: {"expected": "2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c", "observed": "2e411f18590e6b32088e65d032b136b0cb52d95eb4a3b4753f65cac87dfc377c"}
+PASS protected bytes unchanged data/source/creative-story-gen/human_eval/story_id_data.csv: {"expected": "ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce", "observed": "ae00d8bbb1f699dd4cef2b9fdc07b33afa43669ededccb6b710f6471832123ce"}
+PASS protected bytes unchanged data/source/creative-story-gen/human_eval/raw_expert_data.csv: {"expected": "8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c", "observed": "8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c"}
+Final discrepancy count: 4
+
+
+=== Documentation and four-record follow-up - 30 November 2026 ===
+Project: my-analysis
+Original report above preserved verbatim; its no-means statement concerns that original run. This addendum contains four audit summaries only, not a human-reference table or scoring sample. Rerunning audit_dataset.py overwrites this report: preserve the addendum first.
+Command: & .\.venv-my-analysis\Scripts\python.exe -B -I -X utf8 .\scripts\check_four_records.py
+Performer: Codex assistant. Expected aggregates supplied by Arianna: completed AI source-CSV checks and proposed human-source check. Arianna's Parquet comparison and human-origin source check remain PENDING until she reviews and confirms matches.
+Verified SHA-256 data/raw/train-00000-of-00001.parquet 364aed74294510697084bda4e171773d1e42f3e9402f01e051832236c102e65a
+Verified SHA-256 data/source/creative-story-gen/human_eval/raw_expert_data.csv 8de3f86d72808fce9f1f719800189ef6899c54782181d408b5c0386653c3fb6c
+Verified SHA-256 data/source/creative-story-gen/human_eval/filtered_non_expert_data.csv 540fe26d4aeec8ad8f51570b29a174c01a63356f3aa9e769f523439215c23e82
+Script SHA-256 96808d9d8824414c338b85346af8a26f26cd480c1245691eb6d095f8d630cf6a
+Parquet metadata rows: 479 columns: 14 summed row-group rows: 479
+Spot-check selection: rows 479 -> 4; reason: four requested audit IDs; no scoring sample or saved subset
+id,origin,expert_n,expert_sum,expert_mean,nonexpert_n,nonexpert_sum,nonexpert_mean
+73d9ee812266,AI,2,5.0,2.500000,5,21.0,4.200000
+b65a1a3c906d,AI,3,8.0,2.666667,5,22.0,4.400000
+088ef61f5efa,AI,2,4.0,2.000000,0,0.0,undefined
+R_8LtUJwc0nMwsLzG_Q1,human,3,12.0,4.000000,5,17.0,3.400000
+CSV numeric diagnostic selection raw_expert_data.csv: records 1078 -> 982; reason: summarize finite numeric creativity, report missing/invalid separately; no source rows changed
+raw_expert_data.csv: observed minimum=1.0, maximum=5.0, missing=96, invalid=0; observed range does not verify human rubric endpoints
+CSV numeric diagnostic selection filtered_non_expert_data.csv: records 1365 -> 1365; reason: summarize finite numeric creativity, report missing/invalid separately; no source rows changed
+filtered_non_expert_data.csv: observed minimum=1.0, maximum=5.0, missing=0, invalid=0; observed range does not verify human rubric endpoints
+PASS protected input checksums unchanged
+PASS assistant local check complete; Arianna Parquet comparison and human-origin source check remain pending her review
+
+Export inventory SHA-256 data/derived/audit_export.csv: d5b35e949291be81feefba22ff603f8651b52864f66ca11c105381b093558e63
+Export exists locally but is not in the pinned source manifest. No ZIP is present in the project; its checksum cannot be compared here. The earlier ChatGPT export/ZIP comparison reportedly matched counts, sums, means and individual values for the three AI examples; it was separate assistant work, not rerun here and not Arianna direct Parquet inspection.
+Arianna metadata check (user-reported): 479 file rows; 479 summed row-group rows. Both use PyArrow metadata, not independent parsers. Screenshot supplied in ChatGPT; no local evidence path established.
+Arianna completed source-CSV mappings: 73d9ee812266 -> 136, petrol-diesel-pump, AI; b65a1a3c906d -> 11, organ-empire-comply, AI; 088ef61f5efa -> 220, petrol-diesel-pump, AI. Her six lists matched the earlier table. For b65a1a3c906d, one started/NULL expert row is outside the completed-status diagnostic: 4 -> 3 records; this is not a new eligibility decision.
+Proposed human mapping: R_8LtUJwc0nMwsLzG_Q1 -> 252, petrol-diesel-pump, human. Assistant Parquet aggregates match expected 3/12/4 expert and 5/17/3.4 nonexpert; Arianna source review remains pending. No individual values printed.
+Scale: observed pinned human CSV creativity range 1-5. Repository src/prompts.py supplies anchors: 1 Very Uncreative; 2 Uncreative; 3 Undecided; 4 Creative; 5 Very Creative. Arianna reports using them for 15 completed personal ratings. The prompt file is not among the five pinned files. Human questionnaire/full instructions absent from supplied ZIP per Arianna; human-anchor equivalence unconfirmed. Original-human-rubric bounds remain unverified.
+Source-paper method, from existing recorded code review: expert means and nonexpert medians. Project final aggregation unresolved pending review against professor-approved plan; plan.md and research question unchanged.
+Professor clarification about 10-15 instead of 200 labels remains as recorded in submission_requirements.md. Blinding/timing is not inferred from the personal-ratings file.
+Full raw nonexpert reconciliation remains incomplete because exact pinned raw_non_expert_data.csv is absent. No AI scoring, new exclusions, final scoring sample or human-reference tables created.

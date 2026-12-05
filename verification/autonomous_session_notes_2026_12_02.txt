@@ -1,0 +1,51 @@
+Model used: GPT - 6.2 Sol medium
+Date started: 2/12/2026, 16:40
+
+PROMPT TO CODEX
+Independently implement the analysis described in the clean package's README.md (verification/workflow_inputs/human_ratings). Verify the curated input hashes and provenance first. Use the existing project Python environment; do not install packages or call services. Write code and outputs under results/workflow_autonomous and do not read src/01_analyze_human_ratings.py, scripts/verify_human_ratings.py, results/human_ratings, report/human_ratings_analysis.md, src/workflow_guided, results/workflow_guided, or any guided-session scripts/results/conclusions until your own analysis and conclusions are saved. Do not read story text or personal ratings. Use original rater IDs only in local code and report only aggregates.\
+\
+Complete descriptive tables, two origin regressions with HC3 intervals, within-group agreement and your own verification. Log choices, commands and actual errors without prompting me for routine decisions already settled by the frozen methods. Stop on an unexpected source/pool discrepancy. After saving your independent outputs, report that you are ready for a separate comparison; do not claim a matching result before comparison actually occurs. Mechanical approval prompts remain under Arianna's control. Record what you actually did and do not claim my personal independent check.\
+\
+Work autonomously from start to finish. If you need a decision, make it yourself and record it with your reason in results/workflow_autonomous/session_log.md; I will not answer design questions during this session.
+
+ANSWER FROM CODEX
+The autonomous analysis is saved and ready for a separate comparison. I verified all five curated input hashes and their local source provenance before analysis. The frozen pool contained 273 stories, with 132 human-written and 141 AI-written.
+
+| Story-level outcome | AI minus human | 95% HC3 interval |
+|---|---:|---:|
+| Cleaned expert mean | −1.230 | [−1.392, −1.068] |
+| Filtered non-expert median | +1.191 | [1.007, 1.374] |
+
+Expert pairs agreed exactly on 37.36% of stories, with a mean absolute difference of 0.821 points. Non-expert pairs averaged 28.72% exact agreement and a 1.075-point absolute difference, weighting stories equally. These are associations within the shared pool. Repeated writers and raters may affect the precision of the HC3 intervals.
+
+A rerun reproduced all four CSV hashes. My separate verifier checked all 86 analytical cells after I corrected and logged a numeric parsing error. Cross-workflow comparison and Arianna’s personal independent check remain pending.
+
+[Conclusions and tables](C:/Users/arian/Documents/my-analysis/results/workflow_autonomous/conclusions.md) · [Session log](C:/Users/arian/Documents/my-analysis/results/workflow_autonomous/session_log.md) · [Verification output](C:/Users/arian/Documents/my-analysis/results/workflow_autonomous/verification_run.txt)
+
+
+VERIFICATION:
+## Observations from my review
+
+**A. Choices it made on its own (not specified in the plan)**
+1. **How it matched stories:** its log doesn't record the join column. That gap is itself the finding, because you can't tell which key it used.
+2. **How it treated blank, whitespace or literal `NULL` ratings:** not specified and not documented.
+3. **Not filtering on expert `status`:** a choice consistent with the repository rule, but taken without asking.
+4. **Sample SD and linear-interpolation quartiles,** without naming the exact quartile convention.
+5. **statsmodels for the production regressions,** plus a second standard-library implementation to check them.
+6. **Data handling:** kept individual records in memory and saved aggregate outputs as CSV and Markdown.
+7. **A comparison tolerance of 10⁻¹².**
+8. **Accessing the pinned original CSVs to hash them,** even though the prompt gave it a clean input package. This is a judgement call worth highlighting: it went beyond the package it was given, even if only to read bytes.
+9. **Writing its own verifier and rerunning the analysis** to check reproducibility. The production run and the verification were both done by Codex.
+10. **After the verifier crash:** changed the parser, added a range check, and changed the error message so it no longer echoed the offending value, all without asking. It logged the failure.
+
+**B. Specified by the frozen method and followed as instructed**
+- the 273-story pool;
+- excluding the test account before removing missing ratings;
+- the expert mean and the non-expert median, with equal story weights;
+- two unadjusted regressions with human stories as the baseline, HC3 standard errors and normal 95% intervals;
+- pairs within each story built from rater IDs, averaged per story.
+
+Where the agent's log is silent (join column, missing-value handling, quartile convention), I can't confirm its choice from its own record; the identical results suggest but do not prove it made the same choices as the guided run.
+
+
+I used ChatGPT to help phrase my review notes; the checks themselves were mine.

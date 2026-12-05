@@ -1,0 +1,6 @@
+PASS. New engine CSVs, hashes, anonymous codes, exclusions, counts, rating minimums and plot values.
+PASS. Non-causal directional, near-zero and missing wording; both coverage rules and boundaries.
+PASS. Extracted PDF contains results, plots, cautions, glossary, settings and comparison: synthetic_report.pdf.
+2026-12-04 13:33:53.232 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+PASS. Setup detection, blocked and enabled Run, adjusted threshold, comparison and example end-to-end.
+PASS. 237 pre-existing files unchanged by SHA-256. The only changed snapshot files are the three engine implementation files.

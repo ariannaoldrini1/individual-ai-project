@@ -1,0 +1,8 @@
+{
+  "input_csv": "data/derived/ratings_synthetic_out_of_range.csv",
+  "columns": {"item_id": "item_id", "group": "group", "rating": "rating", "rater_id": "rater_id"},
+  "baseline_group": "base",
+  "aggregation": {"all": "mean"},
+  "rating_scale": {"min": 1, "max": 5},
+  "output_folder": "results/ratings_tool/synthetic_out_of_range"
+}

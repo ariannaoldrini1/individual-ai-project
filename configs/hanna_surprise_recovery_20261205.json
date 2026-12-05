@@ -1,0 +1,38 @@
+{
+  "input_csv": "data/derived/hanna_long.csv",
+  "columns": {
+    "item_id": "item_id",
+    "group": "group",
+    "rating": "rating",
+    "rater_id": "rater_id",
+    "rater_group": "rater_group"
+  },
+  "baseline_group": "Human",
+  "aggregation": {
+    "crowd": "mean"
+  },
+  "rating_scale": {
+    "min": 1,
+    "max": 5
+  },
+  "minimum_ratings_per_group_for_rater_dot": 5,
+  "display_names": {
+    "groups": {
+      "Human": "Human-written",
+      "BertGeneration": "BERT Generation",
+      "CTRL": "CTRL",
+      "Fusion": "Fusion",
+      "GPT": "GPT",
+      "GPT-2": "GPT-2",
+      "GPT-2 (tag)": "GPT-2 (tag)",
+      "HINT": "HINT",
+      "RoBERTa": "RoBERTa",
+      "TD-VAE": "TD-VAE",
+      "XLNet": "XLNet"
+    },
+    "rater_groups": {
+      "crowd": "Crowd"
+    }
+  },
+  "output_folder": "results/ratings_tool/hanna_surprise_recovery_20261205"
+}

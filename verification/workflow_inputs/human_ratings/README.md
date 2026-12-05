@@ -1,0 +1,13 @@
+# Frozen clean inputs for future autonomous human-ratings analysis
+
+Question: Do expert and non-expert creativity ratings differ between human-written and AI-written stories?
+
+This is Arianna's student-chosen final scope, not a professor-approved revision. Verify manifest.json hashes before analysis. Curated CSVs retain selected ID/origin/rating/DSI columns and all source rows, but omit story text, comments and timing fields. Original source checksums and commit are recorded as provenance; curated bytes have their own hashes. No headline results, derived references, plots or analytical code are included.
+
+Use the intersection of filtered nonexpert and autometric external story IDs; expect 273 stories. Map internal expert story IDs with story_id_data.csv. Remove expert user 106 and missing/NULL creativity; reproduce counts 1078 -> 1030 -> 958 -> 546 expert records in the shared pool. The pool must retain two distinct experts per story and five distinct non-experts, and actual origins 132 human / 141 AI. Stop rather than selecting exclusions on unexpected discrepancies. Actual origin comes from story_data.csv, not author guesses. Do not print source IDs/rows or individual ratings.
+
+For each story calculate cleaned expert mean and filtered nonexpert median. Report origin-group n, mean, SD, median, quartiles and observed range. Fit two separate regressions with human baseline and AI indicator; report intercept, AI-minus-human difference, HC3 SE and normal-approximation 95% intervals, and R-squared. Each coefficient must equal its outcome's difference in origin-group means. Interpret associations only; repeated raters/authors may invalidate independence-based precision. Do not pool all raw ratings as independent observations.
+
+As a secondary analysis, use actual source rater IDs and calculate exact-match percentage and average absolute difference within groups. For five nonexperts, summarize the ten actual within-story pairs first and average stories equally. Do not use pseudo-rater slots or complex reliability statistics. No resampling procedure, model scoring, personal-rating analysis or new sample is requested. The human questionnaire is unavailable; identical verbal anchors are unconfirmed.
+
+Use the existing project environment. Produce your own code/results under results/workflow_autonomous without opening earlier analysis scripts, outputs or conclusions until your results are saved. These input files are local-only; never transmit them to a new hosted model or service. Preparing this package does not mean an autonomous workflow has occurred.
