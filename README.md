@@ -64,7 +64,7 @@ The final report uses the outputs in `results/ratings_tool/creative_story_canoni
 Requirements: Python (version in `.python-version`) and [uv](https://docs.astral.sh/uv/). Dependencies are pinned in `pyproject.toml` and `uv.lock`.
 
 ```bash
-uv sync --no-install-project
+uv sync
 
 # Original analysis
 uv run --no-sync python src/01_analyze_human_ratings.py
@@ -97,6 +97,6 @@ uv run --no-sync python src/03_run_ratings_tool.py --config configs/hanna_surpri
 ## Tools used
 
 - **Codex** (OpenAI): the agent that wrote the code, ran the analyses and produced the outputs in `results/`.
-- **Claude** (Anthropic): helped me plan the work, write prompts for Codex and edit some written documents. Claude did not read the data.
+- **Claude** (Anthropic): helped me plan the work, write prompts for Codex and edit some written documents. It did not run or analyse the data; on 1 December it read the source CSVs once, against the project rules, and this is recorded in `mistakes.md`.
 - **ChatGPT** (OpenAI): helped phrase some of my verification notes. The checks themselves are mine.
 - **Excel**: my independent recalculations (`verification/`).

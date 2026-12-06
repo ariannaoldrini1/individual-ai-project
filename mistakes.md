@@ -439,3 +439,15 @@ On 4–5 December, Arianna renamed evidence files to match names recorded elsewh
 ### Excel altered the HANNA input during Arianna's manual check
 
 Arianna reports that on 4 December she did her manual HANNA check in Excel directly in `data/derived/hanna_long.csv` and saved it on closing. This added two columns with empty headers. Claude's check instructions omitted the step to work on a copy. On 5 December the tool rejected the duplicate header and Codex traced the input change by SHA-256. The adapter restored the exact original, and a fresh run reproduced all 4 December results byte for byte. Work on a copy for manual checks. The saved input hash exposed a change that went unnoticed at the time.
+
+## 6 December 2026 — Streamlit Community Cloud attempted to build the local package
+
+The published repository excluded the placeholder package in
+src/creative_judges/. The packaging metadata and lockfile still instructed
+uv to install it. The prior publication check used an explicit
+dependency-only option, so it did not exercise the default cloud install.
+
+Codex reproduced the missing-module error with uv sync --locked in an
+isolated checkout. Marking the project as non-packaged and locking it as
+virtual fixed the install with all package versions preserved. The same
+locked install, live local Streamlit smoke check, and tests A–F passed.

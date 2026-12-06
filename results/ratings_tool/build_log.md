@@ -844,3 +844,10 @@ all seven pages were rendered and visually reviewed.
 - Added .gitattributes rules to preserve the exact bytes of all source files and other checksum-verified paths. In an isolated checkout with core.autocrlf=true, all seven source files retained their bytes, the original analysis input-only check passed all five pinned source checksums, and ten saved autonomous inputs, outputs, and script hashes matched. The test wrote no analysis results.
 - Added the canonical output provenance sentence to README.md. The final report uses creative_story_canonical_nonexpert/, and creative_story_canonical/ preserves the superseded run. The dependency command was already uv sync --no-install-project.
 - Regenerated verification/repository_tree_2026_12_05.txt for the updated staged tree.
+
+## 2026-12-06 Streamlit Community Cloud dependency installation
+
+- Reproduced the reported missing-package failure with uv sync --locked in an isolated checkout of the committed files. The excluded src/creative_judges/ stub had still been marked for editable installation.
+- Marked the root project as non-packaged and verified the regenerated lock with uv lock. Compared all 47 package name and version entries before and after. The root source changed from editable to virtual.
+- Plain and locked uv sync passed on Python 3.12 without the stub. The live Streamlit health and application routes returned HTTP 200, AppTest rendered the app, and stages A–F passed. The Linux-targeted uv dry run passed. Removed the isolated checkout after verification.
+- Updated the README setup command and the Claude contribution disclosure.
