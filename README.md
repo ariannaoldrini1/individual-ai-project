@@ -5,6 +5,8 @@ Author: Arianna Oldrini.
 
 This repository contains the analysis, the code written with an AI coding agent (Codex), the verification evidence, an error analysis of the agent, and a one-page reflection.
 
+**Try the app online:** <https://oldrini-arianna-aiproject-ratings-tool.streamlit.app>. Choose the `creative_story_canonical` settings and click Run to reproduce the main results. The HANNA settings need the HANNA data, which are not included (see "Data and licences"); the app may take a minute to wake up.
+
 ## Research question
 
 > Do expert and non-expert creativity ratings differ between human-written and AI-written stories?
