@@ -82,9 +82,9 @@ The main analysis was reproduced in three separate Codex sessions (step by step,
 
 ## 7. A generalised version of the analysis
 
-To make the analysis reusable on other datasets, I had Codex build a tool (`src/ratings_tool/`, run with `src/03_run_ratings_tool.py --config <file>`) and a local interface (`app/app.py`, Streamlit). It takes any table with one row per rating (item, group, rating, and optionally rater and rater group), compares any number of groups with a chosen baseline, measures agreement within each rater group and, where items are rated by more than one rater group, tests the difference between the gaps on the shared items.
+To make the analysis reusable on other datasets, I had Codex build a tool (`src/ratings_tool/`, run with `src/03_run_ratings_tool.py --config <file>`) and an interface (`app/app.py`, Streamlit), which can be run locally or used online (link in the README). It takes any table with one row per rating (item, group, rating, and optionally rater and rater group), compares any number of groups with a chosen baseline, measures agreement within each rater group and, where items are rated by more than one rater group, tests the difference between the gaps on the shared items.
 
-The interface is designed for users without a statistical background: a Setup page (data, columns, settings, a ready-to-run check, example data, automatic column detection with a "please check" notice) and a Results page where every table and plot comes with a plain-language explanation and interpretation, automatic cautions (few raters, few shared items, multiple comparisons), a glossary, a comparison of two runs and a printable PDF report. Everything runs locally and only aggregates are shown.
+The interface is designed for users without a statistical background: a Setup page (data, columns, settings, a ready-to-run check, example data, automatic column detection with a "please check" notice) and a Results page where every table and plot comes with a plain-language explanation and interpretation, automatic cautions (few raters, few shared items, multiple comparisons), a glossary, a comparison of two runs and a printable PDF report. Only aggregates are shown.
 
 The tool was accepted only after it (A) reproduced the results above to 10⁻⁹, (B) matched the fresh session's robustness numbers, (C) recovered six known values in synthetic data generated with a seed fixed in advance, (D) handled messy data through configuration alone, (E) stopped with clear messages on broken input, and (F) gave identical results through the interface and the command line. I also tested the interface myself as a user, which revealed problems its automated tests had missed (see `error_analysis.md`).
 
@@ -112,21 +112,9 @@ The data cannot say which group is "right". The source study adds useful context
 
 The project started from the course's "synthetic judges" idea; new AI judgments were explored, and the final analysis focuses on the human ratings already in the dataset to keep it focused and reproducible.
 
-From the project root, with the project environment:
-
-``` powershell
-# Original analysis
-& .\.venv-my-analysis\Scripts\python.exe -B -I -X utf8 .\src\01_analyze_human_ratings.py
-# Generalised tool: prepare the data, then run the canonical configuration
-& .\.venv-my-analysis\Scripts\python.exe -B -X utf8 .\src\02_prepare_creative_story.py
-& .\.venv-my-analysis\Scripts\python.exe -B -X utf8 .\src\03_run_ratings_tool.py --config configs\creative_story_canonical.json
-# Interface
-& .\.venv-my-analysis\Scripts\python.exe -B -X utf8 -m streamlit run app\app.py
-```
-
-HANNA must be downloaded separately (see `data/external/hanna/SOURCE.txt` for source and checksum) before running `src/04_prepare_hanna.py` and `configs/hanna_surprise.json`. Input hashes, package versions and output hashes are in each run's manifest; every number in this report comes from a file in `results/`, apart from the figures quoted from the source study.
+The README (`README.md`, sections "How to reproduce" and "Data and licences") explains how to install the environment, run the analysis, the tool, its tests and the interface, and obtain HANNA and the Hugging Face file, which are not included in this repository. Input hashes, package versions and output hashes are in each run's manifest; every number in this report comes from a file in `results/`, apart from the figures quoted from the source study.
 
 ## References
 
 - Chhun, C., Colombo, P., Suchanek, F. M., & Clavel, C. (2022). Of Human Criteria and Automatic Metrics: A Benchmark of the Evaluation of Story Generation. COLING 2022.
-- Ismayilzada, M., Stevenson, C., & van der Plas, L. Evaluating Creative Short Story Generation in Humans and Large Language Models. arXiv:2411.02316 (v5, accessed 5 December 2026).
+- Ismayilzada, M., Stevenson, C., & van der Plas, L. (2024). Evaluating Creative Short Story Generation in Humans and Large Language Models. arXiv:2411.02316 (v5, accessed 5 December 2026).

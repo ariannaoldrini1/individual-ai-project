@@ -4,7 +4,7 @@
 
 ## 1. What counts as an error here
 
-I recorded every actual error made by an AI assistant during the project: Codex (the coding agent that did the analysis), ChatGPT (used for an earlier handoff document and, later, only to help phrase my notes) and Claude (claude.ai, used to plan the work and review agent output). An error is something that was wrong: a wrong number or claim, a broken rule, a crash, or a missing record. Design choices I made, and planned test failures, are not errors. A few items are marked as observations: things that were not wrong, but would have misled a reader
+I recorded every actual error made by an AI assistant during the project: Codex (the coding agent that did the analysis), ChatGPT (used for an earlier handoff document and, later, only to help phrase my notes) and Claude (claude.ai, used to plan the work and review agent output). Where the Agent column says Assistant (entries 1, 5 and 6, before 2 December), my records do not state whether the assistant was ChatGPT or Codex. An error is something that was wrong: a wrong number or claim, a broken rule, a crash, or a missing record. Design choices I made, and planned test failures, are not errors. A few items are marked as observations: things that were not wrong, but would have misled a reader.
 
 Every entry is in `mistakes.md`, with its correction and verification. The evidence for my own checks is in `verification/`.
 
@@ -46,7 +46,7 @@ Every entry is in `mistakes.md`, with its correction and verification. The evide
 | 32 | 4 Dec | PDF test treated an early page refresh as the finished page | Codex | Codex (test failure) | Test waits for the final render |
 | 33 | 4 Dec | Coverage test expected different wording from the report | Codex | Codex (test failure) | Wording aligned |
 | 34 | 4 Dec | Mapping test sent an empty value the test framework could not register | Codex | Codex (test failure) | Explicit blank option added |
-| 35 | 4 Dec | Presentation bugs in the app and PDF across the design rounds (page breaks, split table header, stray page, words broken inside table cells, "Panel 1/2" instead of group names, indentation, a split display name) | Codex | Mostly Codex's own visual checks; word breaks and "Panel 1/2" | Fixed; analysis outputs unchanged |
+| 35 | 4 Dec | Presentation bugs in the app and PDF across the design rounds (page breaks, split table header, stray page, words broken inside table cells, "Panel 1/2" instead of group names, indentation, a split display name) | Codex | **Me**, reviewing the app and the PDF reports | Fixed; analysis outputs unchanged |
 | 36 | 1–4 Dec | Evidence paths were recorded in the logs without checking that files with those names existed; several notes and one transcript were missing at the recorded paths | Codex | Claude, from a screenshot of my folder; confirmed by Codex's evidence-path check | I renamed files; correction note added; the autonomous transcript was saved from the chat history on 5 Dec |
 | 37 | 4 Dec | The HANNA report text assumed two rater groups and one comparison: a ten-sentence headline, R² repeated ten times, empty sections and "96 items left out" rows suggesting lost data | Codex | Claude reviewing the HANNA PDF; I decided to fix it | Text adapted for many groups and one rater group; I checked the new PDF |
 | 38 | 5 Dec | When a fresh HANNA run was blocked by an altered input file, Codex first worked around it by regenerating the report from the saved run instead of finding the cause | Codex | Claude, reading Codex's report; I asked for a diagnosis and a fresh run | Cause found, file restored, fresh run reproduced all results byte for byte |
@@ -61,9 +61,9 @@ Every entry is in `mistakes.md`, with its correction and verification. The evide
 
 ### Who caught what
 
-Of the 40 agent errors: **9 were caught by me** (1, 6, 12, 13, 15, 24, 25, 26, 27), **9 by Claude** reviewing Codex's output or its own (7, 9, 10, 11, 17, 20, 36, 37, 38), **18 by the agent itself or a failing tool or test** (2, 4, 14, 16, 18, 19, 22, 23, 28–35, 39, 40), and **4 by other means** (3, 5, 8, 21).
+Of the 40 agent errors: **10 were caught by me** (1, 6, 12, 13, 15, 24, 25, 26, 27, 35), **9 by Claude** reviewing Codex's output or its own (7, 9, 10, 11, 17, 20, 36, 37, 38), **17 by the agent itself or a failing tool or test** (2, 4, 14, 16, 18, 19, 22, 23, 28–34, 39, 40), and **4 by other means** (3, 5, 8, 21).
 
-The four I caught on 4 December (24–27) all came from **using the app as a real user would**, after Codex's own tests had passed.
+Four of the errors I caught on 4 December (24–27) came from **using the app as a real user would**, after Codex's own tests had passed.
 
 ### Loud errors and quiet errors
 
@@ -101,7 +101,7 @@ Several errors were claims about the state of the project: a handoff saying work
 | Agreement with the published study | Compared my results with the source paper (experts 1.25 points higher for human stories; non-experts 1.19 points higher for AI stories; creativity table 3.58/2.33 and 2.45/3.65) | Ismayilzada, Stevenson & van der Plas (arXiv:2411.02316 v5) | Found by Claude; checked by me in the paper on 5 December |
 | Evidence trail | Checked that every evidence path in the logs exists | The files in `verification/` | Codex check, after Claude spotted mismatched names |
 
-Every number matched. The only differences between runs came from documented choices (mean vs median, HC3 vs bootstrap), and each was explained. The step-by-step recipes for my Excel checks came from Claude, but I did all the calculations myself.
+Every number matched. The only differences between runs came from documented choices (mean vs median, HC3 vs bootstrap), and each was explained. The step-by-step verifications were all made by myself, with some guidance from Claude.
 
 ## 5. What this means for relying on agents
 

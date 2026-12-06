@@ -851,3 +851,9 @@ all seven pages were rendered and visually reviewed.
 - Marked the root project as non-packaged and verified the regenerated lock with uv lock. Compared all 47 package name and version entries before and after. The root source changed from editable to virtual.
 - Plain and locked uv sync passed on Python 3.12 without the stub. The live Streamlit health and application routes returned HTTP 200, AppTest rendered the app, and stages A–F passed. The Linux-targeted uv dry run passed. Removed the isolated checkout after verification.
 - Updated the README setup command and the Claude contribution disclosure.
+
+## 2026-12-06 Final report text and submission exclusion
+
+- Applied the requested four text corrections to the final analysis report and six to the error analysis. Verified the three final documents' local figure link and both external citations.
+- Added submission/ to .gitignore and excluded its checklist from the index. The checklist remains on disk.
+- Regenerated verification/repository_tree_2026_12_05.txt for the updated staged tree.

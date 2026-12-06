@@ -1,19 +1,19 @@
-Staged repository inventory | 2026-12-05 | sizes are exact bytes
+Staged repository inventory | 2026-12-06 | sizes are exact bytes
 Folder totals include all staged descendants. The tree displays three folder levels.
 File sizes are Git blob sizes. The inventory includes its own size.
 
-./ | 1280 files | 15430254 bytes
+./ | 1279 files | 15428867 bytes
   .gitattributes | 821 bytes
-  .gitignore | 831 bytes
+  .gitignore | 844 bytes
   .python-version | 5 bytes
   AGENTS.md | 658 bytes
   decisions.md | 15869 bytes
-  mistakes.md | 33322 bytes
+  mistakes.md | 33974 bytes
   plan.md | 31947 bytes
-  pyproject.toml | 468 bytes
-  README.md | 6445 bytes
+  pyproject.toml | 352 bytes
+  README.md | 6931 bytes
   submission_requirements.md | 22070 bytes
-  uv.lock | 400177 bytes
+  uv.lock | 400176 bytes
   .streamlit/ | 1 files | 136 bytes
   app/ | 4 files | 92139 bytes
     app/app.py | 34596 bytes
@@ -82,15 +82,15 @@ File sizes are Git blob sizes. The inventory includes its own size.
     prompts/human_ratings_autonomous_session.md | 1687 bytes
     prompts/human_ratings_fresh_session.md | 960 bytes
     prompts/human_ratings_guided_session.md | 1358 bytes
-  report/ | 4 files | 213588 bytes
-    report/error_analysis.md | 15843 bytes
-    report/final_analysis_report.md | 16837 bytes
+  report/ | 4 files | 213279 bytes
+    report/error_analysis.md | 15986 bytes
+    report/final_analysis_report.md | 16385 bytes
     report/reflection.md | 3603 bytes
     report/figures/ | 1 files | 177305 bytes
       report/figures/reversal_plot.png | 177305 bytes
-  results/ | 1049 files | 7804807 bytes
+  results/ | 1049 files | 7806082 bytes
     results/human_ratings/ | 10 files | 104843 bytes
-    results/ratings_tool/ | 1010 files | 7599622 bytes
+    results/ratings_tool/ | 1010 files | 7600897 bytes
       results/ratings_tool/creative_story_canonical/ | 12 files | 82577 bytes
       results/ratings_tool/creative_story_canonical_nonexpert/ | 11 files | 82302 bytes
       results/ratings_tool/creative_story_means/ | 11 files | 82261 bytes
@@ -135,8 +135,7 @@ File sizes are Git blob sizes. The inventory includes its own size.
       src/workflow_guided/02_story_descriptives.py | 3003 bytes
       src/workflow_guided/03_models_agreement.py | 4473 bytes
       src/workflow_guided/04_compare_results.py | 9207 bytes
-  submission/ | 1 files | 3350 bytes
-  verification/ | 113 files | 5268416 bytes
+  verification/ | 113 files | 5268379 bytes
     verification/backups/ | 23 files | 351471 bytes
       verification/backups/documentation_update_2026_12_01_20261201T104358Z/ | 9 files | 89291 bytes
       verification/backups/human_ratings_scope_20261201T122348Z/ | 7 files | 146327 bytes
